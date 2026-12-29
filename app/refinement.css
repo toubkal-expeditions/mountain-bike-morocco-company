@@ -1,0 +1,262 @@
+/* V5 visual refinement: compact editorial rhythm, consistent components and
+   accessible, functional map and tour-detail interfaces. */
+:root{--mbm-accent:#a5774d;--mbm-shadow:0 8px 28px #162e2010;--mbm-card-border:#e1ded2}
+main .section{padding-block:58px}
+main .section-tight{padding-block:42px}
+main .section-head{margin-bottom:25px}
+main .section-head h2{font-size:clamp(38px,4.6vw,61px)}
+main .intro-center{margin-bottom:32px}
+main .listing{padding-block:34px 58px}
+main .subhero{padding-block:60px 53px;min-height:300px}
+main .cta-band{padding-block:60px}
+main .center-action{margin-top:26px}
+main .content-narrow h2{margin-top:24px;margin-bottom:12px}
+main .content-narrow p{margin-block:12px}
+main .detail-content:not(.tour-main-column) section+section{margin-top:24px;padding-top:24px}
+main .dest-card .dest-photo,main .style-card,main .journal-card img{border-radius:10px;overflow:hidden}
+main .filter-panel{border:1px solid #dfdccf;border-radius:9px;padding:17px}
+main .control input,main .control select,main .control textarea{border-radius:5px}
+main .btn,main .home-action{border-radius:5px}
+.footer{padding-top:45px}
+.footer-grid{padding-bottom:27px}
+.home-page .home-section{padding-block:59px}
+.home-page .home-intro{padding-bottom:56px}
+.home-page .home-section-head{margin-bottom:25px;gap:24px}
+.home-page .home-heading h2{font-size:clamp(43px,4.6vw,67px)}
+.home-page .home-heading p{margin-top:12px}
+.home-page .home-kicker{margin-bottom:12px}
+.home-page .home-feature-grid{margin-top:32px}
+.home-page .home-collection{padding-block:42px 48px;background:#fffdf8}
+.home-page .home-collection:nth-of-type(2n){background:#f4f1e9}
+.home-page .category-collection-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:22px}
+.home-page .category-collection-heading>div{max-width:825px}
+.home-page .category-collection-heading h2{font-size:clamp(36px,4.1vw,59px);line-height:1.04}
+.home-page .category-collection-heading p{font-size:14px;margin-top:8px;line-height:1.6}
+.home-page .category-collection-heading>a{flex-shrink:0}
+.home-page .home-category-rail .rail-controls{display:none}
+.home-page .home-category-rail .rail-track{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-columns:unset;grid-auto-flow:row;gap:18px;overflow:visible;padding-bottom:0}
+.home-page .home-popular-grid{gap:18px}
+.home-page .home-about-copy{padding-block:46px}
+.home-page .home-cta-content{padding-block:62px}
+.home-page .home-about h2{font-size:clamp(43px,4.25vw,64px)}
+.home-page .home-intro-grid{gap:clamp(35px,5vw,80px)}
+.home-page .home-luxury-grid{gap:clamp(30px,5vw,75px)}
+.home-page .home-center{margin-top:22px}
+.home-page .home-events-callout{margin-top:22px}
+.home-page .home-faq-layout{gap:40px}
+.home-page .home-style-tile,.home-page .home-dest-tile,.home-page .special-style,.home-page .home-guide-card,.home-page .home-review-card{border-radius:10px;overflow:hidden}
+.home-page .home-popular-grid .premium-tour-card,.home-page .home-category-rail .premium-tour-card{box-shadow:var(--mbm-shadow)}
+.home-page .premium-tour-card .premium-card-body{padding:17px 18px}
+.home-page .premium-tour-card .premium-card-image{height:clamp(205px,22vw,290px)}
+.home-page .premium-tour-card h3{font-size:clamp(20px,2vw,27px);line-height:1.18}
+.home-page .premium-tour-card p{font-size:13px;line-height:1.55}
+/* Tour page: a scroll-contained but genuinely sticky sidebar at every desktop height. */
+.tour-v5 .ride-detail-hero{min-height:clamp(470px,64vh,680px)}
+.tour-v5 .ride-detail-hero-inner{padding-bottom:48px}
+.tour-v5 .ride-detail-copy{padding-top:42px}
+.tour-v5 .ride-quick-facts .wrap>div{padding-block:15px}
+.tour-v5 .ride-detail-layout{padding-block:32px 44px;gap:clamp(25px,3.4vw,50px);grid-template-columns:minmax(0,1fr) minmax(305px,350px)}
+.tour-v5 .tour-main-column .tour-section{padding:0 0 23px;margin:0 0 24px;scroll-margin-top:80px}
+.tour-v5 .tour-main-column h2{font-size:clamp(28px,2.65vw,38px);margin-bottom:12px}
+.tour-v5 .ride-highlight-list{gap:8px 16px;margin-bottom:20px}
+.tour-v5 .ride-overview-text{padding:18px 21px 8px}
+.tour-v5 .ride-overview-text h2{font-size:25px}
+.tour-v5 .ride-section-label{margin-bottom:8px}
+.tour-v5 .ride-booking-aside{position:sticky;top:76px;max-height:calc(100dvh - 87px);overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#c0c4b8 transparent;overscroll-behavior-y:contain;padding:1px 2px 3px;align-self:start;scroll-margin-top:76px}
+.tour-v5 .ride-booking-card{border-radius:10px;padding:16px 17px 13px;box-shadow:0 6px 18px #20392c0c}
+.tour-v5 .ride-booking-heading{padding-bottom:10px}
+.tour-v5 .ride-booking-heading .ride-section-label{margin-bottom:5px}
+.tour-v5 .ride-booking-heading h2{font-size:34px}
+.tour-v5 .ride-booking-heading p{font-size:11px;line-height:1.45;margin:7px 0 0}
+.tour-v5 .ride-booking-tour{padding:6px;margin-top:9px;gap:9px}
+.tour-v5 .ride-booking-tour img{width:55px;height:43px}
+.tour-v5 .ride-booking-card .enquiry-compact{padding-top:10px}
+.tour-v5 .ride-booking-card .form-grid{gap:8px}
+.tour-v5 .ride-booking-card .control{gap:3px}
+.tour-v5 .ride-booking-card .control input,.tour-v5 .ride-booking-card .control select{min-height:36px;padding:7px 8px}
+.tour-v5 .ride-booking-card .control textarea{min-height:54px;height:64px;padding:7px 8px}
+.tour-v5 .ride-booking-card .enquiry .actions{margin:9px 0 3px;gap:6px}
+.tour-v5 .ride-booking-card .enquiry .actions .btn{min-height:36px;padding:8px;font-size:11px}
+.tour-v5 .ride-booking-card .enquiry .fineprint{margin:7px 0 0;font-size:10px}
+.tour-v5 .ride-booking-save{margin-top:7px;padding-top:7px}
+.tour-v5 .ride-booking-save .btn{min-height:30px}
+.tour-v5 .ride-booking-help{margin-top:8px;padding:11px 15px}
+.tour-v5 .ride-detail-cta{min-height:300px;padding-block:52px}
+/* Readable, permanently open itinerary cards with external numbered timeline. */
+.tour-v5 .stage-timeline{list-style:none;position:relative;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.stage-timeline::before{content:"";position:absolute;top:20px;bottom:22px;left:21px;width:1px;background:linear-gradient(#a49b84,#d6d0bf)}
+.tour-v5 .timeline-stage{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;gap:13px;margin:0}
+.timeline-stage-number{width:43px;height:43px;border-radius:50%;background:#263c32;color:#fffbf1;display:grid;place-items:center;font-size:13px;font-weight:700;position:relative;z-index:1;box-shadow:0 0 0 4px #f8f6ef}
+.timeline-stage-card{background:#fffefa;border:1px solid #e1ddd0;border-radius:9px;padding:18px 20px 15px;box-shadow:0 3px 9px #283b3007;min-width:0}
+.timeline-stage-kicker{display:block;color:#97683b;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px}
+.tour-v5 .timeline-stage-card h3{font-size:clamp(18px,1.65vw,23px);line-height:1.3;letter-spacing:-.025em;margin:0 0 5px;color:#21392d}
+.tour-v5 .timeline-stage-card .timeline-stage-place{color:#7b8173;font-size:12px;margin:0 0 8px;line-height:1.6}
+.timeline-stage-metrics{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:9px 0 10px}
+.timeline-stage-metrics:empty{display:none}
+.timeline-stage-metrics>span{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;border-radius:4px;background:#f0f1e7;color:#3a5a47;font-size:11px;font-weight:700}
+.timeline-stage-metrics svg{color:#a5774d;flex-shrink:0}
+.tour-v5 .timeline-stage-card .timeline-stage-description{font-size:14px;line-height:1.67;color:#576359;margin:0 0 10px}
+.timeline-stage-footer{display:flex;gap:8px 17px;flex-wrap:wrap;border-top:1px solid #e9e5da;padding-top:10px;margin-top:12px}
+.timeline-stage-footer>span{font-size:12px;line-height:1.55;display:flex;align-items:flex-start;gap:5px;color:#6b7265}
+.timeline-stage-footer strong{color:#314638;white-space:nowrap}
+.timeline-stage-footer svg{color:#a5774d;flex-shrink:0}
+.timeline-stage-extra{font-size:12px;margin-top:8px;color:#586a5e}
+.timeline-stage-extra summary{cursor:pointer;font-weight:600;color:#657b67;padding:3px 0;list-style-position:inside}
+.tour-v5 .timeline-stage-extra ul{padding-left:18px;margin:7px 0 0;font-size:12px}
+.tour-v5 .timeline-stage-extra li{margin:4px 0}
+.tour-v5 .timeline-stage-extra p{font-size:12px;margin:7px 0 0}
+/* Three-photo gallery stays three across; every photo is individually openable. */
+.tour-v5 .ride-gallery-three{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0 6px}
+.tour-v5 .ride-gallery-three .gallery-tile{min-height:0;aspect-ratio:1.14;border-radius:8px;border:1px solid #d9d9cd}
+.gallery-tile-expand{position:absolute;right:8px;bottom:8px;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;color:white;background:#162b21b8;font-size:17px}
+.gallery-context{position:absolute;left:6px;top:6px;padding:4px 6px;background:#fffbf0e8;color:#35503e;border-radius:3px;font-size:10px;font-weight:700}
+.tour-v5 .tour-section .gallery-collection-note{font-size:11px;color:#727d70;margin:8px 0 0}
+/* Route surfaces: real OSM tiles, interactive waypoint overlay, and daily climbing profile. */
+.tour-v5 .route-tabs-v5{display:flex;gap:0;background:transparent;border:0;border-bottom:1px solid #d8ded3;border-radius:0;padding:0;margin:13px 0 16px;justify-content:flex-start}
+.tour-v5 .route-tabs-v5 button{flex:0 1 auto;padding:12px 19px;gap:9px;min-height:48px;color:#637365;border-radius:0;border-bottom:3px solid transparent;box-shadow:none!important}
+.tour-v5 .route-tabs-v5 button[aria-selected="true"]{background:#edf0e7;color:#284b39;border-bottom-color:#a4774d}
+.tour-v5 .route-tabs-v5 button:hover{background:#f1f0e8}
+.tour-v5 .route-figure{background:#fffefa;border:1px solid #e1ded1;box-shadow:0 7px 19px #253d2810;border-radius:12px;padding:15px}
+.osm-heading,.elevation-v5-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.osm-overline{display:block;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:9px;color:#a4774d;margin-bottom:3px}
+.tour-v5 .osm-heading h3,.tour-v5 .elevation-v5-header h3{font-size:20px;margin:0;color:#263c32}
+.osm-canvas{position:relative;overflow:hidden;width:100%;height:400px;background:#e5e7d9;border:1px solid #ccd5ca;border-radius:8px;cursor:grab;touch-action:pan-y;isolation:isolate}
+.osm-canvas:active{cursor:grabbing}
+.osm-canvas:focus-visible{outline:2px solid #b77b46;outline-offset:3px}
+.osm-moving-layer,.osm-tiles,.osm-base,.osm-route-line{position:absolute;inset:0;width:100%;height:100%}
+.osm-base,.osm-route-line{pointer-events:none}
+.osm-tiles{pointer-events:none;filter:saturate(.8) contrast(.96);opacity:.94}
+.osm-tile{position:absolute;width:256px!important;height:256px!important;max-width:none;max-height:none;object-fit:fill;user-select:none}
+.osm-tile.tile-error{visibility:hidden}
+.osm-route-line{z-index:2;overflow:visible}
+.osm-pin{position:absolute;z-index:3;transform:translate(-50%,-50%);display:grid;place-items:center;width:28px;height:28px;border:2px solid #fffdf5;background:#294738;color:#fffdf7;border-radius:50%;font-size:11px;font-weight:700;box-shadow:0 2px 6px #233a3252;padding:0}
+.osm-pin.start{background:#a9774f}
+.osm-pin.active{z-index:5;box-shadow:0 0 0 4px #dfb179b0,0 3px 10px #26423555;background:#b48356;width:32px;height:32px}
+.osm-pin:hover{z-index:5;background:#ad784f}
+.osm-pin-label{position:absolute;z-index:6;transform:translate(-50%,-100%);background:#fffefa;border:1px solid #d0d5c8;border-radius:5px;padding:7px 9px;font-size:12px;font-weight:700;color:#254437;white-space:nowrap;box-shadow:0 4px 12px #1e35252a;pointer-events:none}
+.osm-map-controls{position:absolute;top:11px;right:11px;z-index:7;display:grid;gap:2px;border-radius:7px;padding:3px;background:#fffefa;box-shadow:0 4px 12px #1d302c30}
+.osm-map-controls button,.osm-pan-controls button{display:grid;place-items:center;width:34px;height:34px;background:#fffefa;border:0;color:#284539;font-size:21px;line-height:1;border-radius:4px}
+.osm-map-controls button:hover,.osm-pan-controls button:hover{background:#e8eee3}
+.osm-map-controls button:disabled{opacity:.4}
+.osm-pan-controls{position:absolute;z-index:7;bottom:24px;left:10px;display:flex;gap:2px;padding:3px;border-radius:6px;background:#fffefa;box-shadow:0 3px 12px #1d302c24}
+.osm-pan-controls button{font-size:17px;width:31px;height:31px}
+.osm-attribution{position:absolute;right:0;bottom:0;z-index:8;background:#fffef3e9;color:#374d40;font-size:10px;padding:3px 7px}
+.osm-attribution a{text-decoration:underline}
+.osm-map-status{position:absolute;top:10px;left:10px;max-width:calc(100% - 70px);z-index:7;background:#fffffae8;color:#506154;font-size:11px;padding:5px 8px;border-radius:4px}
+.osm-map-status:empty{display:none}
+.osm-map-caption{display:flex;justify-content:space-between;align-items:start;gap:10px;margin:11px 0 12px}
+.osm-map-caption>div{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.osm-map-caption>div>span{display:flex;align-items:center;gap:5px;font-size:10px;color:#586c5d}
+.osm-map-caption a,.route-selected-info a{color:#2d5b43;font-size:11px;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.osm-stops{padding-top:11px;border-top:1px solid #e3e1d5}
+.osm-stops h4{margin:0 0 8px;font-family:var(--body);font-weight:700;font-size:12px;color:#36503f}
+.osm-stops .route-place-list{margin:0 0 8px}
+.tour-v5 .route-place-list button{border-radius:5px;padding:7px 9px;background:#f2f1e8;font-size:11px}
+.tour-v5 .route-place-list button.selected{background:#e0e9dc}
+.tour-v5 .osm-unavailable{color:#856746;font-size:12px;margin:9px 0}
+.tour-v5 .route-disclosure{font-size:11px!important;line-height:1.5!important;color:#68766a!important}
+.elevation-summary-v5{display:grid;grid-template-columns:1.2fr 1fr 1fr;border-radius:9px;background:#2b4637;color:#fffdf4;overflow:hidden;margin-bottom:13px}
+.elevation-summary-v5>div{padding:14px 13px;border-right:1px solid #ffffff2e;min-width:0}
+.elevation-summary-v5>div:last-child{border-right:0}
+.elevation-summary-v5 small{display:block;font-size:10px;font-weight:500;color:#d8e1d4;line-height:1.4}
+.elevation-summary-v5 strong{display:block;font-family:var(--body);font-weight:700;font-size:clamp(16px,1.7vw,23px);letter-spacing:-.035em;line-height:1.25;margin-top:6px;overflow-wrap:anywhere}
+.elevation-summary-v5 span{display:block;margin-top:4px;font-size:10px;color:#e0d0b2}
+.elevation-chart-card{border:1px solid #e1e2d7;background:#f7f7ef;border-radius:9px;padding:10px}
+.elevation-chart-label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:3px 5px 0;font-size:11px;color:#52695a}
+.elevation-chart-label>span{font-weight:700}
+.elevation-chart-label>div{font-size:10px;display:flex;align-items:center;gap:5px}
+.elevation-chart-label i{width:16px;height:3px;border-radius:2px;background:#315d47}
+.elevation-chart-scroll{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#a1ac9d transparent}
+.elevation-chart-scroll svg{width:100%;min-width:540px;height:auto;display:block}
+.elevation-days{display:flex;gap:5px;overflow-x:auto;padding:3px 1px 9px;scrollbar-width:thin;scrollbar-color:#bcc4b6 transparent}
+.elevation-days button{flex-shrink:0;padding:6px 10px;border:1px solid #d7ddd2;border-radius:4px;background:#fffefa;color:#3c5948;font-size:11px;font-weight:600;min-height:32px}
+.elevation-days button.active{background:#2f523d;color:white;border-color:#2f523d}
+.elevation-detail{border-top:1px solid #dce0d3;display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px 3px 2px}
+.elevation-detail>div:last-child{text-align:right;flex-shrink:0}
+.elevation-detail small{display:block;font-size:10px;color:#718172;font-weight:500;margin:0 0 4px}
+.elevation-detail strong{font-size:13px;color:#294b38;line-height:1.3;display:block}
+.elevation-detail>div:last-child strong{font-size:17px}
+.tour-v5 .route-no-data svg{color:#6b8a71;margin-bottom:6px}
+@media(max-width:1100px){
+ .home-page .home-section{padding-block:45px}.home-page .home-collection{padding-block:34px 38px}
+ .tour-v5 .ride-detail-layout{grid-template-columns:minmax(0,1fr) minmax(278px,306px);gap:25px}
+ .tour-v5 .ride-booking-card{padding:15px 12px 11px}
+ .tour-v5 .ride-booking-heading h2{font-size:31px}
+ .osm-canvas{height:370px}
+}
+@media(max-width:850px){
+ main .section{padding-block:40px}main .section-tight{padding-block:30px}
+ main .subhero{min-height:270px;padding-block:46px 39px}
+ .home-page .home-section{padding-block:37px}.home-page .home-category-rail .rail-track{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .home-page .home-collection{padding-block:30px 34px}
+ .home-page .category-collection-heading h2{font-size:clamp(30px,5vw,44px)}
+ .home-page .home-popular-grid{gap:14px}
+ .tour-v5 .ride-detail-layout{grid-template-columns:1fr;gap:24px;padding-block:24px 36px}
+ .tour-v5 .ride-booking-aside{position:static;max-height:none;overflow:visible;padding:0}
+ .tour-v5 .ride-booking-card{padding:20px}
+ .tour-v5 .ride-booking-card .control input,.tour-v5 .ride-booking-card .control select,.tour-v5 .ride-booking-card .control textarea{min-height:42px;font-size:16px}
+ .tour-v5 .ride-booking-card .enquiry .actions .btn{min-height:44px;font-size:12px}
+ .tour-v5 .ride-booking-card .control{font-size:12px}
+ .tour-v5 .ride-detail-hero{min-height:510px}
+ .tour-v5 .tour-main-column .tour-section{padding-bottom:20px;margin-bottom:20px;scroll-margin-top:68px}
+ .tour-v5 .mobile-tour-bar{box-shadow:0 -4px 18px #243b2c14}
+}
+@media(max-width:600px){
+ main .section{padding-block:31px}main .section-tight{padding-block:26px}
+ main .section-head{margin-bottom:20px}main .section-head h2{font-size:35px}
+ main .listing{padding-block:23px 38px}main .cta-band{padding-block:45px}
+ .home-page .home-section{padding-block:31px}.home-page .home-heading h2{font-size:clamp(36px,9.6vw,48px)}
+ .home-page .home-intro{padding-bottom:35px}
+ .home-page .home-collection{padding-block:26px 30px}
+ .home-page .category-collection-heading{display:block;margin-bottom:9px}
+ .home-page .category-collection-heading h2{font-size:35px}
+ .home-page .category-collection-heading p{font-size:13px;margin-top:7px}
+ .home-page .category-collection-heading>a{margin-top:9px;font-size:12px}
+ .home-page .home-category-rail .rail-controls{display:flex;margin:10px 0 9px}
+ .home-page .home-category-rail .rail-track{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:88%;gap:12px;overflow-x:auto;overflow-y:hidden;padding-bottom:7px}
+ .home-page .premium-tour-card .premium-card-image{height:225px}
+ .home-page .premium-tour-card .premium-card-body{padding:16px}
+ .home-page .home-about-copy{padding-block:33px}
+ .home-page .home-section-head{margin-bottom:19px}
+ .home-page .home-cta-content{padding-block:42px}
+ .home-page .home-faq-layout{gap:25px}
+ .tour-v5 .ride-detail-hero{min-height:505px}
+ .tour-v5 .ride-detail-hero-inner{padding-bottom:45px}
+ .tour-v5 .ride-detail-copy{padding-top:26px}
+ .tour-v5 .ride-quick-facts .wrap>div{padding-block:11px}
+ .tour-v5 .tour-main-column h2{font-size:29px}
+ .tour-v5 .stage-timeline{gap:11px;margin-top:13px}
+ .stage-timeline::before{left:16px}
+ .tour-v5 .timeline-stage{grid-template-columns:33px minmax(0,1fr);gap:8px}
+ .timeline-stage-number{width:33px;height:33px;font-size:11px;box-shadow:0 0 0 3px #f8f6ef}
+ .timeline-stage-card{padding:12px 12px 10px;border-radius:7px}
+ .tour-v5 .timeline-stage-card h3{font-size:18px}
+ .tour-v5 .timeline-stage-card .timeline-stage-description{font-size:13px;line-height:1.65}
+ .timeline-stage-footer{gap:7px}.timeline-stage-footer>span{font-size:11px}
+ .timeline-stage-metrics{gap:5px;margin:7px 0 8px}
+ .timeline-stage-metrics>span{font-size:10px;padding:4px 6px}
+ .tour-v5 .ride-gallery-three{gap:6px}
+ .tour-v5 .ride-gallery-three .gallery-tile{aspect-ratio:.9}
+ .gallery-context{font-size:8px;max-width:calc(100% - 8px);left:4px}
+ .gallery-tile-expand{width:22px;height:22px;font-size:13px;right:4px;bottom:4px}
+ .tour-v5 .route-figure{padding:10px}
+ .osm-canvas{height:332px}
+ .osm-map-caption{flex-wrap:wrap;gap:7px}
+ .osm-pan-controls button{width:29px;height:30px}
+ .tour-v5 .route-tabs-v5 button{flex:1;padding-inline:8px;font-size:12px;min-height:44px}
+ .elevation-summary-v5{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .elevation-summary-v5>div:first-child{grid-column:1/-1;border-right:0;border-bottom:1px solid #ffffff2e}
+ .elevation-summary-v5>div{padding:12px}
+ .elevation-summary-v5>div:first-child strong{font-size:24px}
+ .elevation-summary-v5 strong{font-size:18px}
+ .elevation-chart-label{flex-wrap:wrap;gap:3px}
+ .elevation-detail strong{font-size:12px}
+ .elevation-detail>div:last-child strong{font-size:14px}
+ .tour-v5 .ride-detail-cta{padding-block:42px;min-height:280px}
+}
+@media (prefers-reduced-motion:reduce){.osm-pin,.osm-moving-layer{transition:none}}
+.osm-fallback-label{position:absolute;z-index:3;font-size:11px;font-weight:700;color:#2c4939;background:#f9f7e9eb;border:1px solid #d7d9ca;padding:3px 6px;border-radius:3px;line-height:1.25;pointer-events:none;white-space:nowrap}
+.osm-locator{position:absolute;left:10px;bottom:72px;z-index:4;width:146px;border:1px solid #b5c2b3;border-radius:5px;background:#fffcf1;overflow:hidden;box-shadow:0 2px 8px #273b2d12}
+.osm-locator svg{display:block;width:100%;height:auto}
+.osm-locator span{display:block;font-size:9px;color:#536a58;font-weight:700;padding:4px 6px}
+.tour-v5 .tour-main-column .osm-unavailable{font-size:11px;line-height:1.5;margin:8px 0 0}

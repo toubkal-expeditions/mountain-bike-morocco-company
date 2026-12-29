@@ -1,0 +1,974 @@
+{
+  "/": {
+    "title": "Morocco Bike Tours: MTB, E-MTB, Gravel & Road",
+    "description": "Discover Morocco on private guided bike tours with local Atlas experts. Explore mountain biking, electric MTB, gravel and road cycling from Marrakech."
+  },
+  "/about": {
+    "title": "About Mountain Bike Morocco | Local Cycling Guides",
+    "description": "Meet our local cycling team in Imlil, High Atlas. Discover our approach to private MTB, E-MTB, gravel and road cycling tours across Morocco."
+  },
+  "/atlas-mountain-bike-trails": {
+    "title": "Atlas Mountain Bike Trails | Local Morocco MTB Guide",
+    "description": "Discover High Atlas mountain bike trails, from rocky singletrack to village paths and long descents. Learn which routes suit your riding level."
+  },
+  "/atlas-mountains-mtb-tours": {
+    "title": "Guided Atlas Mountains MTB Tours | Morocco Trail Guide",
+    "description": "Find mountain bike adventures across Morocco’s Atlas Mountains, with local route knowledge, technical singletrack and private tours for your group."
+  },
+  "/atlas-mountains-road-cycling-tour": {
+    "title": "Atlas Mountains Road Cycling | Climbs & Tour Guide",
+    "description": "Discover road cycling routes in Morocco’s Atlas Mountains. Explore high passes, scenic climbs and private guided road tours from Marrakech."
+  },
+  "/beginner-mountain-biking-morocco": {
+    "title": "Beginner Mountain Biking in Morocco | Guided Ride Guide",
+    "description": "New to MTB? Explore beginner-friendly mountain biking around Marrakech and the Atlas, with routes and support matched to your experience."
+  },
+  "/contact": {
+    "title": "Contact & Book Your Morocco Cycling Tour",
+    "description": "Plan your private Morocco cycling trip with our local Imlil team. Share your dates, group size and riding preferences for availability and a tailored quote."
+  },
+  "/cycling-holiday-morocco": {
+    "title": "Cycling Holidays in Morocco | How to Choose Your Trip",
+    "description": "Compare guided cycling holidays in Morocco by bike style, region and duration. Find the MTB, E-MTB, gravel or road journey that suits your group."
+  },
+  "/cycling-trips": {
+    "title": "Morocco Cycling Tours & Private Bike Holidays",
+    "description": "Explore guided MTB, E-MTB, gravel and road cycling tours in Morocco, from Marrakech day trips to Atlas, Sahara and Atlantic Coast multi-day adventures."
+  },
+  "/cycling-trips/e-mtb": {
+    "title": "E-MTB & Electric Bike Tours in Morocco",
+    "description": "Explore Morocco on guided electric mountain bike tours. Ride High Atlas valleys, Agafay desert tracks and village trails with assistance for the climbs."
+  },
+  "/cycling-trips/family-mtb": {
+    "title": "Family Cycling Holidays Morocco | Guided Bike Tours",
+    "description": "Discover family-friendly cycling trips in Morocco with our local team. Explore mountain villages, valley routes and experiences planned around your family."
+  },
+  "/cycling-trips/from-marrakech": {
+    "title": "Cycling Tours from Marrakech | Day Trips & Expeditions",
+    "description": "Start your Morocco cycling adventure in Marrakech. Explore guided day rides and longer MTB, E-MTB, gravel and road tours in the Atlas and beyond."
+  },
+  "/cycling-trips/gravel": {
+    "title": "Gravel Cycling Tours in Morocco | Private Adventures",
+    "description": "Discover Morocco by gravel bike on quiet roads, remote tracks and mountain passes. Compare private gravel trips across the Atlas, desert and coast."
+  },
+  "/cycling-trips/high-atlas": {
+    "title": "High Atlas Cycling Tours | Morocco Mountain Adventures",
+    "description": "Discover the High Atlas by bike: passes, Imlil village trails and remote valleys. Compare mountain bike, e-bike, gravel and road cycling itineraries."
+  },
+  "/cycling-trips/luxury": {
+    "title": "Luxury Cycling Holidays in Morocco | Private Tours",
+    "description": "Combine exceptional cycling landscapes with considered stays, local guiding and tailored travel arrangements. Explore luxury bike holidays in Morocco."
+  },
+  "/cycling-trips/mtb": {
+    "title": "Mountain Bike Tours Morocco | Guided MTB Adventures",
+    "description": "Ride natural singletrack, mountain trails and traditional Atlas villages with local guides. Explore private MTB day trips and multi-day tours in Morocco."
+  },
+  "/cycling-trips/private-groups": {
+    "title": "Private Group Cycling Tours Morocco | Tailor-Made",
+    "description": "Plan a private Morocco cycling holiday for friends, clubs or groups. Choose MTB, E-MTB, gravel or road routes around your dates and riding experience."
+  },
+  "/cycling-trips/road": {
+    "title": "Road Cycling Holidays in Morocco | Guided Tours",
+    "description": "Ride Morocco's scenic mountain passes, open roads and coastal routes. Find private guided road cycling tours matched to your group’s ambitions."
+  },
+  "/cycling-trips/trip/11-day-morocco-gravel-cycling-tour": {
+    "title": "11-Day Morocco Gravel Cycling Tour",
+    "description": "Link Atlas mountain passes, Skoura, Dades and the southern oasis landscapes on an extended gravel cycling expedition. Ask about private dates."
+  },
+  "/cycling-trips/trip/2-day-atlas-mountains-mtb-tour": {
+    "title": "2-Day Atlas Mountains MTB Tour",
+    "description": "Escape to Imlil for two days of mountain biking around Tamatert and the Azzaden foothills. Ask about private dates."
+  },
+  "/cycling-trips/trip/5-day-atlas-villages-by-ebike": {
+    "title": "5-Day Atlas Villages by E-Bike",
+    "description": "Ride between traditional Atlas villages, from Asni and Imlil towards Azzaden and Ouirgane, with electric assistance. Ask about private dates."
+  },
+  "/cycling-trips/trip/6-day-ebike-tour-atlas-mountains": {
+    "title": "6-Day e-Bike Tour in the Atlas Mountains",
+    "description": "Explore Imlil, Tachedirt, Azzaden and Ouirgane on an extended E-bike journey through the High Atlas. Ask about private dates."
+  },
+  "/cycling-trips/trip/6-day-gravel-bike-tour-marrakech-to-taroudant": {
+    "title": "6-Day Gravel Bike Tour: Marrakech to Taroudant",
+    "description": "Follow gravel tracks through the Atlas foothills, Ouirgane and the Tizi n’Test region towards Taroudant. Ask about private dates."
+  },
+  "/cycling-trips/trip/7-day-hike-and-bike-morocco": {
+    "title": "7-Day Hike & Bike Morocco",
+    "description": "Pair mountain bike rides with guided walks around Imlil, Azzaden and Ouirgane on a varied Atlas adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/8-day-atlas-mountains-mtb-tour": {
+    "title": "8-Day Atlas Mountains MTB Tour",
+    "description": "Follow a week-long route through Imlil, Azzaden, Ouirgane and Amizmiz, linking Atlas trails, mountain passes and villages. Ask about private dates."
+  },
+  "/cycling-trips/trip/8-day-gravel-cycling-tour-atlas-to-desert": {
+    "title": "8-Day Gravel Cycling Tour: Atlas to Desert",
+    "description": "Journey from Marrakech through the High Atlas towards Ouarzazate, Skoura and the Dades region on a multi-day gravel ride. Ask about private dates."
+  },
+  "/cycling-trips/trip/8-day-luxury-mountain-bike-morocco": {
+    "title": "8-Day Luxury Mountain Bike Morocco",
+    "description": "Discover village trails around Imlil, Azzaden and Ouirgane on a private MTB journey with carefully planned comfort. Ask about private dates."
+  },
+  "/cycling-trips/trip/agafay-and-southern-morocco-emtb-flexible-duration": {
+    "title": "Agafay & Southern Morocco E-MTB Adventures",
+    "description": "Explore Agafay’s rocky plateau or venture further into southern Morocco on an electric mountain bike itinerary tailored to your group."
+  },
+  "/cycling-trips/trip/agafay-desert-cycling-tour-1-day": {
+    "title": "1-Day Agafay Desert Cycling Tour",
+    "description": "Leave Marrakech for a day riding Agafay’s rocky desert tracks and open hills by mountain or gravel bike. Ask about private dates."
+  },
+  "/cycling-trips/trip/agafay-gravel-escape-1-day": {
+    "title": "1-Day Agafay Gravel Escape",
+    "description": "Follow Agafay’s open plateaus and stony desert tracks on a private gravel day ride from Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/agafay-to-atlas-e-mtb-tour-5-day": {
+    "title": "5-Day Agafay to Atlas by E-Mountain Bike",
+    "description": "Travel from Agafay’s stony plateau into remote High Atlas valleys and the mountain scenery surrounding Imlil. Ask about private dates."
+  },
+  "/cycling-trips/trip/anti-atlas-gravel-discovery-4-day": {
+    "title": "4-Day Anti-Atlas Gravel Discovery",
+    "description": "Discover Tafraoute’s granite scenery, the Ameln Valley and Aït Mansour on a four-day Anti-Atlas gravel journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/anti-atlas-gravel-tour-tafraoute-to-legzira-5-day": {
+    "title": "5-Day Anti-Atlas Gravel Tour: Tafraoute to Legzira",
+    "description": "Cross the Anti-Atlas from Tafraoute through remote gravel landscapes towards the coastal scenery around Legzira. Ask about private dates."
+  },
+  "/cycling-trips/trip/anti-atlas-mountain-bike-tour-8-day": {
+    "title": "8-Day Anti-Atlas Mountain Bike Tour",
+    "description": "Explore the rugged Anti-Atlas by mountain bike, riding remote valleys, rocky hills and quiet routes between traditional villages. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlantic-coast-road-cycling-tour-4-day": {
+    "title": "4-Day Atlantic Coast Road Cycling Tour in Morocco",
+    "description": "Discover southern Morocco on paved mountain roads and remote routes, with the Atlantic region as your wider destination. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-and-desert-cycling-tour-9-day": {
+    "title": "9-Day Atlas and Desert Cycling Tour",
+    "description": "Ride from the High Atlas to Agafay, linking rural mountain valleys, village tracks and the rocky desert landscape. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-and-desert-emtb-tour-8-day": {
+    "title": "8-Day Atlas and Desert E-MTB Tour",
+    "description": "Follow the changing landscapes from High Atlas valleys to the rocky Agafay desert on an electric mountain bike journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-berber-valley-e-bike-tour-2-day": {
+    "title": "2-Day Atlas Berber Valley E-Bike Tour",
+    "description": "Ride through cultivated terraces and Amazigh villages in the Atlas foothills on a two-day electric-assisted cycling journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-berber-villages-cycling-tour-3-day": {
+    "title": "3-Day Atlas Berber Villages Cycling Tour",
+    "description": "Explore cultivated terraces, rural valleys and Amazigh villages on a three-day guided Atlas cycling journey from Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-bike-adventure-4-day": {
+    "title": "4-Day Atlas Bike Adventure",
+    "description": "Enjoy a compact High Atlas MTB break through rural tracks and beautiful mountain scenery, with trail difficulty adapted to your group."
+  },
+  "/cycling-trips/trip/atlas-biking-expedition-3-day": {
+    "title": "3-Day Atlas Biking Expedition",
+    "description": "Ride between Asni, Imlil, Tamatert and Tachedirt, discovering high mountain trails and valleys on a three-day MTB journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-cycling-club-tour-4-day": {
+    "title": "4-Day Atlas Cycling Club Tour",
+    "description": "Bring your cycling club into the Atlas foothills for four days of guided rides through cultivated terraces and villages. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-enduro-mtb-tour-5-day": {
+    "title": "5-Day Enduro Mountain Biking Tour in Morocco",
+    "description": "Explore Imlil’s technical trails and natural descents on a guided enduro adventure through dramatic High Atlas terrain. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-enduro-trail-adventure-8-day": {
+    "title": "8-Day Enduro Mountain Biking Adventure in Morocco",
+    "description": "Spend eight days exploring natural Atlas singletrack, technical terrain and remote valleys on a supported enduro journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-foothills-gravel-ride-1-day": {
+    "title": "1-Day Atlas Foothills Gravel Ride",
+    "description": "Discover gravel roads, rural tracks and mountain lanes on a guided day ride into the Atlas foothills. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-gravel-cycling-escape-2-day": {
+    "title": "2-Day Atlas Gravel Cycling Escape",
+    "description": "Connect Agafay, Lake Lalla Takerkoust, Amizmiz and the Kik Plateau on a compact two-day gravel escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-luxury-e-bike-tour-5-day": {
+    "title": "5-Day Atlas Luxury E-bike Tour",
+    "description": "Combine electric-assisted rides through mountain valleys with carefully planned private travel and comfortable stays in the Atlas. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-marrakech-cycling-adventure-5-day": {
+    "title": "5-Day Atlas Marrakech Cycling Adventure",
+    "description": "Travel from Marrakech into Atlas villages and valleys, riding a mix of mountain roads and rural tracks. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-marrakech-e-bike-tour-7-day": {
+    "title": "7-Day Atlas Marrakech E-Bike Tour",
+    "description": "Pair time in Marrakech with electric-assisted rides through mountain trails and the villages of the High Atlas. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountain-bike-day-trip-1-day": {
+    "title": "1-Day Atlas Mountain Bike Trip",
+    "description": "Travel from Marrakech for a day on selected High Atlas mountain paths, rural tracks and suitable singletrack. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountain-passes-cycling-holiday-7-day": {
+    "title": "7-Day Atlas Mountain Passes Cycling Holiday",
+    "description": "Discover selected Atlas mountain roads, legendary climbs and valley routes on a supported week of road cycling. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountains-cycling-tour-6-day": {
+    "title": "6-Day Atlas Mountains Cycling Tour",
+    "description": "Link Imlil, Azzaden, Ouirgane and Amizmiz on a guided cycling journey through mountain villages and varied Atlas terrain. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountains-e-bike-tour-4-day": {
+    "title": "4-Day Atlas E-Bike Tour: Imlil to Amizmiz",
+    "description": "Spend four days exploring Atlas mountain trails, remote valleys and village landscapes on a guided electric mountain bike adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountains-emtb-tours-flexible-duration": {
+    "title": "Atlas Mountains e-MTB Tours",
+    "description": "Choose a short E-MTB escape or a longer journey into the High Atlas, with trails adapted to your riding experience. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountains-enduro-tour-3-day": {
+    "title": "3-Day Atlas Mountains Enduro Tour",
+    "description": "Ride natural singletrack and technical descents on a compact guided enduro escape into Morocco’s High Atlas. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountains-gravel-experience-3-day": {
+    "title": "3-Day Atlas Mountains Gravel Experience",
+    "description": "Discover the Asni, Taha and Ourika valleys on a three-day gravel adventure into the High Atlas from Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountains-gravel-ride-4-day": {
+    "title": "4-Day Atlas Mountains Gravel Ride",
+    "description": "Explore compact gravel roads, rural valleys and Amazigh villages on a private four-day Atlas gravel adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-mountains-road-cycling-tour-4-day": {
+    "title": "4-Day Atlas Mountains Road Cycling Tour",
+    "description": "Enjoy paved mountain climbs, sweeping descents and village scenery on a four-day road cycling journey in the Atlas. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day": {
+    "title": "6-Day Atlas Singletrack Mountain Bike Tour",
+    "description": "Ride natural High Atlas singletrack, remote village trails and memorable descents on a private mountain bike journey from Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-to-atlantic-coast-bike-tour-9-day": {
+    "title": "9-Day Atlas to Atlantic Coast Bike Tour",
+    "description": "Journey west from Marrakech through mountains and argan country, reaching the Atlantic landscapes around Imsouane and Essaouira. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-to-atlantic-coast-e-bike-tour-6-day": {
+    "title": "6-Day Atlas to Atlantic Coast E-Bike Tour",
+    "description": "Journey from the Atlas towards Taroudant, Imsouane and Essaouira on an electric-assisted ride across Morocco’s west. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-to-desert-cycling-journey-5-day": {
+    "title": "5-Day Atlas to Desert Cycling Journey",
+    "description": "Cross the High Atlas into kasbah country, linking Skoura, Dades, Jebel Saghro and the Draa Valley. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-to-desert-gravel-adventure-ride-5-day": {
+    "title": "5-Day Atlas to Desert Gravel Adventure",
+    "description": "Follow gravel routes through Tinghir, Todra Gorge, Tamtatouchte and the Dades Valley towards the Valley of Roses. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-to-desert-group-expedition-6-day": {
+    "title": "6-Day Atlas to Desert Group Expedition",
+    "description": "Connect Tinghir, Todra Gorge, Dades and N’Kob on a guided group journey into Morocco’s southern landscapes. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-to-sahara-road-cycling-expedition-8-day": {
+    "title": "8-Day Atlas to Sahara Road Cycling Expedition",
+    "description": "Travel through Aït Benhaddou, Skoura, Dades and N’Kob towards the Sahara on a private road cycling expedition. Ask about private dates."
+  },
+  "/cycling-trips/trip/atlas-villages-and-gentle-trails-3-day": {
+    "title": "3-Day Atlas Villages and Gentle Trails",
+    "description": "Ride through scenic Atlas villages and valleys from Imlil towards Ouirgane and the Kik Plateau on a relaxed MTB escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/authentic-morocco-by-bicycle-8-day": {
+    "title": "8-Day Authentic Morocco by Bicycle",
+    "description": "Link the Ounila Valley, Aït Benhaddou, Skoura, Dades and Jebel Saghro on a mixed-surface southern Morocco journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/berber-villages-group-tour-4-to-6-days": {
+    "title": "4–6-Day Berber Villages Group Tour in Morocco",
+    "description": "Ride between traditional Amazigh villages and High Atlas valleys on a guided journey tailored to your group's pace. Ask about private dates."
+  },
+  "/cycling-trips/trip/bespoke-private-cycling-expedition-custom-itinerary": {
+    "title": "Bespoke Private Cycling Expedition in Morocco",
+    "description": "Design your own private expedition across Atlas trails, Marrakech countryside, the Anti-Atlas or the desert edge. Ask about private dates."
+  },
+  "/cycling-trips/trip/caravan-road-gravel-bike-tour-8-day": {
+    "title": "8-Day Caravan Road Gravel Bike Tour in Morocco",
+    "description": "Follow Morocco’s old caravan routes through Skoura, the Dades Gorges and Jebel Saghro towards the Draa Valley. Ask about private dates."
+  },
+  "/cycling-trips/trip/corporate-and-team-cycling-trip-3-to-5-days": {
+    "title": "3–5-Day Corporate and Team Cycling Trip in Morocco",
+    "description": "Bring colleagues together on a private cycling programme shaped around shared goals, experience and scenic Moroccan routes. Ask about private dates."
+  },
+  "/cycling-trips/trip/cycling-morocco-atlas-to-atlantic-10-day": {
+    "title": "10-Day Cycling Morocco from Atlas to Atlantic",
+    "description": "Ride from the High Atlas through the Ounila Valley, Taliouine and Taroudant towards Imsouane, Sidi Kaouki and Essaouira. Ask about private dates."
+  },
+  "/cycling-trips/trip/e-bike-day-tour-imlil-valley": {
+    "title": "1-Day E-Bike Tour – Imlil Valley",
+    "description": "Explore Imlil’s mountain villages, terraced fields and scenic viewpoints on a private electric mountain bike day ride. Ask about private dates."
+  },
+  "/cycling-trips/trip/e-bike-day-tour-kik-plateau": {
+    "title": "1-Day Kik Plateau E-Bike Tour in Morocco",
+    "description": "Discover Asni, open plateau landscapes and Atlas foothill routes on an electric mountain bike loop from Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/e-bike-day-tour-ouirgane-valley": {
+    "title": "1-Day Ouirgane Valley E-Bike Tour",
+    "description": "Discover scenic valley roads and traditional villages in Ouirgane on a private electric mountain bike day trip. Ask about private dates."
+  },
+  "/cycling-trips/trip/e-bike-tour-atlas-mountains-4-day": {
+    "title": "4-Day Atlas E-Bike Tour: Ourika & Kik Plateau",
+    "description": "Ride from Marrakech through Ourika, Imlil, Azzaden and Ouirgane towards the Kik Plateau with electric assistance. Ask about private dates."
+  },
+  "/cycling-trips/trip/emtb-day-tours-from-marrakech-day-tour": {
+    "title": "1-Day E-MTB Tour from Marrakech",
+    "description": "Leave Marrakech for a guided E-MTB day through scenic countryside tracks and the Atlas foothills. Ask about private dates."
+  },
+  "/cycling-trips/trip/enduro-3-day-atlas-descent": {
+    "title": "3-Day Enduro: Atlas Descent",
+    "description": "Ride natural singletrack around Tamatert and Tachedirt, choosing technical descents with your guide on a three-day enduro escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/epic-singletrack-atlas-mountains-8-day": {
+    "title": "8-Day Epic Singletrack Atlas Mountains MTB Tour",
+    "description": "Explore remote High Atlas valleys and demanding technical descents on an extended private singletrack adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/family-cycling-day-from-marrakech-1-day": {
+    "title": "1-Day Family Cycling from Marrakech",
+    "description": "Enjoy a relaxed family day cycling through quiet countryside roads and Atlas foothill scenery beyond Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/family-e-bike-and-mtb-adventure-2-day": {
+    "title": "2-Day Family E-Bike & MTB Adventure in Morocco",
+    "description": "Enjoy an electric-assisted or mountain bike family adventure through gentle valley routes, villages and Agafay landscapes. Ask about private dates."
+  },
+  "/cycling-trips/trip/family-friendly-atlas-mtb-weekend-2-day": {
+    "title": "2-Day Family Friendly Atlas MTB Weekend",
+    "description": "Enjoy easy valley riding, mountain villages and Agafay landscapes on a two-day MTB weekend for your family. Ask about private dates."
+  },
+  "/cycling-trips/trip/four-day-family-atlas-explorer-4-day": {
+    "title": "4-Day Family Cycling Atlas Explorer",
+    "description": "Discover Ourika and Imlil on a family adventure pairing easy cycling routes with scenic High Atlas walks. Ask about private dates."
+  },
+  "/cycling-trips/trip/gravel-cycling-from-marrakech-1-day": {
+    "title": "1-Day Gravel Cycling from Marrakech",
+    "description": "Ride countryside tracks from Marrakech through the Lalla Takerkoust area and the open landscapes of Agafay. Ask about private dates."
+  },
+  "/cycling-trips/trip/high-atlas-and-ouirgane-gravel-tour-4-day": {
+    "title": "4-Day High Atlas & Ouirgane Gravel Tour",
+    "description": "Explore the High Atlas and Ouirgane by gravel bike, linking scenic rural roads, valley tracks and village landscapes. Ask about private dates."
+  },
+  "/cycling-trips/trip/high-atlas-family-adventure-5-day": {
+    "title": "5-Day High Atlas Family Adventure",
+    "description": "Discover High Atlas valley tracks and traditional villages at a comfortable pace on a family cycling adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/high-atlas-group-mtb-adventure-5-day": {
+    "title": "5-Day High Atlas Group MTB Adventure",
+    "description": "Explore High Atlas singletrack, mountain trails and valley routes with your own group on a private five-day MTB adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/high-atlas-luxury-cycling-escape-5-day": {
+    "title": "5-Day High Atlas Luxury Cycling Escape",
+    "description": "Pair scenic High Atlas road rides and traditional villages with a private luxury cycling escape shaped around your group. Ask about private dates."
+  },
+  "/cycling-trips/trip/high-atlas-road-cycling-tour-6-day": {
+    "title": "6-Day High Atlas Road Cycling Tour",
+    "description": "Ride winding paved roads, mountain climbs and traditional village landscapes on a six-day High Atlas road cycling escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/hike-bike-toubkal-agafay-8-day": {
+    "title": "8-Day Hike & Bike: Toubkal & Agafay",
+    "description": "Combine a trek towards the Toubkal summit with cycling through the Imlil valleys and rocky Agafay tracks. Ask about private dates."
+  },
+  "/cycling-trips/trip/imlil-and-ouirgane-emtb-adventures-flexible-duration": {
+    "title": "Imlil & Ouirgane e-MTB Adventures",
+    "description": "Discover Imlil’s mountain trails and the red-earth scenery of Ouirgane on a flexible electric-assisted cycling adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/imlil-and-toubkal-road-cycling-escape-3-day": {
+    "title": "3-Day Imlil and Toubkal Road Cycling Escape",
+    "description": "Ride through Imlil and the Toubkal foothills, exploring scenic High Atlas roads and mountain villages over three days. Ask about private dates."
+  },
+  "/cycling-trips/trip/imlil-enduro-biking-day-tour": {
+    "title": "1-Day Imlil Enduro Biking Tour",
+    "description": "Take on selected enduro trails around Imlil and Tamatert on a guided day of mountain biking. Ask about private dates."
+  },
+  "/cycling-trips/trip/imlil-valley-cycling-experience-1-day": {
+    "title": "1-Day Imlil Valley Cycling Experience in Morocco",
+    "description": "Explore the Imlil Valley’s mountain tracks, scenic roads and traditional villages on a guided day trip from Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/luxury-family-cycling-holiday-6-day": {
+    "title": "6-Day Luxury Family Cycling Holiday in Morocco",
+    "description": "Share a private cycling holiday in the Atlas, with scenic routes and village discoveries planned around your family. Ask about private dates."
+  },
+  "/cycling-trips/trip/magic-carpet-trail-descent-2-day": {
+    "title": "2-Day Magic Carpet Trail Descent in Morocco",
+    "description": "Ride the Magic Carpet route and flowing village singletrack around Oukaïmeden and the Ourika Valley on a compact MTB escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/magic-of-morocco-road-cycling-adventure-7-day": {
+    "title": "7-Day Magic of Morocco Road Cycling Adventure",
+    "description": "Discover Marrakech and guided Atlas road rides, including the climb towards the Oukaïmeden plateau. Ask about private dates."
+  },
+  "/cycling-trips/trip/marrakech-and-high-atlas-mtb-tour-4-day": {
+    "title": "4-Day Marrakech and High Atlas Mountain Bike Tour",
+    "description": "Discover High Atlas valleys, mountain tracks and Amazigh villages on a four-day guided mountain bike adventure from Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/marrakech-atlas-road-cycling-3-day": {
+    "title": "3-Day Marrakech Atlas Road Cycling",
+    "description": "Challenge yourself on mountain roads from Marrakech through Asni and Ourika towards Oukaïmeden. Ask about private dates."
+  },
+  "/cycling-trips/trip/marrakech-countryside-family-cycling-3-day": {
+    "title": "3-Day Marrakech Countryside Family Cycling",
+    "description": "Explore the quiet rural tracks and traditional villages around Marrakech on a relaxed three-day family cycling journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/marrakech-emtb-adventure-1-day": {
+    "title": "1-Day Marrakech E-MTB Adventure in Morocco",
+    "description": "Experience electric-assisted riding through Atlas foothill trails and rural landscapes on a guided day trip from Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/marrakech-family-mountain-bike-ride-1-day": {
+    "title": "1-Day Marrakech Family Mountain Bike Ride",
+    "description": "Discover quiet countryside tracks and rural landscapes beyond Marrakech on a guided mountain bike day adapted to your family. Ask about private dates."
+  },
+  "/cycling-trips/trip/marrakech-group-cycling-escape-2-to-4-days": {
+    "title": "2–4-Day Marrakech Group Cycling Escape",
+    "description": "Discover Marrakech and its surrounding countryside on a flexible private group cycling escape towards the Atlas foothills. Ask about private dates."
+  },
+  "/cycling-trips/trip/marrakech-to-atlas-cycling-escape-2-day": {
+    "title": "2-Day Marrakech to Atlas Cycling Escape",
+    "description": "Escape Marrakech for two days of rural cycling tracks, mountain foothill scenery and an overnight stay. Ask about private dates."
+  },
+  "/cycling-trips/trip/marrakech-to-essaouira-gravel-bike-tour-5-day": {
+    "title": "5-Day Marrakech to Essaouira Gravel Bike Tour",
+    "description": "Ride west through Chichaoua and open countryside tracks towards Essaouira and the Atlantic coast. Ask about private dates."
+  },
+  "/cycling-trips/trip/mixed-ability-private-cycling-break-3-to-5-days": {
+    "title": "3–5-Day Mixed Ability Private Cycling Break in Morocco",
+    "description": "Bring riders of different abilities together on a flexible Atlas cycling break with routes chosen around your group's needs. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-cycling-adventure-4-day": {
+    "title": "4-Day Morocco Cycling Adventure",
+    "description": "Discover the countryside beyond Marrakech on a four-day ride through the Atlas Mountains and scenic rural roads. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-emtb-tour-3-day": {
+    "title": "3-Day Morocco E-MTB Tour",
+    "description": "Discover the village trails and mountain scenery of Imlil and Azzaden with electric assistance on a three-day escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-enduro-heaven-pure-atlas-singletrack-8-day": {
+    "title": "8-Day Morocco Enduro Heaven",
+    "description": "Explore Atlas singletrack from a centre-based enduro itinerary linking Ouirgane, Imlil, remote valleys and the Kik Plateau. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-family-cycling-week-7-day": {
+    "title": "7-Day Morocco Family Cycling Week",
+    "description": "Share a week of family-friendly cycling through Atlas valleys and the countryside around Marrakech. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-family-e-bike-tour-4-day": {
+    "title": "4-Day Morocco Family E-Bike Tour",
+    "description": "Discover the Atlas Mountains together on an E-bike adventure adapted to your family's experience, pace and interests. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-gravel-bike-tour-atlas-to-anti-atlas-7-day": {
+    "title": "7-Day Morocco Gravel Bike Tour: Atlas to Anti-Atlas",
+    "description": "Cross the High Atlas and Anti-Atlas from Marrakech, exploring southern gravel landscapes on your way towards Agadir. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-gravel-group-journey-4-to-6-days": {
+    "title": "4–6-Day Morocco Gravel Group Journey",
+    "description": "Ride changing gravel tracks, rural roads and mountain routes on a flexible group journey through Morocco. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-luxury-cycling-tour-7-day": {
+    "title": "7-Day Morocco Luxury Cycling Tour",
+    "description": "Combine private cycling through beautiful Atlas valleys and traditional villages with carefully planned accommodation and comfort. Ask about private dates."
+  },
+  "/cycling-trips/trip/morocco-luxury-cycling-week-7-day": {
+    "title": "7-Day Morocco Luxury Cycling Week",
+    "description": "Discover Morocco’s mountain roads and traditional villages on a week of private cycling with thoughtful travel arrangements. Ask about private dates."
+  },
+  "/cycling-trips/trip/moroccos-atlas-mountain-gravel-bike-tour-9-day": {
+    "title": "9-Day Morocco’s Atlas Mountain Gravel Bike Tour",
+    "description": "Ride demanding gravel stages through Dades, high Atlas passes, Imilchil, Anergui and Happy Valley on an extended mountain adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/mountain-biking-atlas-mountains-8-day": {
+    "title": "8-Day Mountain Biking Tour, Atlas Mountains",
+    "description": "Discover remote Atlas valleys, traditional Amazigh settlements and mountain trails on a multi-day mountain biking journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/mtb-tour-atlas-mountains-2-day": {
+    "title": "2-Day MTB Tour Atlas Mountains",
+    "description": "Spend two days on mountain trails and village tracks around Imlil, with sweeping views of the High Atlas. Ask about private dates."
+  },
+  "/cycling-trips/trip/ouirgane-boutique-cycling-weekend-2-day": {
+    "title": "2-Day Ouirgane Boutique Cycling Weekend",
+    "description": "Unwind in Ouirgane on a two-day boutique cycling weekend featuring quiet valley routes and scenic mountain foothills. Ask about private dates."
+  },
+  "/cycling-trips/trip/ouirgane-valley-family-mtb-escape-2-day": {
+    "title": "2-Day Ouirgane Valley Family MTB Escape",
+    "description": "Share two days of rural tracks, traditional villages and mountain scenery in the Ouirgane Valley at your family’s pace. Ask about private dates."
+  },
+  "/cycling-trips/trip/oukaimeden-enduro-mtb-tour-4-day": {
+    "title": "4-Day Oukaïmeden Enduro MTB Tour in Morocco",
+    "description": "Explore Oukaïmeden and Imlil on an enduro ride through natural mountain trails and challenging High Atlas descents. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-atlas-mountain-bike-weekend-2-to-3-days": {
+    "title": "2–3-Day Private Atlas Mountain Bike Weekend",
+    "description": "Share a private mountain bike weekend in the Atlas, with selected singletrack and valley trails tailored to your group. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-cycling-holiday-from-marrakech-custom-itinerary": {
+    "title": "Private Cycling Holiday from Marrakech",
+    "description": "Design a private cycling holiday from Marrakech, choosing your preferred riding discipline, dates and Moroccan landscapes. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-emtb-group-holiday-3-to-5-days": {
+    "title": "3–5-Day Private E-MTB Group Holiday in Morocco",
+    "description": "Share electric-assisted rides through Atlas trails and valley scenery on a flexible private group holiday. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-emtb-holidays-private-itinerary": {
+    "title": "Private e-MTB Holidays in Morocco",
+    "description": "Design a private E-MTB holiday around your available dates, riding ability and preferred Atlas or Moroccan landscapes. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-family-mtb-holiday-in-morocco-5-day": {
+    "title": "5-Day Private Family MTB Holiday in Morocco",
+    "description": "Spend five days discovering Atlas mountain trails and village landscapes on a private MTB holiday adapted to your family. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-luxury-cycling-holiday-morocco-7-day": {
+    "title": "7-Day Private Luxury Cycling Holiday Morocco",
+    "description": "Design a luxury week of private cycling through mountain roads, quiet valleys and traditional Moroccan villages. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-luxury-endurance-cycling-camp-7-day": {
+    "title": "7-Day Private Luxury Endurance Cycling Camp in Morocco",
+    "description": "Build endurance on selected Atlas roads with a private cycling camp tailored to your training goals and recovery. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-morocco-gravel-holiday-5-day": {
+    "title": "5-Day Private Morocco Gravel Holiday",
+    "description": "Create a private gravel adventure through selected Moroccan regions, balancing mountain scenery, rural roads and your preferred riding pace."
+  },
+  "/cycling-trips/trip/private-morocco-road-cycling-holiday-7-day": {
+    "title": "7-Day Private Morocco Road Cycling Holiday",
+    "description": "Plan a private week of road cycling through mountain roads, rural valleys and Morocco’s changing landscapes. Ask about private dates."
+  },
+  "/cycling-trips/trip/private-road-cycling-tour-4-to-7-days": {
+    "title": "4–7-Day Private Road Cycling Tour in Morocco",
+    "description": "Enjoy a flexible private road cycling holiday on scenic paved mountain roads, countryside routes and rewarding climbs. Ask about private dates."
+  },
+  "/cycling-trips/trip/road-cycling-from-marrakech-1-day": {
+    "title": "1-Day Road Cycling from Marrakech",
+    "description": "Leave Marrakech for a day of road cycling through the surrounding countryside and towards the Atlas foothills. Ask about private dates."
+  },
+  "/cycling-trips/trip/saghro-cycling-adventure-7-day": {
+    "title": "7-Day Saghro Cycling Adventure",
+    "description": "Discover Jebel Saghro’s rugged tracks, dramatic rock formations and dry valleys on a mountain cycling expedition. Ask about private dates."
+  },
+  "/cycling-trips/trip/sahara-cycling-expedition-7-day": {
+    "title": "7-Day Sahara Cycling Expedition",
+    "description": "Cross the High Atlas towards Ouarzazate and the Draa Valley, exploring the changing landscapes of Morocco’s great south. Ask about private dates."
+  },
+  "/cycling-trips/trip/sahara-edge-luxury-cycling-expedition-7-day": {
+    "title": "7-Day Sahara Edge Luxury Cycling Expedition",
+    "description": "Ride towards the Sahara edge through Atlas foothills and southern landscapes on a private luxury cycling expedition. Ask about private dates."
+  },
+  "/cycling-trips/trip/skoura-palm-groves-and-kasbahs-ride-3-day": {
+    "title": "3-Day Skoura Palm Groves and Kasbahs Ride in Morocco",
+    "description": "Explore Skoura’s palm groves, countryside and historic kasbah landscapes on a private three-day cycling escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/south-morocco-e-bike-tour-8-day": {
+    "title": "8-Day South Morocco E-Bike Tour",
+    "description": "Discover southern Morocco’s remote valleys, mountain landscapes and traditional villages on a private eight-day E-bike adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/south-morocco-gravel-expedition-5-day": {
+    "title": "5-Day South Morocco Gravel Expedition",
+    "description": "Discover southern Morocco’s remote gravel roads, traditional settlements and mountain landscapes on a private five-day expedition. Ask about private dates."
+  },
+  "/cycling-trips/trip/south-morocco-road-cycling-journey-6-day": {
+    "title": "6-Day South Morocco Road Cycling Journey",
+    "description": "Explore the distinctive scenery of the Anti-Atlas and Souss on a six-day road cycling journey through southern Morocco. Ask about private dates."
+  },
+  "/cycling-trips/trip/tafraoute-and-anti-atlas-boutique-cycling-5-day": {
+    "title": "5-Day Tafraoute and Anti-Atlas Boutique Cycling",
+    "description": "Discover Tafraoute’s granite mountains, Amazigh villages and quiet Anti-Atlas roads on a private boutique cycling holiday. Ask about private dates."
+  },
+  "/cycling-trips/trip/three-day-atlas-e-bike-escape-3-day": {
+    "title": "3-Day Atlas E-Bike Escape",
+    "description": "Explore rural valleys, mountain tracks and traditional village routes with electric assistance on a three-day High Atlas escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/three-valley-e-bike-tour-3-day": {
+    "title": "3-Day Three Valleys E-Bike Tour in Morocco",
+    "description": "Discover the scenery of three Atlas valleys and mountain villages on a guided electric mountain bike escape. Ask about private dates."
+  },
+  "/cycling-trips/trip/three-valleys-gravel-tour-4-day": {
+    "title": "4-Day Three Valleys Gravel Tour in Morocco",
+    "description": "Explore mountain roads and village tracks through the Asni, Taha and Ourika valleys on a four-day gravel adventure. Ask about private dates."
+  },
+  "/cycling-trips/trip/tizi-n-test-luxury-cycling-journey-4-day": {
+    "title": "4-Day Tizi n’Test Luxury Cycling Journey in Morocco",
+    "description": "Explore winding High Atlas roads and mountain villages around the Tizi n’Test region on a luxury cycling journey. Ask about private dates."
+  },
+  "/cycling-trips/trip/tizi-n-test-mountain-pass-ride-1-day": {
+    "title": "1-Day Tizi n'Test Mountain Pass Ride in Morocco",
+    "description": "Take on the winding mountain roads towards Tizi n’Test, enjoying sweeping views and a rewarding High Atlas climbing challenge. Ask about private dates."
+  },
+  "/cycling-trips/trip/todra-and-dades-luxury-road-journey-6-day": {
+    "title": "6-Day Todra and Dades Luxury Road Journey in Morocco",
+    "description": "Ride the dramatic Dades and Todra landscapes on a private luxury road cycling journey through southern Morocco. Ask about private dates."
+  },
+  "/cycling-trips/trip/toubkal-and-mgoun-mtb-expedition-10-day": {
+    "title": "10-Day Toubkal & M'Goun MTB Expedition",
+    "description": "Connect the mountain landscapes of Toubkal and M’Goun on an extended MTB expedition through remote valleys and natural trails. Ask about private dates."
+  },
+  "/cycling-trips/trip/toubkal-cycling-adventure-5-day": {
+    "title": "5-Day Toubkal Cycling Adventure",
+    "description": "Discover the Toubkal foothills around Imlil on mountain trails and valley tracks framed by soaring High Atlas scenery. Ask about private dates."
+  },
+  "/cycling-trips/trip/toubkal-road-circuit-tichka-tizi-ntest-6-day": {
+    "title": "6-Day Toubkal Road Circuit: Tichka & Tizi n’Test",
+    "description": "Cross the High Atlas over Tizi n’Tichka and Tizi n’Test on a road circuit through kasbah and saffron country. Ask about private dates."
+  },
+  "/cycling-trips/trip/women-cycling-atlas-mountains-6-day": {
+    "title": "6-Day Women’s Cycling Atlas Mountains Tour",
+    "description": "Discover the trails around Imlil and traditional Amazigh villages on a women’s cycling journey through scenic High Atlas valleys. Ask about private dates."
+  },
+  "/destinations": {
+    "title": "Where to Cycle in Morocco | Cycling Destinations",
+    "description": "Explore Morocco’s cycling regions, from the Atlas Mountains and Imlil to Agafay, the Sahara, Anti-Atlas and Atlantic Coast. Find your ideal riding terrain."
+  },
+  "/destinations/agafay-desert": {
+    "title": "Agafay Desert Cycling | Bike Tours from Marrakech",
+    "description": "Ride the rocky landscapes of Agafay near Marrakech. Explore mountain bike, electric bike and gravel rides on open tracks and foothill routes."
+  },
+  "/destinations/anti-atlas": {
+    "title": "Anti-Atlas Cycling Tours | Southern Morocco",
+    "description": "Explore the Anti-Atlas by MTB, gravel or road bike. Discover dramatic rocky landscapes, quiet roads and remote villages on private southern Morocco tours."
+  },
+  "/destinations/atlantic-coast": {
+    "title": "Atlantic Coast Cycling Morocco | Essaouira & Beyond",
+    "description": "Discover coastal roads, argan country and rural tracks near Essaouira and Morocco’s Atlantic Coast. Explore guided road, gravel and cycling journeys."
+  },
+  "/destinations/atlas-mountains": {
+    "title": "Atlas Mountains Cycling | MTB, E-MTB, Gravel & Road",
+    "description": "Explore Morocco’s High Atlas Mountains by bike, from village singletrack to high passes and mountain roads. Discover local guided cycling tours."
+  },
+  "/destinations/imlil": {
+    "title": "Imlil Valley Cycling Tours | Local Riding Guide",
+    "description": "Discover routes around Imlil Valley, Morocco, from MTB trails and village tracks to electric bike journeys. Compare rides guided by local experts."
+  },
+  "/destinations/imlil-toubkal": {
+    "title": "Imlil & Toubkal Cycling | High Atlas Mountain Trails",
+    "description": "Discover cycling around Imlil and Mount Toubkal, with traditional villages, terraced valleys, rocky tracks and mountain trails in Morocco’s High Atlas."
+  },
+  "/destinations/marrakech": {
+    "title": "Cycling in Marrakech | Bike Tours & Day Rides",
+    "description": "Find cycling tours near Marrakech, from countryside rides and Agafay desert tracks to multi-day adventures into the High Atlas Mountains."
+  },
+  "/destinations/sahara-desert": {
+    "title": "Sahara Desert Cycling Tours | Southern Morocco",
+    "description": "Explore southern Morocco by bike, linking desert-edge routes, dry valleys and oasis landscapes. Discover private cycling expeditions towards the Sahara."
+  },
+  "/destinations/toubkal": {
+    "title": "Mount Toubkal Cycling | Morocco’s High Atlas",
+    "description": "Discover cycling experiences in the foothills of Mount Toubkal, with mountain villages, rugged valleys and routes arranged around your riding ability."
+  },
+  "/e-bike-tour-atlas-mountains": {
+    "title": "Atlas Mountains E-Bike Tours | Electric MTB Guide",
+    "description": "Discover guided electric bike rides around Imlil, Toubkal and Ouirgane. Compare Atlas day tours and longer E-MTB trips with local guides."
+  },
+  "/enduro-mtb-biking-tour-morocco": {
+    "title": "Enduro MTB Tours Morocco | Technical Atlas Trails",
+    "description": "Explore enduro mountain biking in the High Atlas, with natural singletrack, technical descents and private routes suited to your experience."
+  },
+  "/events": {
+    "title": "Morocco Cycling Events, Group Rides & Training Camps",
+    "description": "Explore Morocco cycling events, group expeditions, club rides and training camps. Ask our local team about private dates, formats and availability."
+  },
+  "/events/agafay-desert-cycling-challenge": {
+    "title": "Agafay Desert Cycling Challenge | Morocco Event",
+    "description": "Explore a private cycling challenge in Agafay near Marrakech, with rocky desert terrain and riding arrangements tailored to your group."
+  },
+  "/events/atlantic-coast-cycling-weekend": {
+    "title": "Atlantic Coast Cycling Expedition | Morocco Event",
+    "description": "Discover a three-day cycling expedition near Morocco's Atlantic Coast, with open roads, coastal scenery and riding routes arranged for your group."
+  },
+  "/events/atlas-mountains-mtb-gathering": {
+    "title": "Atlas Mountains MTB Gathering | Morocco Cycling Event",
+    "description": "Share guided mountain bike rides, natural trails and High Atlas scenery with fellow riders. Enquire about dates and group arrangements in Morocco."
+  },
+  "/events/marrakech-cycling-retreat-one-day": {
+    "title": "Marrakech Cycling Retreat | One-Day Event",
+    "description": "Plan a one-day cycling retreat near Marrakech with local riding knowledge. Discuss route, pace, refreshments and group arrangements."
+  },
+  "/events/marrakech-to-sahara-e-mtb-caravan": {
+    "title": "Marrakech to Sahara E-MTB Caravan | Morocco Event",
+    "description": "Explore an electric mountain bike caravan from Marrakech towards southern Morocco. Discuss route, battery planning and support for your group."
+  },
+  "/events/morocco-cycling-training-camp": {
+    "title": "Morocco Cycling Training Camp | Private Team Event",
+    "description": "Plan a cycling training camp in Morocco around your team’s riding objectives, daily workload, destination, accommodation and recovery needs."
+  },
+  "/events/morocco-desert-cycling-expedition": {
+    "title": "Morocco Desert Cycling Expedition | Gravel & MTB Event",
+    "description": "Ride remote southern Morocco on a group cycling expedition combining gravel and mountain biking. Discover desert-edge tracks and mountain landscapes."
+  },
+  "/events/morocco-gravel-bike-caravan": {
+    "title": "Morocco Gravel Bike Caravan | Group Cycling Event",
+    "description": "Explore a multi-day gravel caravan through Morocco’s mountain landscapes, rural tracks and traditional villages. Ask about group dates and support."
+  },
+  "/events/private-group-team-cycling-event": {
+    "title": "Private Cycling Events in Morocco | Groups & Teams",
+    "description": "Organise a tailored group or team cycling event in Morocco with MTB, E-MTB, gravel or road riding options, route planning and local support."
+  },
+  "/events/school-cycling-sahara-expedition": {
+    "title": "School Sahara Cycling Expedition | Morocco Group Event",
+    "description": "Explore a school group cycling expedition in southern Morocco. Discuss a suitable itinerary, preparation, support and travel arrangements."
+  },
+  "/events/winter-cycling-training-camp": {
+    "title": "Winter Road Cycling Training Camp Morocco | Private Event",
+    "description": "Plan an eight-day winter road cycling training format in Morocco, with progressive riding days, recovery time and arrangements matched to your group."
+  },
+  "/events/women-cycling-tour": {
+    "title": "Women’s Cycling Tour Morocco | Group Adventure",
+    "description": "Discover an eight-day women-focused cycling adventure in Morocco. Discuss your preferred route, pace, dates and local trip support."
+  },
+  "/gravel-bike-tour-in-the-high-atlas-mountains": {
+    "title": "High Atlas Gravel Bike Tours | Route Guide Morocco",
+    "description": "Discover High Atlas gravel cycling on rural tracks, mountain roads and remote valley routes. Explore private gravel itineraries with local knowledge."
+  },
+  "/gravel-bike-tours-morocco": {
+    "title": "Gravel Bike Tours Morocco | Local Route & Planning Guide",
+    "description": "Compare Morocco gravel tours through Atlas valleys, desert landscapes and rural roads. Learn how to choose terrain, distance and daily support."
+  },
+  "/guided-mountain-bike-holidays-morocco": {
+    "title": "Guided MTB Holidays Morocco | Multi-Day Adventure Guide",
+    "description": "Explore guided mountain bike holidays across the High Atlas, Anti-Atlas and Jbel Saghro, with singletrack, mountain villages and local trip support."
+  },
+  "/guides": {
+    "title": "Morocco Cycling Guides | Atlas MTB & Trip Planning",
+    "description": "Explore expert cycling guides for Morocco, covering Marrakech day rides, High Atlas singletrack, electric bikes, gravel, road routes and private holidays."
+  },
+  "/journal": {
+    "title": "Morocco Cycling Journal | Ride Guides & Travel Advice",
+    "description": "Plan your Morocco cycling holiday with local riding guides, route advice, equipment tips and destination articles for MTB, E-MTB, gravel and road cyclists."
+  },
+  "/journal/agafay-desert-day-trips-cycling-guide": {
+    "title": "Agafay Desert Day Trips: Cycling Guide",
+    "description": "Discover Agafay Desert day rides near Marrakech. Learn about rocky terrain, suitable bikes, weather and how to plan a rewarding guided cycling trip."
+  },
+  "/journal/atlas-mountains-e-bike-tours": {
+    "title": "Atlas Mountains E-Bike Tours",
+    "description": "Explore electric mountain bike tours in Morocco’s Atlas Mountains. Learn how to plan climbs, battery range, trail choice and support for your ride."
+  },
+  "/journal/berber-villages-high-atlas-cycling-culture": {
+    "title": "Berber Villages of the High Atlas: Cycling & Cultural Guide",
+    "description": "Discover Amazigh village life on a cycling journey through Morocco’s High Atlas, with tips for respectful riding, local hospitality and cultural encounters."
+  },
+  "/journal/best-cycling-routes-from-marrakech": {
+    "title": "Best Cycling Routes From Marrakech",
+    "description": "Compare cycling routes from Marrakech, including Agafay desert tracks, countryside loops and Atlas foothills. Choose the right ride for your experience."
+  },
+  "/journal/best-mountain-bike-trails-morocco": {
+    "title": "Best Mountain Bike Trails in Morocco",
+    "description": "Morocco offers a wide variety of mountain-bike experiences, from High Atlas singletrack and old village paths to dry foothill tracks and rugged southern routes."
+  },
+  "/journal/best-mtb-trails-atlas-mountains": {
+    "title": "The Best MTB Trails in the Atlas Mountains",
+    "description": "Explore the kinds of High Atlas terrain that make Morocco rewarding for mountain bikers—from rocky traverses and village tracks to flowing singletrack and long descents."
+  },
+  "/journal/best-time-to-cycle-morocco": {
+    "title": "Best Time to Cycle in Morocco: Season & Region Guide",
+    "description": "Find the best season to cycle in Morocco by region and ride style. Compare High Atlas altitude, desert heat, coastal weather and route conditions."
+  },
+  "/journal/best-time-visit-morocco-cycling": {
+    "title": "When to Visit Morocco for a Cycling Holiday",
+    "description": "Planning a Morocco cycling holiday? Compare the seasons for the High Atlas, Marrakech, Agafay, the Sahara and Atlantic Coast before choosing your dates."
+  },
+  "/journal/bring-your-bike-to-morocco": {
+    "title": "Taking Your Bike to Morocco: Flights, Packing and Transfers",
+    "description": "Taking your own bike to Morocco? Learn what to check about airline bicycle rules, protective packing, airport transfers and preparing your bike for the ride."
+  },
+  "/journal/complete-e-bike-cycling-morocco": {
+    "title": "E-Bike Cycling in Morocco: Complete Rider’s Guide",
+    "description": "Plan an electric bike holiday in Morocco, from Atlas climbs to rural tracks and desert journeys. Learn about bike choice, battery range and trip support."
+  },
+  "/journal/complete-gravel-bike-morocco": {
+    "title": "Gravel Biking in Morocco: Complete Rider’s Guide",
+    "description": "Discover gravel biking in Morocco: mixed surfaces, mountain tracks and quiet roads. Learn how to choose a suitable bike, route, pace and support."
+  },
+  "/journal/complete-high-atlas-mountains-cycling-guide": {
+    "title": "Complete High Atlas Mountains Cycling Guide",
+    "description": "Plan a more rewarding ride through Morocco’s High Atlas with a clear view of the terrain, seasons, altitude, cycling styles and practical details that shape a trip."
+  },
+  "/journal/cycling-atlantic-coast": {
+    "title": "Discovering Morocco by Bike Along the Atlantic Coast",
+    "description": "Explore Morocco’s Atlantic Coast by bike, with open coastal roads, rural tracks and a different rhythm from the Atlas. Plan routes around wind and terrain."
+  },
+  "/journal/cycling-difficulty-morocco": {
+    "title": "How Difficult Is Cycling in Morocco?",
+    "description": "How hard is cycling in Morocco? Compare daily distances, climbing, terrain, altitude and support so you can select a tour suited to your experience."
+  },
+  "/journal/cycling-essaouira-atlantic-coast": {
+    "title": "Cycling Essaouira & the Atlantic Coast",
+    "description": "Explore Essaouira and the Atlantic Coast by bike, linking rural roads, open landscapes and coastal routes. Plan your daily effort, wind and riding season."
+  },
+  "/journal/cycling-morocco-november": {
+    "title": "Cycling Morocco in November",
+    "description": "Planning to cycle in Morocco in November? Compare mountain, desert and coastal conditions, clothing and route flexibility before booking your ride."
+  },
+  "/journal/cycling-morocco-october": {
+    "title": "Cycling Morocco in October",
+    "description": "Discover what to consider for an October cycling trip in Morocco, from changing Atlas temperatures to desert routes, daily stages and clothing."
+  },
+  "/journal/cycling-morocco-september": {
+    "title": "Cycling Morocco in September",
+    "description": "Explore September cycling in Morocco with advice on mountain altitude, regional temperatures, route selection and preparing for changing conditions."
+  },
+  "/journal/cycling-tour-from-marrakech": {
+    "title": "Planning a Cycling Tour from Marrakech",
+    "description": "Find cycling options from Marrakech, from day rides to Atlas escapes and multi-day adventures. Compare terrain, riding level and practical transfers."
+  },
+  "/journal/desert-cycling-preparation": {
+    "title": "Preparing for a Desert Cycling Expedition",
+    "description": "Desert cycling rewards careful preparation. Open terrain, exposed tracks and long gaps between services mean route logistics are just as important as bike fitness."
+  },
+  "/journal/ebike-touring-morocco-ride-further": {
+    "title": "E-Bike Touring in Morocco: Ride Further, Climb Higher",
+    "description": "Discover how e-bike assistance can open up longer routes and shared cycling days in Morocco. Plan battery range, daily effort and terrain for your group."
+  },
+  "/journal/emtb-tours-morocco": {
+    "title": "E-MTB Tours in Morocco: A Complete Rider's Guide",
+    "description": "Explore electric mountain bike adventures in Morocco, with advice on mountain terrain, rider experience, realistic battery planning and local support."
+  },
+  "/journal/enduro-riding-morocco": {
+    "title": "Enduro Riding in Morocco",
+    "description": "Discover enduro mountain biking in Morocco, from technical Atlas descents to rugged natural trails. Explore route suitability, bike setup and preparation."
+  },
+  "/journal/family-cycling-holidays-morocco": {
+    "title": "Family Cycling Holidays in Morocco",
+    "description": "Plan a family cycling holiday in Morocco around ages, confidence, distances and daily breaks. Discover gentle valley rides and practical support options."
+  },
+  "/journal/gravel-bike-tour-morocco-setup": {
+    "title": "Gravel Bike Tours in Morocco: Routes, Surfaces and Setup",
+    "description": "Compare gravel bike tour routes in Morocco and prepare for mixed surfaces, mountain climbing, remote stages and changing conditions."
+  },
+  "/journal/gravel-cycling-in-morocco": {
+    "title": "Gravel Cycling in Morocco: Route Planning & Support",
+    "description": "Compare Morocco’s gravel routes by terrain and region, and learn how to plan realistic daily stages, water, food and mechanical support on remote tracks."
+  },
+  "/journal/gravel-cycling-morocco": {
+    "title": "Gravel Cycling Morocco: Bike Setup & Terrain Guide",
+    "description": "Plan your Morocco gravel cycling adventure with advice on bike setup, tyres, mixed surfaces, mountain routes, climbing and multi-day preparation."
+  },
+  "/journal/high-atlas-mountain-biking-technical-trails": {
+    "title": "High Atlas Mountain Biking Routes: Technical Trails",
+    "description": "Explore technical mountain biking in the High Atlas. Learn how to assess trails, choose lines, match difficulty to experience and prepare your equipment."
+  },
+  "/journal/high-atlas-mountains-singletrack": {
+    "title": "High Atlas Singletrack: Morocco MTB Trail Guide",
+    "description": "Discover Morocco’s High Atlas singletrack, from narrow village paths to rocky traverses and flowing descents. Plan a ride suited to your confidence."
+  },
+  "/journal/high-atlas-mtb-guide": {
+    "title": "A Rider’s Guide to Mountain Biking in the High Atlas",
+    "description": "The High Atlas offers a varied mountain-bike experience, with rugged tracks, village paths, narrow singletrack and long descents between changes in elevation."
+  },
+  "/journal/high-atlas-trails-techniques-training": {
+    "title": "Mountain Biking the High Atlas: Trails, Techniques & Training",
+    "description": "Prepare for High Atlas mountain biking with advice on technical skills, climbing, descents, fitness and choosing routes suited to your experience."
+  },
+  "/journal/imlil-mount-toubkal-cycling": {
+    "title": "Imlil and Mount Toubkal Cycling",
+    "description": "Discover cycling around Imlil and Mount Toubkal, with local advice on mountain valleys, approach roads, elevation, trail difficulty and route planning."
+  },
+  "/journal/jbel-saghro-cycling": {
+    "title": "Jbel Saghro Cycling",
+    "description": "Explore Jbel Saghro by bike, with remote rocky tracks, open southern landscapes and rugged desert-edge terrain. Learn how to plan your riding stages."
+  },
+  "/journal/luxury-biking-morocco": {
+    "title": "Luxury Biking Morocco: A Guide to Exceptional Cycling Holidays",
+    "description": "Discover how to plan an exceptional private cycling holiday in Morocco, combining the Atlas Mountains, Marrakech countryside, personalised routes and stays."
+  },
+  "/journal/luxury-cycling-holidays-morocco": {
+    "title": "Luxury Cycling Holidays in Morocco",
+    "description": "Find out what makes a premium Morocco cycling holiday, from tailored daily rides and considered accommodation to transfers, guiding and practical support."
+  },
+  "/journal/marrakech-bike-rental-what-to-check": {
+    "title": "Bike Rental in Marrakech: What Cyclists Should Check",
+    "description": "Hiring a bike in Marrakech? Use this guide to check fit, condition, equipment, route suitability, rental terms and transport before you ride."
+  },
+  "/journal/marrakech-to-atlas-mountains-by-bike": {
+    "title": "Marrakech to Atlas Mountains by Bike",
+    "description": "Plan a cycling journey from Marrakech towards the Atlas Mountains. Compare foothill day rides, mountain transfers and multi-day cycling itineraries."
+  },
+  "/journal/morocco-atlas-mtb-trip-preparation": {
+    "title": "Preparing for an Atlas Mountain Bike Trip in Morocco",
+    "description": "Prepare for an Atlas MTB trip with route-specific fitness, bike setup, clothing, hydration and practical planning for consecutive mountain days."
+  },
+  "/journal/morocco-cycling-tour-booking-checklist": {
+    "title": "Morocco Cycling Tour Checklist: What to Confirm Before Booking",
+    "description": "Use this practical checklist to compare Morocco cycling tours, understand the itinerary and confirm what is included before you book."
+  },
+  "/journal/morocco-cycling-tour-cost": {
+    "title": "Morocco Cycling Tour Cost: What Affects the Price?",
+    "description": "What affects the cost of a cycling tour in Morocco? Compare guiding, accommodation, transport, bike hire and support to understand what each quote includes."
+  },
+  "/journal/morocco-e-bike-tour-battery-planning": {
+    "title": "E-Bike Tours in Morocco: Battery Range and Charging",
+    "description": "Plan an e-bike tour in Morocco with a realistic approach to battery range, mountain climbing, charging stops, equipment and support."
+  },
+  "/journal/morocco-gravel-cycling-guide": {
+    "title": "Gravel Cycling in Morocco: Roads, Tracks and Preparation",
+    "description": "Morocco offers gravel riders a changing mix of quiet paved roads, firm dirt, rural tracks and rougher stretches through mountain foothills and open landscapes."
+  },
+  "/journal/morocco-road-cycling-holidays": {
+    "title": "Morocco Road Cycling Holidays",
+    "description": "Morocco gives road cyclists a varied setting for long climbs, quiet rural stretches, mountain valleys and point-to-point journeys."
+  },
+  "/journal/mtb-or-emtb-morocco": {
+    "title": "MTB or E-MTB in Morocco: Which Ride Suits You?",
+    "description": "The right bike depends on the routes you want to ride, your experience, the amount of climbing you enjoy and the practical support available."
+  },
+  "/journal/mtb-tour-marrakech": {
+    "title": "MTB Tour From Marrakech: Trails, Routes & Planning",
+    "description": "Explore mountain bike tours from Marrakech, with a guide to foothill tracks, nearby mountain trails, riding levels, transfers and planning your MTB trip."
+  },
+  "/journal/mtb-tour-morocco-route-selection": {
+    "title": "Mountain Bike Tours in Morocco: How to Choose Your Route",
+    "description": "Compare Morocco MTB routes by terrain, riding level, daily effort and support so you can choose an Atlas or southern Morocco itinerary that suits your group."
+  },
+  "/journal/planning-multi-day-cycling-tours": {
+    "title": "Planning Multi-Day Cycling Tours in Morocco",
+    "description": "Plan a multi-day cycling tour in Morocco around realistic distance, elevation, terrain, recovery, accommodation, transfers and support for your group."
+  },
+  "/journal/private-cycling-tours-morocco-guide": {
+    "title": "Private Cycling Tours in Morocco: How to Plan Your Trip",
+    "description": "Learn how private cycling tours in Morocco can be planned around your dates, group size, bike style, preferred terrain and level of support."
+  },
+  "/journal/road-bike-morocco": {
+    "title": "Road Biking in Morocco: Routes & Riding Advice",
+    "description": "From the mountain roads of the High Atlas to quiet rural valleys and the landscapes surrounding Marrakech, Morocco offers a rewarding setting for road cycling."
+  },
+  "/journal/sahara-desert-ebike-adventure": {
+    "title": "Sahara Desert E-Bike Adventure",
+    "description": "An electric mountain-bike journey around Morocco’s desert regions can bring together stony plateaus, desert-edge tracks, oasis landscapes and remote roads."
+  },
+  "/journal/scenic-cycling-routes-morocco": {
+    "title": "Scenic Cycling Routes: The Best Views in Morocco",
+    "description": "Discover scenic cycling routes in Morocco, from High Atlas panoramas and terraced villages to desert plateaus and Atlantic Coast landscapes."
+  },
+  "/journal/spring-cycling-morocco-march-may": {
+    "title": "Spring Cycling in Morocco: March–May",
+    "description": "Spring gives cyclists several ways to experience Morocco, from mountain valleys waking up after winter to open tracks near Marrakech and longer journeys farther south."
+  },
+  "/journal/training-for-atlas-cycling": {
+    "title": "Training for Cycling in Morocco’s Atlas Mountains",
+    "description": "Prepare for cycling in Morocco’s Atlas Mountains with practical advice on endurance, climbing, bike control, recovery and adapting to mountain altitude."
+  },
+  "/journal/what-to-pack-cycling-morocco": {
+    "title": "What to Pack for a Cycling Holiday in Morocco",
+    "description": "Build a cycling packing list for Morocco with advice on clothing, sun protection, tools, hydration and equipment for mountain, gravel and road rides."
+  },
+  "/journal/womens-mountain-biking-morocco": {
+    "title": "Women’s Mountain Biking in Morocco",
+    "description": "Discover women-focused mountain biking holidays in Morocco, with advice on route choice, riding confidence, group pace, equipment and trip planning."
+  },
+  "/luxury-mountain-biking-tour": {
+    "title": "Luxury Mountain Biking Morocco | Private MTB Guide",
+    "description": "Discover private mountain biking experiences combining Atlas trails with considered accommodation, transfers and personal route planning."
+  },
+  "/morocco-cycling-holidays-2027-2028": {
+    "title": "Morocco Cycling Holidays 2027–2028 | Guided Tours",
+    "description": "Explore Morocco cycling holidays for 2027 and 2028, including MTB, E-MTB, gravel, road and luxury trips. Enquire about preferred dates and availability."
+  },
+  "/mountain-bike-tours-from-marrakech": {
+    "title": "Mountain Bike Tours from Marrakech | Atlas MTB Guide",
+    "description": "Explore guided MTB tours starting near Marrakech, from one-day Atlas rides to longer mountain biking adventures around Imlil and Agafay."
+  },
+  "/mountain-biking-atlas-mountains": {
+    "title": "Mountain Biking in the Atlas Mountains | Morocco Guide",
+    "description": "Learn about mountain biking in Morocco’s Atlas Mountains, including local trails, different riding levels, village routes and guided adventures."
+  },
+  "/one-day-mtb-trips-from-marrakech": {
+    "title": "One-Day MTB Trips from Marrakech | Guided Bike Rides",
+    "description": "Find guided one-day mountain bike adventures from Marrakech in the Atlas, Imlil and surrounding countryside. Discuss routes suited to your ability."
+  },
+  "/private-mountain-bike-tours-morocco": {
+    "title": "Private Mountain Bike Tours Morocco | Tailored MTB Guide",
+    "description": "Plan a private mountain bike tour in Morocco with local guides. Choose technical trails, valley tracks, riding pace and support around your group."
+  },
+  "/road-cycling-tours-morocco": {
+    "title": "Road Cycling Tours Morocco | Local Rider’s Guide",
+    "description": "Compare road cycling routes through Morocco’s mountain passes, valleys, southern landscapes and coastal roads. Explore guided private itineraries."
+  },
+  "/singletrack-mtb-atlas-mountains": {
+    "title": "Atlas Singletrack MTB | Imlil, Azzaden & Ouirgane",
+    "description": "Discover the character of High Atlas singletrack around Imlil, Azzaden and Ouirgane, with trail photos, guided itineraries and route planning advice."
+  }
+}

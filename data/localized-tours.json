@@ -1,0 +1,1129 @@
+{
+  "fr": {
+    "ui": {
+      "overview": "Présentation",
+      "itinerary": "Itinéraire jour par jour",
+      "day": "Jour",
+      "route": "Le long du parcours",
+      "maps": "Cartes",
+      "elevation": "Dénivelé positif",
+      "photos": "Photos du voyage",
+      "services": "Prestations",
+      "included": "Inclus",
+      "excluded": "Non inclus",
+      "level": "Niveau de pratique",
+      "booking": "Réservation",
+      "private": "Dates privées sur demande",
+      "destination": "Haut Atlas",
+      "indicative": "Les distances, dénivelés et étapes sont indicatifs et confirmés avec votre guide.",
+      "noRide": "Aucune sortie à vélo prévue",
+      "stageMap": "Voir l’étape sur la carte",
+      "confirmation": "Les prestations sont confirmées dans votre devis personnalisé.",
+      "emptyIncluded": "Contactez notre équipe pour préciser les prestations incluses.",
+      "planning": "Préparation du voyage et coordination du parcours",
+      "guide": "Guide local et assistance selon le devis",
+      "accommodation": "Hébergement selon le forfait confirmé",
+      "meals": "Repas indiqués dans l’itinéraire confirmé",
+      "rental": "Location du vélo si prévue au devis",
+      "support": "Véhicule d’assistance et transferts prévus au devis",
+      "luggage": "Transport des bagages si convenu",
+      "assistance": "Coordination et assistance pendant le voyage",
+      "battery": "Batteries et recharge selon accord",
+      "flights": "Vols internationaux et services aéroportuaires non prévus",
+      "insurance": "Assurance voyage et secours",
+      "excludeRental": "Location de vélo et équipement sauf accord",
+      "food": "Repas, boissons et services non prévus",
+      "personal": "Dépenses personnelles et pourboires",
+      "extras": "Nuits et transferts supplémentaires non prévus",
+      "faq": "Questions fréquentes",
+      "q1": "Les chiffres sont-ils définitifs ?",
+      "a1": "Non, le parcours, les distances et les dénivelés dépendent de la météo, du terrain et du groupe.",
+      "q2": "Puis-je adapter le parcours ?",
+      "a2": "Oui, discutez de vos dates, de votre niveau, des vélos et de l’assistance avec notre équipe avant de confirmer.",
+      "bookingIntro": "Demandez un devis adapté à vos dates et à votre groupe.",
+      "related": "Autres circuits",
+      "more": "Rechercher d’autres circuits",
+      "notice": "Les fiches déjà traduites sont disponibles dans cette langue ; les autres sont signalées EN.",
+      "duration": "Durée",
+      "ridingDays": "Étapes à vélo",
+      "routeIntro": "Carte et dénivelé par étape",
+      "mapEnglish": "Les commandes de la carte interactive et du graphique sont encore en anglais.",
+      "collectionPhoto": "Photos de la collection",
+      "close": "Fermer",
+      "previous": "Photo précédente",
+      "next": "Photo suivante"
+    },
+    "tours": {
+      "atlas-singletrack-mountain-bike-tour-6-day": {
+        "title": "Circuit VTT singletrack dans l’Atlas – 6 jours",
+        "intro": "Six jours de VTT technique au cœur du Haut Atlas, entre cols, villages amazighs et descentes sur des sentiers rocheux.",
+        "level": "Intermédiaire à avancé : maîtrise des descentes techniques et bonne endurance.",
+        "nights": "5 nuits",
+        "days": [
+          {
+            "title": "Oukaimeden → Imlil",
+            "description": "Depuis Marrakech, rejoignez la station d’Oukaimeden (2 660 m). Franchissez le Tizi Addi, la vallée de Tachedirt et le Tizi Tamatert, puis descendez vers Imlil. Repas prévus et nuit en gîte."
+          },
+          {
+            "title": "Imlil → Tizi Tzikerte → Id Aissa",
+            "description": "Montez au col à 2 600 m ; les mules transportent les vélos sur la partie non roulable. Descendez les sentiers raides de la vallée d’Ouazzaden. Repas et nuit en gîte à Id Aissa."
+          },
+          {
+            "title": "Ouirgane → vallée d’Amizmiz",
+            "description": "Traversez les villages, empruntez des singletracks et franchissez des gorges techniques. Arrivée à Amizmiz en début d’après-midi, possibilité de hammam, repas et nuit en gîte."
+          },
+          {
+            "title": "Amizmiz → Ait Hamed",
+            "description": "Traversez les oliveraies jusqu’au plateau, avec du thé et un déjeuner chez une famille amazighe. Longues montées puis descente rapide vers Ait Hamed ; nuit en gîte."
+          },
+          {
+            "title": "Ait Hamed → Ijoukak",
+            "description": "Passez un col, des lits de rivières secs et rocheux et un pont avant d’atteindre la vallée d’Ijoukak, sous la route du Tizi n’Test. Repas et hébergement à Ijoukak."
+          },
+          {
+            "title": "Dernier col → Ouirgane → Marrakech",
+            "description": "Dernière ascension et descente fluide vers Ouirgane. Nettoyage des vélos, retour à Marrakech, petit-déjeuner et déjeuner prévus ; dîner final à Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-e-bike-tour-4-day": {
+        "title": "Circuit VTT électrique dans l’Atlas – 4 jours",
+        "intro": "Découvrez les vallées et villages du Haut Atlas en VTT électrique, avec des pistes rurales, des montées assistées et des étapes au rythme de votre groupe.",
+        "level": "Débutant à intermédiaire : équilibre, freinage et maniement du vélo restent indispensables.",
+        "nights": "3 nuits",
+        "days": [
+          {
+            "title": "Arrivée à Marrakech",
+            "description": "Installation, rencontre avec le guide et briefing sur l’itinéraire, le matériel et les batteries. Pas de sortie à vélo prévue ; possibilité à discuter."
+          },
+          {
+            "title": "Marrakech → Asni → Imlil",
+            "description": "Préparation des VTT électriques puis découverte des routes de montagne et pistes rurales. Gestion de l’assistance et de l’autonomie ; dîner et nuit dans les contreforts."
+          },
+          {
+            "title": "Imlil → vallée d’Azzaden → Ouirgane",
+            "description": "Après le petit-déjeuner, traversez villages, terrasses agricoles et noyers. Montée soutenue puis descente ; déjeuner traditionnel, pauses panoramiques et recharge des batteries."
+          },
+          {
+            "title": "Ouirgane → Amizmiz → Marrakech",
+            "description": "Vérification des batteries après le petit-déjeuner, puis pistes et routes vallonnées entre oliveraies, terrasses et villages. Dernier déjeuner puis transfert vers Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-gravel-ride-4-day": {
+        "title": "Circuit gravel dans l’Atlas – 4 jours",
+        "intro": "Quatre étapes de gravel sur les pistes et petites routes du Haut Atlas, du lac Lalla Takerkoust aux plateaux de Kik et aux vallées d’Imlil.",
+        "level": "Modéré à difficile : endurance sur terrain mixte et maîtrise des pistes.",
+        "nights": "3 nuits",
+        "days": [
+          {
+            "title": "Marrakech → Lalla Takerkoust → Amizmiz",
+            "description": "Accueil et briefing, puis alternance d’asphalte et de gravel compact. Déjeuner avec vue sur les contreforts, oliveraies et villages ; nuit à Amizmiz."
+          },
+          {
+            "title": "Amizmiz → plateau de Kik → Ouirgane",
+            "description": "Après le petit-déjeuner et la vérification des vélos, traversez les paysages pierreux et les cultures en terrasses. Pauses dans les cafés de village et descente vers Ouirgane pour la nuit."
+          },
+          {
+            "title": "Ouirgane → Asni → Imlil",
+            "description": "Routes tranquilles et pistes agricoles, montée vers les montagnes, déjeuner dans un village et arrivée à Imlil. Briefing sur la météo et la dernière étape."
+          },
+          {
+            "title": "Imlil → Moulay Brahim → Marrakech",
+            "description": "Petit-déjeuner et préparation, descente vers les contreforts par de petites routes et des champs. Déjeuner puis retour vers Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-road-cycling-tour-4-day": {
+        "title": "Circuit de vélo de route dans l’Atlas – 4 jours",
+        "intro": "Quatre journées sur les routes asphaltées du Haut Atlas, entre les vallées d’Asni et d’Ouirgane, de longues ascensions et de superbes descentes panoramiques.",
+        "level": "Difficile, selon le parcours : destiné aux cyclistes expérimentés dans les longues montées.",
+        "nights": "",
+        "days": [
+          {
+            "title": "Marrakech → Tahanaout → Asni",
+            "description": "Accueil, réglage du vélo et briefing. Routes asphaltées dans les contreforts, pause près de Tahanaout et arrivée à Asni selon le programme convenu."
+          },
+          {
+            "title": "Asni → vallée d’Ouirgane",
+            "description": "Routes de montagne entre terrasses et villages, longue descente, déjeuner et vallée du Nfis. Boucle et hébergement selon les conditions."
+          },
+          {
+            "title": "Ascension et descente panoramique",
+            "description": "Départ matinal, montée soutenue en lacets, regroupement au belvédère puis descente maîtrisée vers l’hébergement. Parcours adapté à la météo et au groupe."
+          },
+          {
+            "title": "Dernière étape → Marrakech",
+            "description": "Vérification de la météo et du vélo, routes vallonnées et éventuelle dernière montée. Déjeuner et retour à Marrakech à vélo ou en transfert, selon l’accord."
+          }
+        ]
+      }
+    }
+  },
+  "es": {
+    "ui": {
+      "overview": "Resumen",
+      "itinerary": "Itinerario día a día",
+      "day": "Día",
+      "route": "A lo largo de la ruta",
+      "maps": "Mapas",
+      "elevation": "Desnivel positivo",
+      "photos": "Fotos de la ruta",
+      "services": "Servicios",
+      "included": "Incluido",
+      "excluded": "No incluido",
+      "level": "Nivel de ciclismo",
+      "booking": "Reserva",
+      "private": "Fechas privadas bajo consulta",
+      "destination": "Alto Atlas",
+      "indicative": "Las distancias, desniveles y etapas son orientativos y se confirman con el guía.",
+      "noRide": "Sin pedaleo previsto",
+      "stageMap": "Ver etapa en el mapa",
+      "confirmation": "Los servicios se confirman en el presupuesto personalizado.",
+      "emptyIncluded": "Consulta con nuestro equipo los servicios incluidos.",
+      "planning": "Planificación y coordinación de la ruta",
+      "guide": "Guía local y asistencia según el presupuesto",
+      "accommodation": "Alojamiento según el paquete confirmado",
+      "meals": "Comidas indicadas en el itinerario confirmado",
+      "rental": "Alquiler de bicicleta si está incluido",
+      "support": "Vehículo de apoyo y traslados previstos en el presupuesto",
+      "luggage": "Transporte de equipaje si se acuerda",
+      "assistance": "Coordinación y asistencia durante el viaje",
+      "battery": "Baterías y recarga según lo acordado",
+      "flights": "Vuelos internacionales y servicios de aeropuerto no previstos",
+      "insurance": "Seguro de viaje y rescate",
+      "excludeRental": "Alquiler de bicicleta y equipo salvo acuerdo",
+      "food": "Comidas, bebidas y servicios no previstos",
+      "personal": "Gastos personales y propinas",
+      "extras": "Noches y traslados adicionales no previstos",
+      "faq": "Preguntas frecuentes",
+      "q1": "¿Son definitivas las cifras?",
+      "a1": "No, la ruta, las distancias y el desnivel dependen del clima, el terreno y el grupo.",
+      "q2": "¿Puedo adaptar la ruta?",
+      "a2": "Sí, consulta las fechas, el nivel, las bicicletas y la asistencia con nuestro equipo antes de confirmar.",
+      "bookingIntro": "Solicita un presupuesto adaptado a tus fechas y grupo.",
+      "related": "Otras rutas",
+      "more": "Buscar más rutas",
+      "notice": "Las fichas traducidas están disponibles en este idioma; las demás se indican con EN.",
+      "duration": "Duración",
+      "ridingDays": "Etapas en bicicleta",
+      "routeIntro": "Mapa y desnivel por etapa",
+      "mapEnglish": "Los controles del mapa interactivo y del gráfico todavía están en inglés.",
+      "collectionPhoto": "Fotos de la colección",
+      "close": "Cerrar",
+      "previous": "Foto anterior",
+      "next": "Foto siguiente"
+    },
+    "tours": {
+      "atlas-singletrack-mountain-bike-tour-6-day": {
+        "title": "Ruta de MTB por los senderos del Atlas – 6 días",
+        "intro": "Seis días de MTB técnico por el Alto Atlas, con puertos, pueblos amazigh y descensos por senderos rocosos.",
+        "level": "Nivel intermedio a avanzado: experiencia en descensos técnicos y buena resistencia.",
+        "nights": "5 noches",
+        "days": [
+          {
+            "title": "Oukaimeden → Imlil",
+            "description": "Desde Marrakech, subimos a Oukaimeden (2.660 m). Cruzamos Tizi Addi, el valle de Tachedirt y Tizi Tamatert antes de bajar a Imlil. Comidas previstas y noche en albergue."
+          },
+          {
+            "title": "Imlil → Tizi Tzikerte → Id Aissa",
+            "description": "Ascenso al puerto de 2.600 m; las mulas transportan las bicicletas en el tramo no ciclable. Bajada por senderos empinados del valle de Ouazzaden, comidas y noche en Id Aissa."
+          },
+          {
+            "title": "Ouirgane → valle de Amizmiz",
+            "description": "Pueblos, senderos estrechos y un desfiladero técnico hasta Amizmiz. Llegada temprana, posibilidad de hammam, comidas y noche en albergue."
+          },
+          {
+            "title": "Amizmiz → Ait Hamed",
+            "description": "Olivar y meseta, té y almuerzo con una familia amazigh. Ascensos largos y un descenso rápido hasta Ait Hamed; noche en albergue."
+          },
+          {
+            "title": "Ait Hamed → Ijoukak",
+            "description": "Puerto de montaña, cauces secos y rocosos y un puente hasta el valle de Ijoukak, bajo la carretera de Tizi n’Test. Comidas y alojamiento en Ijoukak."
+          },
+          {
+            "title": "Último puerto → Ouirgane → Marrakech",
+            "description": "Última subida y descenso fluido hasta Ouirgane, limpieza de bicicletas y traslado a Marrakech. Desayuno y almuerzo previstos; cena final en Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-e-bike-tour-4-day": {
+        "title": "Ruta en MTB eléctrica por el Atlas – 4 días",
+        "intro": "Descubre pueblos y valles del Alto Atlas sobre una MTB eléctrica, con pistas rurales y subidas asistidas al ritmo de tu grupo.",
+        "level": "Principiante a intermedio: se necesitan equilibrio, frenado y manejo básicos.",
+        "nights": "3 noches",
+        "days": [
+          {
+            "title": "Llegada a Marrakech",
+            "description": "Alojamiento, encuentro con el guía y preparación de ruta, equipo y baterías. No hay pedaleo previsto; consulta la posibilidad de una salida."
+          },
+          {
+            "title": "Marrakech → Asni → Imlil",
+            "description": "Preparación de las bicicletas eléctricas y recorrido por carreteras de montaña y pistas rurales. Gestión de la asistencia y autonomía; cena y noche en las estribaciones."
+          },
+          {
+            "title": "Imlil → valle de Azzaden → Ouirgane",
+            "description": "Tras desayunar, pueblos, terrazas agrícolas y nogales. Subida sostenida y descenso, almuerzo tradicional, paradas panorámicas y recarga."
+          },
+          {
+            "title": "Ouirgane → Amizmiz → Marrakech",
+            "description": "Desayuno y revisión de baterías antes de rodar por pistas y carreteras onduladas entre olivares, terrazas y pueblos. Último almuerzo y traslado a Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-gravel-ride-4-day": {
+        "title": "Ruta gravel por el Atlas – 4 días",
+        "intro": "Cuatro etapas gravel combinando pistas y carreteras tranquilas del Alto Atlas, desde el lago Lalla Takerkoust hasta la meseta de Kik y los valles de Imlil.",
+        "level": "Moderado a exigente: resistencia en terreno mixto y seguridad sobre pistas.",
+        "nights": "3 noches",
+        "days": [
+          {
+            "title": "Marrakech → Lalla Takerkoust → Amizmiz",
+            "description": "Bienvenida y briefing, asfalto y grava compacta. Almuerzo con vistas a las estribaciones, olivares y pueblos; noche en Amizmiz."
+          },
+          {
+            "title": "Amizmiz → meseta de Kik → Ouirgane",
+            "description": "Desayuno y revisión de bicicletas, paisajes pedregosos y campos en terrazas. Paradas en cafés de pueblo y descenso a Ouirgane para pasar la noche."
+          },
+          {
+            "title": "Ouirgane → Asni → Imlil",
+            "description": "Carreteras tranquilas y pistas agrícolas, subida a las montañas, almuerzo en un pueblo y llegada a Imlil. Revisión del tiempo y la última etapa."
+          },
+          {
+            "title": "Imlil → Moulay Brahim → Marrakech",
+            "description": "Desayuno y preparación, descenso por pequeñas carreteras y campos hacia las estribaciones. Almuerzo y regreso a Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-road-cycling-tour-4-day": {
+        "title": "Ruta de ciclismo de carretera por el Atlas – 4 días",
+        "intro": "Cuatro jornadas por las carreteras asfaltadas del Alto Atlas, entre los valles de Asni y Ouirgane, ascensiones prolongadas y descensos panorámicos.",
+        "level": "Exigente según el recorrido: para ciclistas con experiencia en puertos largos.",
+        "nights": "",
+        "days": [
+          {
+            "title": "Marrakech → Tahanaout → Asni",
+            "description": "Bienvenida, ajuste de bicicletas y briefing. Carreteras asfaltadas de las estribaciones, parada cerca de Tahanaout y llegada a Asni según el programa acordado."
+          },
+          {
+            "title": "Asni → valle de Ouirgane",
+            "description": "Carreteras de montaña entre terrazas y pueblos, largo descenso, almuerzo y valle del Nfis. Circuito y alojamiento según las condiciones."
+          },
+          {
+            "title": "Ascensión y descenso panorámico",
+            "description": "Salida temprano, subida sostenida por curvas, reagrupamiento en el mirador y descenso controlado al alojamiento. Ruta adaptada al tiempo y al grupo."
+          },
+          {
+            "title": "Última etapa → Marrakech",
+            "description": "Revisión meteorológica y de bicicletas, terreno ondulado y posible última subida. Almuerzo y regreso a Marrakech en bici o traslado según lo acordado."
+          }
+        ]
+      }
+    }
+  },
+  "it": {
+    "ui": {
+      "overview": "Panoramica",
+      "itinerary": "Itinerario giorno per giorno",
+      "day": "Giorno",
+      "route": "Lungo il percorso",
+      "maps": "Mappe",
+      "elevation": "Dislivello positivo",
+      "photos": "Foto del viaggio",
+      "services": "Servizi",
+      "included": "Incluso",
+      "excluded": "Non incluso",
+      "level": "Livello di guida",
+      "booking": "Prenotazione",
+      "private": "Date private su richiesta",
+      "destination": "Alto Atlante",
+      "indicative": "Distanze, dislivelli e tappe sono indicativi e vengono confermati con la guida.",
+      "noRide": "Nessuna pedalata prevista",
+      "stageMap": "Vedi tappa sulla mappa",
+      "confirmation": "I servizi sono confermati nel preventivo personalizzato.",
+      "emptyIncluded": "Contatta il nostro team per confermare i servizi inclusi.",
+      "planning": "Pianificazione e coordinamento del percorso",
+      "guide": "Guida locale e assistenza secondo il preventivo",
+      "accommodation": "Alloggio secondo il pacchetto confermato",
+      "meals": "Pasti indicati nell’itinerario confermato",
+      "rental": "Noleggio della bici se incluso",
+      "support": "Veicolo di supporto e trasferimenti previsti nel preventivo",
+      "luggage": "Trasporto bagagli se concordato",
+      "assistance": "Coordinamento e assistenza durante il viaggio",
+      "battery": "Batterie e ricarica come concordato",
+      "flights": "Voli internazionali e servizi aeroportuali non previsti",
+      "insurance": "Assicurazione di viaggio e soccorso",
+      "excludeRental": "Noleggio bici e attrezzatura salvo accordo",
+      "food": "Pasti, bevande e servizi non previsti",
+      "personal": "Spese personali e mance",
+      "extras": "Notti e trasferimenti extra non previsti",
+      "faq": "Domande frequenti",
+      "q1": "I dati sono definitivi?",
+      "a1": "No, percorso, distanze e dislivelli dipendono da meteo, terreno e gruppo.",
+      "q2": "Posso adattare il percorso?",
+      "a2": "Sì, discuti date, livello, bici e assistenza con il nostro team prima di confermare.",
+      "bookingIntro": "Richiedi un preventivo su misura per date e gruppo.",
+      "related": "Altri tour",
+      "more": "Cerca altri tour",
+      "notice": "I tour già tradotti sono disponibili in questa lingua; gli altri sono indicati con EN.",
+      "duration": "Durata",
+      "ridingDays": "Tappe in bici",
+      "routeIntro": "Mappa e dislivello per tappa",
+      "mapEnglish": "I comandi della mappa interattiva e del grafico sono ancora in inglese.",
+      "collectionPhoto": "Foto della collezione",
+      "close": "Chiudi",
+      "previous": "Foto precedente",
+      "next": "Foto successiva"
+    },
+    "tours": {
+      "atlas-singletrack-mountain-bike-tour-6-day": {
+        "title": "Tour MTB singletrack nell’Atlante – 6 giorni",
+        "intro": "Sei giorni di MTB tecnica nell’Alto Atlante, tra valichi, villaggi amazigh e discese su sentieri rocciosi.",
+        "level": "Da intermedio ad avanzato: esperienza nelle discese tecniche e buona resistenza.",
+        "nights": "5 notti",
+        "days": [
+          {
+            "title": "Oukaimeden → Imlil",
+            "description": "Da Marrakech raggiungiamo Oukaimeden (2.660 m). Attraversiamo Tizi Addi, la valle di Tachedirt e Tizi Tamatert prima della discesa a Imlil. Pasti previsti e notte in gîte."
+          },
+          {
+            "title": "Imlil → Tizi Tzikerte → Id Aissa",
+            "description": "Salita al valico di 2.600 m; i muli trasportano le bici nel tratto non pedalabile. Ripida discesa nella valle di Ouazzaden, pasti e notte a Id Aissa."
+          },
+          {
+            "title": "Ouirgane → valle di Amizmiz",
+            "description": "Villaggi, singletrack e una gola tecnica prima di arrivare ad Amizmiz. Arrivo presto, possibilità di hammam, pasti e notte in gîte."
+          },
+          {
+            "title": "Amizmiz → Ait Hamed",
+            "description": "Ulivi e altopiano, tè e pranzo presso una famiglia amazigh. Lunghe salite, discesa veloce ad Ait Hamed e notte in gîte."
+          },
+          {
+            "title": "Ait Hamed → Ijoukak",
+            "description": "Valico, letti di fiumi asciutti e rocciosi e un ponte verso la valle di Ijoukak, sotto la strada di Tizi n’Test. Pasti e pernottamento a Ijoukak."
+          },
+          {
+            "title": "Ultimo valico → Ouirgane → Marrakech",
+            "description": "Ultima salita e discesa scorrevole verso Ouirgane, pulizia bici e trasferimento a Marrakech. Colazione e pranzo previsti; cena finale a Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-e-bike-tour-4-day": {
+        "title": "Tour e-MTB nell’Atlante – 4 giorni",
+        "intro": "Esplora valli e villaggi dell’Alto Atlante in mountain bike elettrica, lungo piste rurali e salite assistite al ritmo del tuo gruppo.",
+        "level": "Da principiante a intermedio: servono equilibrio, frenata e controllo della bici.",
+        "nights": "3 notti",
+        "days": [
+          {
+            "title": "Arrivo a Marrakech",
+            "description": "Sistemazione, incontro con la guida e briefing su percorso, attrezzatura e batterie. Nessuna pedalata programmata; eventuale uscita da concordare."
+          },
+          {
+            "title": "Marrakech → Asni → Imlil",
+            "description": "Preparazione delle e-MTB, strade di montagna e piste rurali. Gestione dell’assistenza e autonomia; cena e notte ai piedi delle montagne."
+          },
+          {
+            "title": "Imlil → valle di Azzaden → Ouirgane",
+            "description": "Dopo colazione, villaggi, campi terrazzati e noci. Salita impegnativa e discesa, pranzo tradizionale, soste panoramiche e ricarica."
+          },
+          {
+            "title": "Ouirgane → Amizmiz → Marrakech",
+            "description": "Colazione e verifica delle batterie, quindi piste e strade ondulate tra uliveti, terrazze e villaggi. Ultimo pranzo e trasferimento a Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-gravel-ride-4-day": {
+        "title": "Tour gravel nell’Atlante – 4 giorni",
+        "intro": "Quattro tappe gravel tra piste e strade tranquille dell’Alto Atlante, dal lago Lalla Takerkoust all’altopiano di Kik e alle valli di Imlil.",
+        "level": "Da moderato a impegnativo: resistenza su fondo misto e controllo sullo sterrato.",
+        "nights": "3 notti",
+        "days": [
+          {
+            "title": "Marrakech → Lalla Takerkoust → Amizmiz",
+            "description": "Accoglienza e briefing, asfalto e sterrato compatto. Pranzo con vista sui monti, uliveti e villaggi; notte ad Amizmiz."
+          },
+          {
+            "title": "Amizmiz → altopiano di Kik → Ouirgane",
+            "description": "Colazione e controllo bici, paesaggi rocciosi e campi terrazzati. Soste nei caffè dei villaggi e discesa verso Ouirgane per la notte."
+          },
+          {
+            "title": "Ouirgane → Asni → Imlil",
+            "description": "Strade tranquille e piste agricole, salita verso le montagne, pranzo in un villaggio e arrivo a Imlil. Briefing su meteo e ultima tappa."
+          },
+          {
+            "title": "Imlil → Moulay Brahim → Marrakech",
+            "description": "Colazione e preparazione, discesa lungo stradine e campi verso i contrafforti. Pranzo e ritorno a Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-road-cycling-tour-4-day": {
+        "title": "Tour di ciclismo su strada nell’Atlante – 4 giorni",
+        "intro": "Quattro giornate sulle strade asfaltate dell’Alto Atlante, tra le valli di Asni e Ouirgane, lunghe salite e discese panoramiche.",
+        "level": "Impegnativo, secondo il percorso: per ciclisti esperti nelle lunghe salite.",
+        "nights": "",
+        "days": [
+          {
+            "title": "Marrakech → Tahanaout → Asni",
+            "description": "Accoglienza, regolazione bici e briefing. Strade asfaltate ai piedi dei monti, sosta presso Tahanaout e arrivo ad Asni secondo il programma concordato."
+          },
+          {
+            "title": "Asni → valle di Ouirgane",
+            "description": "Strade di montagna tra terrazze e villaggi, lunga discesa, pranzo e valle del Nfis. Anello e pernottamento secondo le condizioni."
+          },
+          {
+            "title": "Lunga salita e discesa panoramica",
+            "description": "Partenza presto, salita a tornanti, raggruppamento al belvedere e discesa controllata verso l’alloggio. Percorso adattato a meteo e gruppo."
+          },
+          {
+            "title": "Ultima tappa → Marrakech",
+            "description": "Controllo del meteo e delle bici, strade ondulate ed eventuale ultima salita. Pranzo e ritorno a Marrakech in bici o con trasferimento concordato."
+          }
+        ]
+      }
+    }
+  },
+  "de": {
+    "ui": {
+      "overview": "Überblick",
+      "itinerary": "Reiseverlauf Tag für Tag",
+      "day": "Tag",
+      "route": "Entlang der Route",
+      "maps": "Karten",
+      "elevation": "Höhenmeter",
+      "photos": "Fotos der Tour",
+      "services": "Leistungen",
+      "included": "Inklusive",
+      "excluded": "Nicht inklusive",
+      "level": "Fahrniveau",
+      "booking": "Buchung",
+      "private": "Privattermine auf Anfrage",
+      "destination": "Hoher Atlas",
+      "indicative": "Distanzen, Höhenmeter und Etappen sind Richtwerte und werden mit dem Guide bestätigt.",
+      "noRide": "Keine Radetappe geplant",
+      "stageMap": "Etappe auf der Karte ansehen",
+      "confirmation": "Die Leistungen werden im individuellen Angebot bestätigt.",
+      "emptyIncluded": "Bitte fragen Sie unser Team nach den enthaltenen Leistungen.",
+      "planning": "Reiseplanung und Routenkoordination",
+      "guide": "Lokaler Guide und Unterstützung laut Angebot",
+      "accommodation": "Unterkunft gemäß bestätigtem Reisepaket",
+      "meals": "Mahlzeiten gemäß bestätigtem Reiseverlauf",
+      "rental": "Fahrradmiete, sofern enthalten",
+      "support": "Begleitfahrzeug und Transfers laut Angebot",
+      "luggage": "Gepäcktransport nach Vereinbarung",
+      "assistance": "Koordination und Unterstützung während der Reise",
+      "battery": "Akkus und Lademöglichkeiten nach Vereinbarung",
+      "flights": "Internationale Flüge und nicht vereinbarte Flughafenleistungen",
+      "insurance": "Reise- und Rettungsversicherung",
+      "excludeRental": "Fahrradmiete und Ausrüstung, sofern nicht vereinbart",
+      "food": "Nicht aufgeführte Mahlzeiten, Getränke und Leistungen",
+      "personal": "Persönliche Ausgaben und Trinkgelder",
+      "extras": "Nicht vereinbarte zusätzliche Nächte und Transfers",
+      "faq": "Häufige Fragen",
+      "q1": "Sind die Angaben endgültig?",
+      "a1": "Nein, Route, Distanzen und Höhenmeter hängen von Wetter, Gelände und Gruppe ab.",
+      "q2": "Kann ich die Route anpassen?",
+      "a2": "Ja, besprechen Sie Termine, Fahrniveau, Fahrräder und Unterstützung vor der Bestätigung mit unserem Team.",
+      "bookingIntro": "Fordern Sie ein Angebot für Ihre Termine und Ihre Gruppe an.",
+      "related": "Weitere Touren",
+      "more": "Weitere Touren finden",
+      "notice": "Bereits übersetzte Touren sind in dieser Sprache verfügbar; die übrigen sind mit EN gekennzeichnet.",
+      "duration": "Dauer",
+      "ridingDays": "Radetappen",
+      "routeIntro": "Karte und Höhenmeter je Etappe",
+      "mapEnglish": "Die Bedienelemente der interaktiven Karte und des Diagramms sind noch auf Englisch.",
+      "collectionPhoto": "Foto aus der Kollektion",
+      "close": "Schließen",
+      "previous": "Vorheriges Foto",
+      "next": "Nächstes Foto"
+    },
+    "tours": {
+      "atlas-singletrack-mountain-bike-tour-6-day": {
+        "title": "6-tägige MTB-Singletrail-Tour im Atlasgebirge",
+        "intro": "Sechs Tage technisches Mountainbiking im Hohen Atlas mit Pässen, Amazigh-Dörfern und felsigen Trailabfahrten.",
+        "level": "Mittelstufe bis fortgeschritten: Erfahrung auf technischen Abfahrten und gute Ausdauer.",
+        "nights": "5 Nächte",
+        "days": [
+          {
+            "title": "Oukaimeden → Imlil",
+            "description": "Von Marrakesch zur Skistation Oukaimeden (2.660 m). Über Tizi Addi, das Tachedirt-Tal und Tizi Tamatert hinab nach Imlil. Vorgesehene Mahlzeiten und Übernachtung in einer Gîte."
+          },
+          {
+            "title": "Imlil → Tizi Tzikerte → Id Aissa",
+            "description": "Aufstieg zum 2.600 m hohen Pass; Maultiere tragen die Räder auf dem nicht fahrbaren Abschnitt. Steile Singletrails ins Ouazzaden-Tal, Mahlzeiten und Nacht in Id Aissa."
+          },
+          {
+            "title": "Ouirgane → Amizmiz-Tal",
+            "description": "Dörfer, Singletrails und eine technische Schlucht bis Amizmiz. Frühe Ankunft, optionales Hammam, Mahlzeiten und Übernachtung in einer Gîte."
+          },
+          {
+            "title": "Amizmiz → Ait Hamed",
+            "description": "Durch Olivenhaine zur Hochebene, Tee und Mittagessen bei einer Amazigh-Familie. Lange Anstiege und schnelle Abfahrt nach Ait Hamed; Nacht in einer Gîte."
+          },
+          {
+            "title": "Ait Hamed → Ijoukak",
+            "description": "Über einen Pass, trockene felsige Flussbetten und eine Brücke ins Ijoukak-Tal unterhalb der Tizi-n’Test-Straße. Mahlzeiten und Unterkunft in Ijoukak."
+          },
+          {
+            "title": "Letzter Pass → Ouirgane → Marrakesch",
+            "description": "Letzter Anstieg und fließende Abfahrt nach Ouirgane, Radreinigung und Transfer nach Marrakesch. Frühstück und Mittagessen vorgesehen; Abschlussabendessen in Marrakesch."
+          }
+        ]
+      },
+      "atlas-mountains-e-bike-tour-4-day": {
+        "title": "4-tägige E-MTB-Tour im Atlasgebirge",
+        "intro": "Entdecken Sie Täler und Dörfer des Hohen Atlas mit dem E-Mountainbike, auf ländlichen Wegen und unterstützten Anstiegen im Tempo Ihrer Gruppe.",
+        "level": "Einsteiger bis Mittelstufe: Gleichgewicht, Bremsen und Fahrradbeherrschung sind notwendig.",
+        "nights": "3 Nächte",
+        "days": [
+          {
+            "title": "Ankunft in Marrakesch",
+            "description": "Unterkunft, Treffen mit dem Guide und Einweisung in Route, Ausrüstung und Akkus. Keine Radetappe geplant; eine Ausfahrt ist auf Anfrage möglich."
+          },
+          {
+            "title": "Marrakesch → Asni → Imlil",
+            "description": "Vorbereitung der E-MTBs, Bergstraßen und ländliche Pisten. Unterstützung und Reichweite im Blick behalten; Abendessen und Nacht im Vorgebirge."
+          },
+          {
+            "title": "Imlil → Azzaden-Tal → Ouirgane",
+            "description": "Nach dem Frühstück Dörfer, Terrassenfelder und Walnussbäume. Langer Anstieg und Abfahrt, traditionelles Mittagessen, Aussichtspausen und Akkuladung."
+          },
+          {
+            "title": "Ouirgane → Amizmiz → Marrakesch",
+            "description": "Frühstück und Akkucheck, wellige Straßen und Wege zwischen Olivenhainen, Terrassen und Dörfern. Letztes Mittagessen und Transfer nach Marrakesch."
+          }
+        ]
+      },
+      "atlas-mountains-gravel-ride-4-day": {
+        "title": "4-tägige Gravel-Tour im Atlasgebirge",
+        "intro": "Vier Gravel-Etappen auf Pisten und ruhigen Straßen des Hohen Atlas, vom Lalla-Takerkoust-See über das Kik-Plateau bis zu den Tälern von Imlil.",
+        "level": "Mittel bis anspruchsvoll: Ausdauer auf wechselndem Untergrund und sichere Radbeherrschung.",
+        "nights": "3 Nächte",
+        "days": [
+          {
+            "title": "Marrakesch → Lalla Takerkoust → Amizmiz",
+            "description": "Begrüßung und Einweisung, Asphalt und fester Schotter. Mittagessen mit Blick auf das Vorgebirge, Olivenhaine und Dörfer; Nacht in Amizmiz."
+          },
+          {
+            "title": "Amizmiz → Kik-Plateau → Ouirgane",
+            "description": "Frühstück und Radcheck, steinige Landschaft und Terrassenfelder. Pausen in Dorfcafés und Abfahrt nach Ouirgane zur Übernachtung."
+          },
+          {
+            "title": "Ouirgane → Asni → Imlil",
+            "description": "Ruhige Straßen und Feldwege, Anstieg ins Gebirge, Mittagessen in einem Dorf und Ankunft in Imlil. Besprechung von Wetter und letzter Etappe."
+          },
+          {
+            "title": "Imlil → Moulay Brahim → Marrakesch",
+            "description": "Frühstück und Vorbereitung, Abfahrt auf kleinen Straßen und durch Felder ins Vorgebirge. Mittagessen und Rückkehr nach Marrakesch."
+          }
+        ]
+      },
+      "atlas-mountains-road-cycling-tour-4-day": {
+        "title": "4-tägige Rennradtour im Atlasgebirge",
+        "intro": "Vier Tage auf asphaltierten Straßen des Hohen Atlas, zwischen den Tälern von Asni und Ouirgane, langen Anstiegen und eindrucksvollen Panoramaabfahrten.",
+        "level": "Anspruchsvoll je nach Route: für erfahrene Bergfahrer.",
+        "nights": "",
+        "days": [
+          {
+            "title": "Marrakesch → Tahanaout → Asni",
+            "description": "Begrüßung, Radeinstellung und Einweisung. Asphaltierte Straßen im Vorgebirge, Pause bei Tahanaout und Ankunft in Asni nach Vereinbarung."
+          },
+          {
+            "title": "Asni → Ouirgane-Tal",
+            "description": "Bergstraßen zwischen Terrassen und Dörfern, lange Abfahrt, Mittagessen und Nfis-Tal. Runde und Unterkunft abhängig von den Bedingungen."
+          },
+          {
+            "title": "Langer Anstieg und Panoramaabfahrt",
+            "description": "Früher Start, langer Serpentinenanstieg, Sammelpunkt am Aussichtspunkt und kontrollierte Abfahrt zur Unterkunft. Route nach Wetter und Gruppe."
+          },
+          {
+            "title": "Letzte Etappe → Marrakesch",
+            "description": "Wetter- und Radcheck, welliges Gelände und eventuell letzter Anstieg. Mittagessen und vereinbarte Rückkehr per Rad oder Transfer."
+          }
+        ]
+      }
+    }
+  },
+  "nl": {
+    "ui": {
+      "overview": "Overzicht",
+      "itinerary": "Route van dag tot dag",
+      "day": "Dag",
+      "route": "Langs de route",
+      "maps": "Kaarten",
+      "elevation": "Hoogtemeters",
+      "photos": "Foto’s van de tocht",
+      "services": "Inbegrepen diensten",
+      "included": "Inbegrepen",
+      "excluded": "Niet inbegrepen",
+      "level": "Fietsniveau",
+      "booking": "Boeken",
+      "private": "Privédata op aanvraag",
+      "destination": "Hoge Atlas",
+      "indicative": "Afstanden, hoogtemeters en etappes zijn indicatief en worden bevestigd met je gids.",
+      "noRide": "Geen fietsrit gepland",
+      "stageMap": "Bekijk etappe op de kaart",
+      "confirmation": "Diensten worden bevestigd in je persoonlijke offerte.",
+      "emptyIncluded": "Vraag ons team naar de inbegrepen diensten.",
+      "planning": "Reisplanning en routecoördinatie",
+      "guide": "Lokale gids en ondersteuning volgens de offerte",
+      "accommodation": "Verblijf volgens het bevestigde pakket",
+      "meals": "Maaltijden volgens het bevestigde programma",
+      "rental": "Fietshuur indien inbegrepen",
+      "support": "Volgwagen en transfers volgens de offerte",
+      "luggage": "Bagagevervoer indien afgesproken",
+      "assistance": "Coördinatie en ondersteuning tijdens de tocht",
+      "battery": "Accu’s en opladen volgens afspraak",
+      "flights": "Internationale vluchten en niet-afgesproken luchthavendiensten",
+      "insurance": "Reis- en reddingsverzekering",
+      "excludeRental": "Fietshuur en uitrusting tenzij afgesproken",
+      "food": "Niet-vermelde maaltijden, drankjes en diensten",
+      "personal": "Persoonlijke kosten en fooien",
+      "extras": "Niet-afgesproken extra nachten en transfers",
+      "faq": "Veelgestelde vragen",
+      "q1": "Zijn de cijfers definitief?",
+      "a1": "Nee, route, afstanden en hoogtemeters hangen af van het weer, terrein en de groep.",
+      "q2": "Kan ik de route aanpassen?",
+      "a2": "Ja, bespreek data, niveau, fietsen en ondersteuning met ons team voordat je bevestigt.",
+      "bookingIntro": "Vraag een offerte aan voor je reisdata en groep.",
+      "related": "Meer tochten",
+      "more": "Zoek meer tochten",
+      "notice": "Vertaalde tochten zijn in deze taal beschikbaar; de overige zijn gemarkeerd met EN.",
+      "duration": "Duur",
+      "ridingDays": "Fietsetappes",
+      "routeIntro": "Kaart en hoogtemeters per etappe",
+      "mapEnglish": "De bediening van de interactieve kaart en grafiek is nog in het Engels.",
+      "collectionPhoto": "Foto uit de collectie",
+      "close": "Sluiten",
+      "previous": "Vorige foto",
+      "next": "Volgende foto"
+    },
+    "tours": {
+      "atlas-singletrack-mountain-bike-tour-6-day": {
+        "title": "6-daagse MTB-singletracktocht door de Atlas",
+        "intro": "Zes dagen technisch mountainbiken in de Hoge Atlas, met bergpassen, Amazigh-dorpen en rotsachtige trailafdalingen.",
+        "level": "Gemiddeld tot gevorderd: ervaring met technische afdalingen en goed uithoudingsvermogen.",
+        "nights": "5 nachten",
+        "days": [
+          {
+            "title": "Oukaimeden → Imlil",
+            "description": "Vanuit Marrakech naar Oukaimeden (2.660 m), over Tizi Addi, door de Tachedirt-vallei en over Tizi Tamatert naar Imlil. Geplande maaltijden en overnachting in een gîte."
+          },
+          {
+            "title": "Imlil → Tizi Tzikerte → Id Aissa",
+            "description": "Klim naar de pas op 2.600 m; muilezels dragen de fietsen op het onberijdbare deel. Steile singletracks door het Ouazzaden-dal, maaltijden en nacht in Id Aissa."
+          },
+          {
+            "title": "Ouirgane → Amizmiz-vallei",
+            "description": "Dorpen, singletracks en een technische kloof tot Amizmiz. Vroege aankomst, eventueel hammam, maaltijden en nacht in een gîte."
+          },
+          {
+            "title": "Amizmiz → Ait Hamed",
+            "description": "Olijfgaarden en plateau, thee en lunch bij een Amazigh-gezin. Lange klimmen en snelle afdaling naar Ait Hamed; nacht in een gîte."
+          },
+          {
+            "title": "Ait Hamed → Ijoukak",
+            "description": "Over een pas, droge rotsachtige rivierbeddingen en een brug naar de Ijoukak-vallei onder de Tizi-n’Test-weg. Maaltijden en verblijf in Ijoukak."
+          },
+          {
+            "title": "Laatste pas → Ouirgane → Marrakech",
+            "description": "Laatste klim en vloeiende afdaling naar Ouirgane, fietsen schoonmaken en transfer naar Marrakech. Gepland ontbijt en lunch; afsluitend diner in Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-e-bike-tour-4-day": {
+        "title": "4-daagse elektrische mountainbiketocht door de Atlas",
+        "intro": "Ontdek valleien en dorpen van de Hoge Atlas op een e-MTB, via landelijke paden en ondersteunde klimmen in het tempo van je groep.",
+        "level": "Beginner tot gemiddeld: balans, remmen en fietsbeheersing blijven belangrijk.",
+        "nights": "3 nachten",
+        "days": [
+          {
+            "title": "Aankomst in Marrakech",
+            "description": "Verblijf, kennismaking met de gids en uitleg over route, materiaal en accu’s. Geen fietstocht gepland; een rit is bespreekbaar."
+          },
+          {
+            "title": "Marrakech → Asni → Imlil",
+            "description": "E-MTB’s klaarmaken, bergwegen en landelijke paden. Ondersteuning en actieradius bewaken; diner en nacht in de uitlopers."
+          },
+          {
+            "title": "Imlil → Azzaden-vallei → Ouirgane",
+            "description": "Na het ontbijt langs dorpen, terrassen en walnootbomen. Lange klim en afdaling, traditionele lunch, uitzichtstops en accu’s opladen."
+          },
+          {
+            "title": "Ouirgane → Amizmiz → Marrakech",
+            "description": "Ontbijt en accucontrole, heuvelachtige wegen en paden tussen olijfgaarden, terrassen en dorpen. Laatste lunch en transfer naar Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-gravel-ride-4-day": {
+        "title": "4-daagse graveltocht door de Atlas",
+        "intro": "Vier graveletappes over paden en rustige wegen van de Hoge Atlas, van het meer Lalla Takerkoust via het Kik-plateau naar de valleien van Imlil.",
+        "level": "Gemiddeld tot uitdagend: uithoudingsvermogen op gemengde ondergrond en controle op gravel.",
+        "nights": "3 nachten",
+        "days": [
+          {
+            "title": "Marrakech → Lalla Takerkoust → Amizmiz",
+            "description": "Welkom en briefing, asfalt en compact gravel. Lunch met uitzicht op de uitlopers, olijfgaarden en dorpen; nacht in Amizmiz."
+          },
+          {
+            "title": "Amizmiz → Kik-plateau → Ouirgane",
+            "description": "Ontbijt en fietscontrole, rotsachtige landschappen en terrasvelden. Dorpscafés en afdaling naar Ouirgane voor de nacht."
+          },
+          {
+            "title": "Ouirgane → Asni → Imlil",
+            "description": "Rustige wegen en landbouwpaden, klim richting de bergen, lunch in een dorp en aankomst in Imlil. Bespreking van weer en laatste etappe."
+          },
+          {
+            "title": "Imlil → Moulay Brahim → Marrakech",
+            "description": "Ontbijt en voorbereiding, afdaling langs kleine wegen en velden. Lunch en terugkeer naar Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-road-cycling-tour-4-day": {
+        "title": "4-daagse racefietstocht door de Atlas",
+        "intro": "Vier dagen over asfaltwegen van de Hoge Atlas, tussen de valleien van Asni en Ouirgane, lange beklimmingen en panoramische afdalingen.",
+        "level": "Uitdagend, afhankelijk van de route: voor ervaren klimmers.",
+        "nights": "",
+        "days": [
+          {
+            "title": "Marrakech → Tahanaout → Asni",
+            "description": "Welkom, fietsafstelling en briefing. Asfaltwegen aan de voet van de bergen, pauze bij Tahanaout en aankomst in Asni volgens afspraak."
+          },
+          {
+            "title": "Asni → Ouirgane-vallei",
+            "description": "Bergwegen tussen terrassen en dorpen, lange afdaling, lunch en de Nfis-vallei. Rondrit en verblijf volgens de omstandigheden."
+          },
+          {
+            "title": "Lange klim en panoramische afdaling",
+            "description": "Vroeg vertrek, lange klim met haarspeldbochten, verzamelen bij het uitzichtpunt en gecontroleerd afdalen naar het verblijf. Route op basis van weer en groep."
+          },
+          {
+            "title": "Laatste etappe → Marrakech",
+            "description": "Weer- en fietscontrole, glooiende wegen en eventueel een laatste klim. Lunch en terugkeer naar Marrakech per fiets of transfer zoals afgesproken."
+          }
+        ]
+      }
+    }
+  },
+  "no": {
+    "ui": {
+      "overview": "Oversikt",
+      "itinerary": "Reiseplan dag for dag",
+      "day": "Dag",
+      "route": "Langs ruten",
+      "maps": "Kart",
+      "elevation": "Høydemeter",
+      "photos": "Bilder fra turen",
+      "services": "Tjenester",
+      "included": "Inkludert",
+      "excluded": "Ikke inkludert",
+      "level": "Sykkelnivå",
+      "booking": "Bestilling",
+      "private": "Private datoer på forespørsel",
+      "destination": "Høye Atlas",
+      "indicative": "Distanser, høydemeter og etapper er veiledende og bekreftes med guiden.",
+      "noRide": "Ingen planlagt sykling",
+      "stageMap": "Se etappen på kartet",
+      "confirmation": "Tjenestene bekreftes i ditt personlige tilbud.",
+      "emptyIncluded": "Spør teamet vårt om hvilke tjenester som er inkludert.",
+      "planning": "Reiseplanlegging og rutekoordinering",
+      "guide": "Lokal guide og støtte ifølge tilbudet",
+      "accommodation": "Overnatting ifølge bekreftet pakke",
+      "meals": "Måltider i bekreftet reiseplan",
+      "rental": "Sykkelleie hvis inkludert",
+      "support": "Følgebil og transport ifølge tilbudet",
+      "luggage": "Bagasjetransport etter avtale",
+      "assistance": "Koordinering og praktisk bistand under turen",
+      "battery": "Batterier og lading etter avtale",
+      "flights": "Internasjonale flyreiser og ikke-avtalte flyplasstjenester",
+      "insurance": "Reise- og redningsforsikring",
+      "excludeRental": "Sykkelleie og utstyr med mindre det er avtalt",
+      "food": "Ikke oppgitte måltider, drikke og tjenester",
+      "personal": "Personlige utgifter og tips",
+      "extras": "Ikke-avtalte ekstra netter og transporter",
+      "faq": "Vanlige spørsmål",
+      "q1": "Er tallene endelige?",
+      "a1": "Nei, rute, distanser og høydemeter avhenger av vær, terreng og gruppen.",
+      "q2": "Kan jeg tilpasse ruten?",
+      "a2": "Ja, diskuter datoer, nivå, sykler og støtte med teamet før bekreftelse.",
+      "bookingIntro": "Be om et tilbud tilpasset datoene og gruppen din.",
+      "related": "Flere turer",
+      "more": "Finn flere turer",
+      "notice": "Oversatte turer er tilgjengelige på dette språket; øvrige er merket EN.",
+      "duration": "Varighet",
+      "ridingDays": "Sykkel-etapper",
+      "routeIntro": "Kart og høydemeter per etappe",
+      "mapEnglish": "Betjeningen av det interaktive kartet og diagrammet er fortsatt på engelsk.",
+      "collectionPhoto": "Bilde fra samlingen",
+      "close": "Lukk",
+      "previous": "Forrige bilde",
+      "next": "Neste bilde"
+    },
+    "tours": {
+      "atlas-singletrack-mountain-bike-tour-6-day": {
+        "title": "6 dagers stisykling i Atlasfjellene",
+        "intro": "Seks dager med teknisk terrengsykling i Høye Atlas, over fjellpass, gjennom amazighlandsbyer og ned steinete stier.",
+        "level": "Middels til avansert: erfaring med tekniske utforkjøringer og god utholdenhet.",
+        "nights": "5 netter",
+        "days": [
+          {
+            "title": "Oukaimeden → Imlil",
+            "description": "Fra Marrakech til Oukaimeden (2 660 m). Over Tizi Addi, gjennom Tachedirt-dalen og over Tizi Tamatert før nedkjøring til Imlil. Planlagte måltider og overnatting i gjestehus."
+          },
+          {
+            "title": "Imlil → Tizi Tzikerte → Id Aissa",
+            "description": "Opp til passet på 2 600 m; muldyr bærer syklene på den ikke-syklbare delen. Bratte stier i Ouazzaden-dalen, måltider og overnatting i Id Aissa."
+          },
+          {
+            "title": "Ouirgane → Amizmiz-dalen",
+            "description": "Landsbyer, smale stier og en teknisk kløft fram til Amizmiz. Tidlig ankomst, mulig hammam, måltider og gjestehus."
+          },
+          {
+            "title": "Amizmiz → Ait Hamed",
+            "description": "Gjennom olivenlunder til platået, te og lunsj hos en amazighfamilie. Lange stigninger og rask nedkjøring til Ait Hamed; natt i gjestehus."
+          },
+          {
+            "title": "Ait Hamed → Ijoukak",
+            "description": "Over et pass, tørre steinete elveleier og en bro til Ijoukak-dalen under veien til Tizi n’Test. Måltider og overnatting i Ijoukak."
+          },
+          {
+            "title": "Siste pass → Ouirgane → Marrakech",
+            "description": "Siste stigning og flytende nedkjøring til Ouirgane, sykkelvask og transport til Marrakech. Frokost og lunsj planlagt; avslutningsmiddag i Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-e-bike-tour-4-day": {
+        "title": "4 dagers el-terrengsykling i Atlasfjellene",
+        "intro": "Opplev daler og landsbyer i Høye Atlas på elektrisk terrengsykkel, langs landlige veier og assisterte stigninger i gruppens tempo.",
+        "level": "Nybegynner til middels: balanse, bremsing og sykkelkontroll er nødvendig.",
+        "nights": "3 netter",
+        "days": [
+          {
+            "title": "Ankomst i Marrakech",
+            "description": "Overnatting, møte med guiden og gjennomgang av rute, utstyr og batterier. Ingen planlagt sykling; eventuell tur avtales."
+          },
+          {
+            "title": "Marrakech → Asni → Imlil",
+            "description": "Klargjøring av elsykler, fjellveier og landlige spor. Tilpass assistanse og rekkevidde; middag og natt ved foten av fjellene."
+          },
+          {
+            "title": "Imlil → Azzaden-dalen → Ouirgane",
+            "description": "Etter frokost passerer vi landsbyer, terrasserte åkrer og valnøtttrær. Lang stigning og nedkjøring, tradisjonell lunsj, utsiktspauser og lading."
+          },
+          {
+            "title": "Ouirgane → Amizmiz → Marrakech",
+            "description": "Frokost og batterisjekk, kuperte veier og spor mellom olivenlunder, terrasser og landsbyer. Siste lunsj og transport til Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-gravel-ride-4-day": {
+        "title": "4 dagers gravelsykling i Atlasfjellene",
+        "intro": "Fire graveletapper på grusspor og rolige veier i Høye Atlas, fra Lalla Takerkoust-sjøen via Kik-platået til dalene ved Imlil.",
+        "level": "Middels til krevende: utholdenhet på variert underlag og kontroll på grus.",
+        "nights": "3 netter",
+        "days": [
+          {
+            "title": "Marrakech → Lalla Takerkoust → Amizmiz",
+            "description": "Velkomst og orientering, asfalt og fast grus. Lunsj med utsikt, olivenlunder og landsbyer; natt i Amizmiz."
+          },
+          {
+            "title": "Amizmiz → Kik-platået → Ouirgane",
+            "description": "Frokost og sykkelsjekk, steinete landskap og terrasserte åkrer. Pauser på landsbykafeer og nedkjøring til Ouirgane for natten."
+          },
+          {
+            "title": "Ouirgane → Asni → Imlil",
+            "description": "Rolige veier og jordbruksveier, stigning mot fjellene, lunsj i en landsby og ankomst i Imlil. Gjennomgang av været og siste etappe."
+          },
+          {
+            "title": "Imlil → Moulay Brahim → Marrakech",
+            "description": "Frokost og klargjøring, nedkjøring på småveier mellom åkrer. Lunsj og retur til Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-road-cycling-tour-4-day": {
+        "title": "4 dagers landeveissykling i Atlasfjellene",
+        "intro": "Fire dager på asfalterte veier i Høye Atlas, mellom dalene ved Asni og Ouirgane, med lange stigninger og panoramiske nedkjøringer.",
+        "level": "Krevende avhengig av ruten: for erfarne klatrere.",
+        "nights": "",
+        "days": [
+          {
+            "title": "Marrakech → Tahanaout → Asni",
+            "description": "Velkomst, sykkeltilpasning og orientering. Asfalterte veier ved fjellfoten, pause ved Tahanaout og ankomst i Asni etter avtale."
+          },
+          {
+            "title": "Asni → Ouirgane-dalen",
+            "description": "Fjellveier mellom terrasser og landsbyer, lang nedkjøring, lunsj og Nfis-dalen. Rundtur og overnatting etter forholdene."
+          },
+          {
+            "title": "Lang stigning og panoramisk nedkjøring",
+            "description": "Tidlig start, lang stigning i hårnålssvinger, samling ved utsiktspunkt og kontrollert nedkjøring til overnattingsstedet. Ruten tilpasses vær og gruppe."
+          },
+          {
+            "title": "Siste etappe → Marrakech",
+            "description": "Vær- og sykkelsjekk, kuperte veier og eventuell siste stigning. Lunsj og retur til Marrakech på sykkel eller med avtalt transport."
+          }
+        ]
+      }
+    }
+  },
+  "da": {
+    "ui": {
+      "overview": "Oversigt",
+      "itinerary": "Rejseplan dag for dag",
+      "day": "Dag",
+      "route": "Langs ruten",
+      "maps": "Kort",
+      "elevation": "Højdemeter",
+      "photos": "Billeder fra turen",
+      "services": "Ydelser",
+      "included": "Inkluderet",
+      "excluded": "Ikke inkluderet",
+      "level": "Cykelniveau",
+      "booking": "Booking",
+      "private": "Private datoer på forespørgsel",
+      "destination": "Høje Atlas",
+      "indicative": "Distancer, højdemeter og etaper er vejledende og bekræftes med guiden.",
+      "noRide": "Ingen planlagt cykling",
+      "stageMap": "Se etapen på kortet",
+      "confirmation": "Ydelserne bekræftes i dit personlige tilbud.",
+      "emptyIncluded": "Spørg vores team om de inkluderede ydelser.",
+      "planning": "Rejseplanlægning og rutekoordinering",
+      "guide": "Lokal guide og support ifølge tilbuddet",
+      "accommodation": "Indkvartering ifølge bekræftet pakke",
+      "meals": "Måltider i den bekræftede rejseplan",
+      "rental": "Cykelleje hvis inkluderet",
+      "support": "Følgebil og transfer ifølge tilbuddet",
+      "luggage": "Bagagetransport efter aftale",
+      "assistance": "Koordinering og praktisk hjælp under turen",
+      "battery": "Batterier og opladning efter aftale",
+      "flights": "Internationale flyrejser og ikke-aftalte lufthavnsydelser",
+      "insurance": "Rejse- og redningsforsikring",
+      "excludeRental": "Cykelleje og udstyr medmindre aftalt",
+      "food": "Ikke-oplyste måltider, drikkevarer og ydelser",
+      "personal": "Personlige udgifter og drikkepenge",
+      "extras": "Ikke-aftalte ekstra nætter og transfers",
+      "faq": "Ofte stillede spørgsmål",
+      "q1": "Er tallene endelige?",
+      "a1": "Nej, rute, distancer og højdemeter afhænger af vejr, terræn og gruppen.",
+      "q2": "Kan jeg tilpasse ruten?",
+      "a2": "Ja, tal med vores team om datoer, niveau, cykler og assistance før bekræftelse.",
+      "bookingIntro": "Bed om et tilbud tilpasset datoerne og gruppen din.",
+      "related": "Flere ture",
+      "more": "Find flere ture",
+      "notice": "Oversatte ture er tilgængelige på dette sprog; øvrige er markeret EN.",
+      "duration": "Varighed",
+      "ridingDays": "Cykeletaper",
+      "routeIntro": "Kort og højdemeter pr. etape",
+      "mapEnglish": "Betjeningen af det interaktive kort og diagrammet er stadig på engelsk.",
+      "collectionPhoto": "Billede fra samlingen",
+      "close": "Luk",
+      "previous": "Forrige billede",
+      "next": "Næste billede"
+    },
+    "tours": {
+      "atlas-singletrack-mountain-bike-tour-6-day": {
+        "title": "6 dages MTB-singletracktur i Atlasbjergene",
+        "intro": "Seks dage med teknisk mountainbike i Høje Atlas, over bjergpas, gennem amazighlandsbyer og ned ad stenede spor.",
+        "level": "Øvet til avanceret: erfaring med tekniske nedkørsler og god udholdenhed.",
+        "nights": "5 nætter",
+        "days": [
+          {
+            "title": "Oukaimeden → Imlil",
+            "description": "Fra Marrakech til Oukaimeden (2.660 m). Over Tizi Addi, gennem Tachedirt-dalen og over Tizi Tamatert, før nedkørslen til Imlil. Planlagte måltider og overnatning på gæstehus."
+          },
+          {
+            "title": "Imlil → Tizi Tzikerte → Id Aissa",
+            "description": "Op til passet i 2.600 m; muldyr bærer cyklerne på den ikke-cyklbare strækning. Stejle stier i Ouazzaden-dalen, måltider og nat i Id Aissa."
+          },
+          {
+            "title": "Ouirgane → Amizmiz-dalen",
+            "description": "Landsbyer, singletracks og en teknisk kløft frem til Amizmiz. Tidlig ankomst, mulighed for hammam, måltider og nat på gæstehus."
+          },
+          {
+            "title": "Amizmiz → Ait Hamed",
+            "description": "Gennem olivenlunde til plateauet, te og frokost hos en amazighfamilie. Lange stigninger og hurtig nedkørsel til Ait Hamed; nat på gæstehus."
+          },
+          {
+            "title": "Ait Hamed → Ijoukak",
+            "description": "Over et pas, tørre stenede flodlejer og en bro til Ijoukak-dalen neden for Tizi n’Test-vejen. Måltider og overnatning i Ijoukak."
+          },
+          {
+            "title": "Sidste pas → Ouirgane → Marrakech",
+            "description": "Sidste stigning og flydende nedkørsel til Ouirgane, cykelvask og transfer til Marrakech. Morgenmad og frokost planlagt; afslutningsmiddag i Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-e-bike-tour-4-day": {
+        "title": "4 dages el-MTB-tur i Atlasbjergene",
+        "intro": "Oplev dale og landsbyer i Høje Atlas på el-mountainbike, ad landlige spor og assisterede stigninger i gruppens tempo.",
+        "level": "Begynder til øvet: balance, opbremsning og cykelkontrol er nødvendigt.",
+        "nights": "3 nætter",
+        "days": [
+          {
+            "title": "Ankomst i Marrakech",
+            "description": "Indkvartering, møde med guiden og briefing om rute, udstyr og batterier. Ingen planlagt cykling; eventuel tur kan aftales."
+          },
+          {
+            "title": "Marrakech → Asni → Imlil",
+            "description": "Klargøring af el-MTB, bjergveje og landlige spor. Tilpas assistance og rækkevidde; middag og nat ved bjergenes fod."
+          },
+          {
+            "title": "Imlil → Azzaden-dalen → Ouirgane",
+            "description": "Efter morgenmaden gennem landsbyer, terrasser og valnøddetræer. Lang stigning og nedkørsel, traditionel frokost, udsigtspauser og opladning."
+          },
+          {
+            "title": "Ouirgane → Amizmiz → Marrakech",
+            "description": "Morgenmad og batteritjek, kuperede veje og spor mellem olivenlunde, terrasser og landsbyer. Sidste frokost og transfer til Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-gravel-ride-4-day": {
+        "title": "4 dages graveltur i Atlasbjergene",
+        "intro": "Fire graveletaper på grusspor og stille veje i Høje Atlas, fra Lalla Takerkoust-søen via Kik-plateauet til dalene omkring Imlil.",
+        "level": "Moderat til krævende: udholdenhed på blandet underlag og kontrol på grus.",
+        "nights": "3 nætter",
+        "days": [
+          {
+            "title": "Marrakech → Lalla Takerkoust → Amizmiz",
+            "description": "Velkomst og briefing, asfalt og fast grus. Frokost med udsigt, olivenlunde og landsbyer; nat i Amizmiz."
+          },
+          {
+            "title": "Amizmiz → Kik-plateauet → Ouirgane",
+            "description": "Morgenmad og cykeltjek, stenede landskaber og terrasserede marker. Pauser på landsbycaféer og nedkørsel til Ouirgane for natten."
+          },
+          {
+            "title": "Ouirgane → Asni → Imlil",
+            "description": "Stille veje og markspor, stigning mod bjergene, frokost i en landsby og ankomst i Imlil. Gennemgang af vejr og sidste etape."
+          },
+          {
+            "title": "Imlil → Moulay Brahim → Marrakech",
+            "description": "Morgenmad og klargøring, nedkørsel ad småveje mellem marker. Frokost og retur til Marrakech."
+          }
+        ]
+      },
+      "atlas-mountains-road-cycling-tour-4-day": {
+        "title": "4 dages landevejscykling i Atlasbjergene",
+        "intro": "Fire dage på asfalterede veje i Høje Atlas, mellem dalene ved Asni og Ouirgane, med lange stigninger og panoramiske nedkørsler.",
+        "level": "Krævende afhængigt af ruten: for rutinerede bjergcyklister.",
+        "nights": "",
+        "days": [
+          {
+            "title": "Marrakech → Tahanaout → Asni",
+            "description": "Velkomst, cykeltilpasning og briefing. Asfalterede veje ved bjergenes fod, pause nær Tahanaout og ankomst i Asni efter aftale."
+          },
+          {
+            "title": "Asni → Ouirgane-dalen",
+            "description": "Bjergveje mellem terrasser og landsbyer, lang nedkørsel, frokost og Nfis-dalen. Rundtur og indkvartering efter forholdene."
+          },
+          {
+            "title": "Lang stigning og panoramisk nedkørsel",
+            "description": "Tidlig start, lang stigning med hårnålesving, samling ved udsigtspunktet og kontrolleret nedkørsel til indkvarteringen. Ruten tilpasses vejr og gruppe."
+          },
+          {
+            "title": "Sidste etape → Marrakech",
+            "description": "Vejr- og cykeltjek, kuperede veje og eventuel sidste stigning. Frokost og retur til Marrakech på cykel eller med aftalt transfer."
+          }
+        ]
+      }
+    }
+  }
+}

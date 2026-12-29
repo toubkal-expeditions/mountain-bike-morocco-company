@@ -1,0 +1,214 @@
+/* Mountain Bike Morocco expedition template: V7 single-image hero and always-visible services. */
+.tour-v6{--exp-deep:#1a3329;--exp-green:#294b3a;--exp-sand:#e4ba83;--exp-paper:#fffdf8;--exp-line:#dcded0;background:#f9f7f0}
+.expedition-hero{background:#1e382d;color:#fffdf4;padding:20px 0 23px}
+.expedition-breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-size:12px;color:#d6dfd4;margin-bottom:15px}
+.expedition-breadcrumb span{color:#a4b5a6}.expedition-breadcrumb a:hover{color:var(--exp-sand)}
+.expedition-cover{min-height:clamp(400px,35vw,510px);display:flex;align-items:flex-end;position:relative;isolation:isolate;overflow:hidden;border-radius:10px 10px 0 0;background:#203b2e}
+.expedition-cover-art{position:absolute;inset:0}
+.expedition-cover-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.expedition-cover-art:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(12,30,23,.90) 0%,rgba(12,30,23,.78) 28%,rgba(12,30,23,.49) 53%,rgba(12,30,23,.09) 87%),linear-gradient(0deg,rgba(9,25,18,.48),transparent 65%)}
+.expedition-title-block{position:relative;z-index:1;min-width:0;width:min(760px,73%);padding:clamp(25px,3.3vw,48px);text-shadow:0 2px 14px #12271d65;pointer-events:none}
+.expedition-title-block a{pointer-events:auto;text-shadow:none}
+.expedition-eyebrow{display:flex;align-items:center;gap:9px;color:#f1c892;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px;overflow-wrap:anywhere}
+.expedition-eyebrow>span{width:24px;height:1px;background:#e4ba83;flex-shrink:0}
+.expedition-title-block h1{font-family:var(--serif);font-size:clamp(43px,4.6vw,73px);font-weight:400;line-height:1.01;letter-spacing:-.037em;color:#fffdf3;margin:0 0 14px;overflow-wrap:anywhere}
+.expedition-hero-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.expedition-hero-meta span{border:1px solid #d4e0d16e;background:#25473780;color:#f0f2e9;font-size:11px;font-weight:600;padding:5px 10px;border-radius:4px;line-height:1.4}
+.expedition-hero-meta span:first-child{color:#f4d1a0;border-color:#d0b27b9e}
+.expedition-title-block p{font-size:16px;color:#edf1e7;line-height:1.6;max-width:615px}
+.expedition-cover-actions{display:flex;align-items:center;flex-wrap:wrap;gap:11px 23px;margin-top:23px}
+.expedition-cover-actions .btn{min-height:46px;border-radius:5px;padding:11px 19px;background:#e1b780;color:#22392d}
+.expedition-cover-actions .btn:hover{background:#f0cd9e}
+.expedition-cover-contact{font-size:13px;color:#fffdf4;display:inline-flex;align-items:center;gap:7px;font-weight:600;min-height:42px;padding:4px 0}
+.expedition-cover-contact:hover{text-decoration:underline}
+.expedition-photos-button{position:absolute;right:19px;bottom:19px;z-index:2;display:flex;align-items:center;gap:8px;min-height:42px;padding:10px 13px;color:#fff;background:#172d24b8;border:1px solid #ffffff80;border-radius:5px;backdrop-filter:blur(5px);font-size:12px;font-weight:600;white-space:nowrap}
+.expedition-photos-button:hover{background:#203e30}
+.expedition-photo-icon{width:15px;height:12px;display:inline-block;border:1px solid currentColor;border-radius:2px;position:relative}
+.expedition-photo-icon:before{content:"";position:absolute;width:4px;height:4px;top:1px;right:2px;border-radius:50%;background:currentColor}
+.expedition-photo-icon:after{content:"";position:absolute;width:7px;height:5px;bottom:0;left:1px;border:solid currentColor;border-width:1px 0 0 1px;transform:skew(-30deg)}
+.tour-v6 .tour-section-nav{position:sticky;top:0;z-index:60;background:#263d31;border-bottom:0;box-shadow:0 4px 14px #203b2b1a}
+.tour-v6 .tour-section-nav .wrap{min-height:59px}
+.tour-v6 .tour-tab-row{gap:clamp(17px,2.3vw,32px)}
+.tour-v6 .tour-tab-row a{padding:20px 0 16px;color:#d6e0d5;font-weight:600;font-size:13px;border-bottom:3px solid transparent}
+.tour-v6 .tour-tab-row a.selected,.tour-v6 .tour-tab-row a:hover{color:#fff8ec;border-bottom-color:#e4ba83}
+.tour-v6 .tour-section-nav .nav-book{background:#dfb578;color:#20382b;border-radius:4px}
+.tour-v6 .tour-section-nav .nav-book:hover{background:#eacda2}
+.tour-v6 .ride-detail-layout{grid-template-columns:minmax(0,1fr) minmax(305px,354px);padding-block:31px 45px;gap:clamp(24px,3.9vw,57px)}
+.tour-v6 .tour-main-column .tour-section{margin-bottom:24px;padding-bottom:25px;scroll-margin-top:77px}
+.tour-v6 .tour-main-column h2{font-size:clamp(28px,2.8vw,39px);font-weight:700;letter-spacing:-.032em;line-height:1.12;margin-bottom:13px}
+.tour-v6 .ride-section-label{font-size:10px;margin-bottom:8px}
+.tour-v6 .ride-highlight-list{gap:11px 20px;margin:19px 0 23px}
+.tour-v6 .ride-highlight{background:#fffcf6;border:1px solid #e0dfd3;border-radius:7px;padding:15px 13px;gap:10px;align-items:start}
+.tour-v6 .ride-highlight-mark{width:25px;height:25px;background:#e7eddf;font-size:12px;color:#527358}
+.tour-v6 .ride-highlight strong{font-size:14px;line-height:1.46;color:#284437}
+.tour-v6 .ride-highlight p{margin:5px 0 0;font-size:13px!important;line-height:1.5}
+.expedition-facts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:#e0ded0;border:1px solid #d9ded3;border-top:0;border-radius:0 0 9px 9px;overflow:hidden;margin:0}
+.expedition-facts>div{background:#fffefa;min-width:0;padding:17px 15px 15px}
+.expedition-facts dt{font-size:10px;color:#8a6643;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;line-height:1.35}
+.expedition-facts dd{margin:0;color:#244535;font-family:var(--body);font-size:clamp(17px,1.7vw,24px);line-height:1.23;font-weight:700;letter-spacing:-.035em;overflow-wrap:anywhere}
+.expedition-facts dd small{display:block;font-size:10px;color:#67776b;font-weight:400;letter-spacing:0;margin-top:6px;line-height:1.35}
+.expedition-region{border-radius:7px;background:#e8ecdf;display:flex;align-items:center;gap:13px;padding:14px 16px;margin:0 0 21px}
+.expedition-region-pin{display:grid;place-items:center;border:1px solid #b0c0a9;background:#f5f4e9;color:#41664a;font-size:26px;width:42px;height:42px;border-radius:50%;flex-shrink:0}
+.expedition-region>div{flex:1;min-width:0}
+.expedition-region small{display:block;font-size:10px;font-weight:700;color:#68806a;letter-spacing:.10em;text-transform:uppercase}
+.expedition-region strong{display:block;font-size:15px;color:#2b4b38;line-height:1.35;margin-top:4px;overflow-wrap:anywhere}
+.expedition-region a{display:flex;align-items:center;gap:6px;font-weight:700;font-size:12px;color:#355e40;white-space:nowrap}
+.expedition-region a:hover{text-decoration:underline}
+.expedition-story{border-left:2px solid #b98e5e;padding-left:16px;margin:20px 0 0}
+.tour-v6 .expedition-story h3{font-family:var(--body);font-size:19px;margin:0 0 11px}
+.tour-v6 .expedition-story p:last-child{margin-bottom:0}
+.tour-v6 .timeline-stage-card{border-radius:8px;padding:17px 19px 14px;background:#fffefa}
+.tour-v6 .timeline-stage-number{background:#294b3a;border:2px solid #f4f2e9;box-shadow:0 0 0 2px #d1d4c4}
+.tour-v6 .timeline-stage-card h3{color:#253d30}
+.stage-map-link{display:inline-flex;align-items:center;gap:6px;margin-top:4px;text-decoration:underline;text-underline-offset:3px;font-size:12px;color:#416747;font-weight:700}
+.stage-map-link:hover{color:#a17046}
+.stage-map-link span{font-size:14px}
+.expedition-route-selector{border:1px solid #e0dfd4;border-radius:8px;padding:13px 14px 12px;background:#f1f3e9;margin-bottom:12px}
+.expedition-route-selector-head{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-bottom:10px}
+.expedition-route-selector-head strong{font-size:12px;color:#345340}
+.expedition-route-selector-head span{font-size:11px;color:#71806d;text-align:right}
+.expedition-route-days{display:flex;gap:6px;overflow-x:auto;padding:1px 1px 5px;scrollbar-width:thin;scrollbar-color:#b6c0ad transparent}
+.expedition-route-days button{flex-shrink:0;font-size:12px;color:#395744;border:1px solid #d4ddce;background:#fffefa;border-radius:4px;min-height:34px;padding:6px 11px;font-weight:600}
+.expedition-route-days button[aria-pressed="true"]{background:#31523c;border-color:#31523c;color:#fff}
+.expedition-route-days button:hover{border-color:#729075}
+.expedition-route-stage-facts{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;font-size:11px;border-top:1px solid #d9dfd1;margin-top:8px;padding-top:9px;color:#607866}
+.expedition-route-stage-facts>span{flex:1;min-width:120px;line-height:1.5}
+.expedition-route-stage-facts>strong{color:#31553e;white-space:nowrap;font-size:13px}
+.tour-v6 .route-tabs-v5 button[aria-selected="true"]{background:#e8ece0}
+.tour-v6 .route-figure{box-shadow:0 5px 14px #253d280e}
+.tour-v7 #inclusions>h2{font-family:var(--serif);font-size:clamp(31px,3vw,43px);font-weight:400;color:#244535;letter-spacing:-.035em;margin-bottom:19px}
+.tour-v7 #inclusions>h2:after{content:"";display:block;width:36px;height:2px;background:#b28a60;margin-top:10px}
+.expedition-inclusions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:stretch}
+.expedition-inclusion-panel{border:1px solid #d8ddcf;border-radius:7px;min-width:0;background:#fffefa;padding:clamp(17px,2vw,26px)}
+.expedition-inclusion-panel.included{background:#eff4ec}
+.tour-v7 .expedition-inclusion-panel h3{font-family:var(--serif);font-size:clamp(23px,2.2vw,30px);font-weight:400;letter-spacing:-.02em;line-height:1.13;color:#253e30;margin:0 0 19px}
+.tour-v7 .expedition-inclusion-list{padding:0;list-style:none;margin:0}
+.tour-v7 .expedition-inclusion-list li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#2f4338;line-height:1.65;margin:0 0 16px;padding:0;overflow-wrap:anywhere}
+.tour-v7 .expedition-inclusion-list li:last-child{margin:0}
+.tour-v7 .expedition-inclusion-panel.excluded .expedition-inclusion-list li{color:#626b64}
+.include-mark,.exclude-mark{flex-shrink:0;width:19px;height:19px;margin-top:3px;display:grid;place-items:center;color:#36734f;border:1.5px solid currentColor;border-radius:50%;font-weight:700;font-size:12px;line-height:1}
+.exclude-mark{color:#828b83}
+.tour-v7 .expedition-inclusion-empty{font-size:13px;line-height:1.65;color:#657368;margin:0}
+.tour-v7 .inclusion-confirmation{margin:13px 0 0;font-size:12px}
+.expedition-difficulty{display:grid;grid-template-columns: minmax(140px,.78fr) minmax(0,1.4fr);gap:18px;align-items:stretch;margin:15px 0 18px}
+.expedition-difficulty-level{background:#284938;color:#fff9ec;padding:23px 18px;border-radius:8px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.expedition-difficulty-level small{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#d6ba86;font-weight:700}
+.expedition-difficulty-level strong{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,43px);line-height:1.03;margin:7px 0;color:white;overflow-wrap:anywhere}
+.expedition-difficulty-level span{font-size:12px;color:#cbd9ca}
+.expedition-difficulty>div:last-child{align-self:center}
+.tour-v6 .expedition-difficulty h3{font-size:17px;margin-bottom:10px}
+.tour-v6 .expedition-difficulty p{font-size:13px;margin:0 0 7px;line-height:1.6}
+.tour-v6 .tour-main-column .expedition-booking-prompt{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1px solid #d7dccf;background:#edf1e6;padding:21px 20px;border-radius:8px}
+.tour-v6 .expedition-booking-prompt h2{font-size:25px;line-height:1.15;margin:0 0 8px}
+.tour-v6 .expedition-booking-prompt p{font-size:13px;line-height:1.5;margin:0}
+.expedition-booking-prompt .btn{min-height:43px;padding:9px 13px;flex-shrink:0}
+.tour-v6 .ride-booking-aside{top:73px;max-height:calc(100dvh - 84px);scroll-margin-top:74px}
+.tour-v6 .ride-booking-card{border:1px solid #d6dacd;border-top:3px solid #b98c5b;border-radius:9px;background:#fffefa;box-shadow:0 8px 25px #17352514}
+.tour-v6 .ride-booking-heading h2{font-size:34px}
+.tour-v6 .ride-booking-card .enquiry .actions .btn:first-child{background:#284837}
+.tour-v6 .ride-booking-card .enquiry .actions .btn:first-child:hover{background:#3c6048}
+.tour-v6 .ride-related{background:#efeee5}
+.expedition-end{background:#233e30;color:#f7f4e8;padding:42px 0}
+.expedition-end>.wrap{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.expedition-end h2{font-size:clamp(42px,5vw,68px);color:#fffaf0;font-family:var(--serif);font-weight:400;line-height:.95}
+.expedition-end p{font-size:14px;color:#d4dece;margin-top:11px;max-width:590px}
+.expedition-end .ride-section-label{color:#e4ba83}
+.expedition-end .ride-section-label>span{background:#e4ba83}
+.expedition-end-actions{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end;flex-shrink:0}
+.expedition-end-actions .btn-outline{color:#fffdf4;border-color:#e3e8dc80}
+@media(max-width:1100px){
+ .tour-v6 .ride-detail-layout{grid-template-columns:minmax(0,1fr) minmax(272px,303px);gap:23px}
+ .expedition-end-actions{max-width:50%}
+}
+@media(max-width:850px){
+ .tour-v6 .tour-section-nav .wrap{min-height:51px}
+ .tour-v6 .tour-tab-row{gap:21px}
+ .tour-v6 .tour-tab-row a{font-size:12px;padding:15px 0 12px}
+ .tour-v6 .ride-detail-layout{grid-template-columns:1fr;gap:24px;padding-block:24px 30px}
+ .tour-v6 .ride-booking-aside{position:static;max-height:none;scroll-margin-top:65px}
+ .tour-v6 .tour-main-column .tour-section{scroll-margin-top:65px}
+ .tour-v6 .ride-booking-heading h2{font-size:35px}
+ .expedition-end>.wrap{display:block}
+ .expedition-end-actions{max-width:100%;justify-content:flex-start;margin-top:18px}
+}
+@media(max-width:600px){
+ .tour-v6 .tour-main-column h2{font-size:29px;line-height:1.1}
+ .tour-v6 .tour-main-column .tour-section{padding-bottom:20px;margin-bottom:20px}
+ .tour-v6 .ride-highlight-list{grid-template-columns:1fr;gap:8px;margin:14px 0 17px}
+ .tour-v6 .ride-highlight{padding:12px;gap:8px}
+ .expedition-region{padding:11px;gap:8px}
+ .expedition-region-pin{width:32px;height:32px;font-size:20px}
+ .expedition-region strong{font-size:13px}
+ .expedition-region a{font-size:11px;gap:3px}
+ .expedition-region small{font-size:9px}
+ .expedition-story{padding-left:12px}
+ .tour-v6 .timeline-stage-card{padding:12px}
+ .expedition-route-selector{padding:10px 9px}
+ .expedition-route-selector-head{gap:8px;align-items:flex-start}
+ .expedition-route-selector-head strong{font-size:11px}
+ .expedition-route-selector-head span{font-size:10px;max-width:50%}
+ .expedition-route-days button{font-size:11px;padding:6px 9px;min-height:33px}
+ .expedition-difficulty{grid-template-columns:1fr;gap:12px}
+ .expedition-difficulty-level{padding:20px}
+ .expedition-difficulty-level strong{font-size:35px}
+ .tour-v6 .tour-main-column .expedition-booking-prompt{display:block;padding:15px}
+ .expedition-booking-prompt .btn{margin-top:13px}
+ .expedition-end{padding:31px 0}
+ .expedition-end-actions{gap:8px}
+ .expedition-end-actions .btn{min-height:43px;padding:10px 13px;font-size:11px}
+}
+@media(max-width:1100px){
+ .expedition-facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .expedition-facts>div{padding:13px 14px}
+ .expedition-facts dd{font-size:20px}
+}
+@media(max-width:770px){
+ .expedition-hero{padding:15px 0 17px}
+ .expedition-breadcrumb{font-size:11px;margin-bottom:11px}
+ .expedition-cover{display:block;min-height:0}
+ .expedition-cover-art{position:relative;height:clamp(220px,55vw,360px)}
+ .expedition-cover-art:after{background:linear-gradient(0deg,#132b2370,transparent 48%)}
+ .expedition-cover-art>img{object-position:center}
+ .expedition-title-block{width:100%;padding:23px 20px 26px;text-shadow:none}
+ .expedition-title-block h1{font-size:clamp(37px,7.5vw,53px);margin-bottom:10px}
+ .expedition-eyebrow{font-size:10px;margin-bottom:9px}
+ .expedition-hero-meta{gap:5px;margin-bottom:12px}
+ .expedition-hero-meta span{font-size:10px}
+ .expedition-title-block p{font-size:14px}
+ .expedition-cover-actions{margin-top:18px;gap:5px 15px}
+ .expedition-cover-contact{font-size:12px}
+ .expedition-photos-button{right:11px;bottom:11px;min-height:38px;font-size:11px;padding:8px 10px}
+ .expedition-inclusions{gap:10px}
+ .expedition-inclusion-panel{padding:17px}
+}
+@media(max-width:600px){
+ .expedition-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .expedition-facts>div{padding:12px}
+ .expedition-facts dt{font-size:9px}
+ .expedition-facts dd{font-size:18px}
+ .expedition-facts dd small{font-size:10px}
+ .expedition-title-block{padding:20px 16px 22px}
+ .expedition-inclusions{grid-template-columns:1fr}
+ .tour-v7 .expedition-inclusion-panel h3{font-size:27px;margin-bottom:14px}
+ .tour-v7 .expedition-inclusion-list li{font-size:14px;margin-bottom:13px}
+}
+
+
+/* MBM full-bleed tour hero */
+.tour-v7 .expedition-hero {padding:0; background:#203b2e;}
+.tour-v7 .expedition-hero > .wrap {width:100%;max-width:none;padding:0;margin:0;display:grid;grid-template-columns:minmax(0,1fr);}
+.tour-v7 .expedition-cover {grid-area:1/1;display:flex;align-items:flex-end;min-height:85vh;min-height:85svh;border-radius:0;width:100%;}
+.tour-v7 .expedition-cover-art {position:absolute;inset:0;height:100%;width:100%;}
+.tour-v7 .expedition-cover-art > img {width:100%;height:100%;object-fit:cover;object-position:center;}
+.tour-v7 .expedition-cover-art:after {background:linear-gradient(0deg,rgba(8,20,15,.86),rgba(8,20,15,.15) 65%,rgba(8,20,15,.32)),linear-gradient(90deg,rgba(8,20,15,.28),transparent 75%);}
+.tour-v7 .expedition-breadcrumb {grid-area:1/1;align-self:start;z-index:3;margin:0;padding:24px clamp(20px,6vw,100px);color:white;pointer-events:none;}
+.tour-v7 .expedition-breadcrumb a {pointer-events:auto;}
+.tour-v7 .expedition-title-block {width:min(950px,85%);padding:85px clamp(20px,6vw,100px) 70px;text-shadow:0 2px 12px #0007;}
+.tour-v7 .expedition-title-block h1 {font-size:clamp(44px,6vw,90px);}
+.tour-v7 .expedition-facts {grid-area:2/1;border-radius:0;margin:0;}
+@media(max-width:770px){
+ .tour-v7 .expedition-cover {min-height:85vh;min-height:85svh;}
+ .tour-v7 .expedition-title-block {width:100%;padding:90px 20px 80px;}
+ .tour-v7 .expedition-title-block h1 {font-size:clamp(36px,8vw,56px);}
+ .tour-v7 .expedition-photos-button {bottom:18px;right:20px;}
+}

@@ -1,0 +1,28 @@
+/* Atlas panorama: a continuous, illustrated foreground with four meaningful category links. */
+#footer .footer-landscape{--scene-height:clamp(175px,15vw,245px);position:relative;isolation:isolate;background:#f6f3ea;padding:0;overflow:hidden}
+#footer .footer-atlas-scene{display:block;position:absolute;inset:0 0 auto;width:100%;height:var(--scene-height);z-index:-1;min-width:940px}
+#footer .footer-ride-nav{width:100%;max-width:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;background:transparent;gap:0;padding:calc(var(--scene-height) - 78px) max(18px,calc((100% - var(--max))/2)) 15px}
+#footer .footer-ride-link{position:relative;min-width:0;gap:7px;border:0;padding:0 8px 8px;color:#263c31;text-shadow:none;font-size:14px;line-height:1.35;font-weight:700;transition:color .18s}
+#footer .footer-ride-link .bike-pictogram{color:#24352b;--bike-metal:#875b32;width:100px;filter:drop-shadow(0 1px 1px #f6f3e9);height:auto}
+#footer .footer-ride-link:hover,#footer .footer-ride-link:focus-visible{color:#85582e}
+#footer .footer-ride-link:focus-visible{outline-color:#875b32;outline-offset:2px}
+#footer .footer-ride-arrow{color:#875b32}
+#footer .footer{padding-top:26px}
+#footer .footer-grid{border-top:0;padding-top:10px}
+#main .home-hero[data-slide="mtb"] .home-hero-picture img{object-position:center 52%}
+#main .home-hero[data-slide="mtb"] .home-hero-shade{background:linear-gradient(90deg,#102319eb 0%,#11251bbe 33%,#1023194d 68%,#10231915 100%),linear-gradient(0deg,#0c1e17c7 0%,transparent 55%)}
+@media(max-width:1100px){
+ #footer .footer-atlas-scene{left:50%;right:auto;transform:translateX(-50%)}
+}
+@media(max-width:760px){
+ #footer .footer-landscape{--scene-height:145px}
+ #footer .footer-ride-nav{grid-template-columns:repeat(2,minmax(0,1fr));padding:calc(var(--scene-height) - 65px) 16px 15px;row-gap:12px}
+ #footer .footer-ride-link{font-size:13px;padding:0 6px 8px;gap:4px}
+ #footer .footer-ride-link .bike-pictogram{width:83px}
+ #footer .footer-ride-link:nth-child(-n+2){border-bottom:1px solid #c7c4b5}
+ #footer .footer-ride-link:nth-child(2n){border-right:0}
+ #footer .footer-grid{padding-top:8px}
+ #main .home-hero[data-slide="mtb"] .home-hero-picture img{object-position:62% 50%}
+ #main .home-hero[data-slide="mtb"] .home-hero-shade{background:linear-gradient(90deg,#102319c7,#10231929),linear-gradient(0deg,#0c1e17eb 0%,#1023198f 49%,#10231918 100%)}
+}
+@media(prefers-reduced-motion:reduce){#footer .footer-ride-link{transition:none}}

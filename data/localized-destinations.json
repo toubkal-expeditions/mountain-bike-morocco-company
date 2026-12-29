@@ -1,0 +1,1675 @@
+{
+  "fr": {
+    "ui": {
+      "indexTitle": "Destinations cyclistes au Maroc",
+      "indexDescription": "Découvrez les vallées du Haut Atlas, l’Anti-Atlas sauvage, les paysages désertiques du Sud et les routes tranquilles de la côte atlantique marocaine.",
+      "regions": "Régions",
+      "regionCount": "{n} destinations distinctes",
+      "landscapes": "Paysages",
+      "landscapeValue": "Atlas, désert et côte",
+      "rideOptions": "Types de sorties",
+      "rideValue": "VTT, VTT électrique, gravel et route",
+      "eyebrow": "Aventures cyclistes privées",
+      "explore": "Explorer les destinations",
+      "plan": "Préparer votre voyage",
+      "indexHeading": "Un pays. De nombreuses manières de le découvrir.",
+      "indexLead": "Les paysages changent radicalement du Haut Atlas au sud du Maroc et à l’Atlantique. Chaque région offre un caractère, un terrain et un rythme différents.",
+      "indexP1": "Autour de Marrakech, les contreforts et Agafay offrent des points de départ accessibles pour des voyages plus courts. Imlil et le Toubkal révèlent des vallées de haute montagne, des villages amazighs traditionnels et des sentiers plus exigeants. Plus au sud, l’Anti-Atlas et le Sahara offrent des pistes isolées, des vallées sèches et des paysages rocheux saisissants.",
+      "indexP2": "Pour une autre perspective, la côte atlantique relie communautés côtières et routes rurales. Choisissez selon votre discipline, les distances souhaitées et le temps disponible. Notre équipe locale peut combiner plusieurs régions en un itinéraire privé.",
+      "indexImageAlt": "Cyclistes traversant une vallée accidentée du Haut Atlas",
+      "indexCaption": "Les montagnes et vallées autour d’Imlil et du Toubkal",
+      "marrakechLink": "Départs de Marrakech",
+      "atlasLink": "Circuits du Haut Atlas",
+      "contrasts": "Un pays de contrastes",
+      "eight": "Huit lieux extraordinaires pour rouler.",
+      "indexGridDescription": "Choisissez un paysage, puis découvrez les voyages à vélo et les expériences locales qui le rendent unique.",
+      "localKnowledge": "Explorez grâce à la connaissance locale",
+      "approachHeading": "Choisissez la région idéale pour votre pratique.",
+      "approachText": "Saison, altitude, revêtement et temps de transfert influencent un voyage cycliste. Discutez de vos dates, distances quotidiennes et niveau technique avec notre équipe avant de choisir. Nous pouvons comparer les destinations, préparer des étapes réalistes et définir les solutions d’hébergement et d’assistance adaptées au groupe.",
+      "allTours": "Découvrez tous nos circuits",
+      "approachImageAlt": "Cyclistes au-dessus des montagnes de l’Atlas",
+      "designed": "Pensé pour votre groupe",
+      "endTitle": "Le Maroc, à votre façon.",
+      "endText": "Indiquez vos dates, votre discipline et les paysages que vous rêvez de découvrir. Notre équipe locale vous aidera à organiser un séjour cycliste privé.",
+      "privateJourney": "Préparer un voyage privé",
+      "whatsapp": "Contactez-nous sur WhatsApp",
+      "exploreDestination": "Découvrir la destination",
+      "landscape": "Paysage",
+      "ridingExperience": "Expérience cycliste",
+      "regionalFocus": "Points forts de la région",
+      "cyclingMorocco": "Cyclisme au Maroc",
+      "journeys": "Découvrir les voyages",
+      "chooseRide": "Choisir votre sortie",
+      "planRegion": "Préparer une sortie dans cette région",
+      "regionImageAlt": "Paysages cyclistes de cette région",
+      "nextAdventure": "Votre prochaine aventure",
+      "regionJourneys": "Circuits : {name}",
+      "regionJourneysDescription": "Sélection de circuits qui partent de cette région ou la traversent. Le parcours exact et les arrangements sont confirmés avec votre guide.",
+      "custom": "Créer un itinéraire sur mesure",
+      "chooseStyle": "Choisissez votre discipline",
+      "findRide": "Trouvez la sortie qui vous convient.",
+      "stylesIntro": "Explorez nos disciplines ou demandez une sortie adaptée à cette destination.",
+      "inquire": "Se renseigner sur {style}",
+      "goodToKnow": "Bon à savoir",
+      "planningTitle": "Une préparation soignée, une meilleure sortie.",
+      "discussRoute": "Discuter de votre parcours",
+      "planningImageAlt": "Scènes de voyages cyclistes dans la région",
+      "moreMorocco": "Découvrez davantage le Maroc",
+      "moreDestinations": "Explorez d’autres destinations.",
+      "allDestinations": "Toutes les destinations",
+      "mtbDescription": "Singletracks naturels, sentiers accidentés et descentes exaltantes de l’Atlas.",
+      "emtbDescription": "Plus de montagnes, plus de liberté, grâce à l’assistance électrique.",
+      "gravelDescription": "Routes tranquilles, pistes isolées et paysages ouverts extraordinaires.",
+      "roadDescription": "Cols de montagne emblématiques et beauté de la route ouverte.",
+      "relatedCollections": "Explorer les collections cyclistes associées",
+      "seoTitle": "Où faire du vélo au Maroc ? Destinations cyclistes",
+      "seoDescription": "Explorez les régions cyclistes du Maroc, des montagnes de l’Atlas et d’Imlil à Agafay, au Sahara, à l’Anti-Atlas et à la côte atlantique. Trouvez votre terrain idéal.",
+      "detailSeoTitle": "Cyclisme : {name}",
+      "endRegionText": "Indiquez vos dates, votre discipline et les paysages que vous rêvez de découvrir. Notre équipe locale vous aidera à organiser un séjour cycliste privé dans la région : {name}."
+    },
+    "destinations": {
+      "atlas-mountains": {
+        "name": "Montagnes de l’Atlas",
+        "description": "Le Haut Atlas compte parmi les régions du Maroc les plus enrichissantes à explorer à vélo. Pistes de montagne, vallées accidentées, chemins de village et points de vue en altitude offrent un cadre varié pour le VTT, le VTT électrique, le gravel et le vélo de route. Le choix du parcours dépend de l’altitude, de la saison, de la distance quotidienne et de l’expérience de votre groupe ; prévoyez une marge pour l’adapter aux conditions.",
+        "tag": "HAUTS COLS · SENTIERS DE MONTAGNE",
+        "introTitle": "Un voyage en montagne rythmé par les sentiers, les villages et les vastes panoramas.",
+        "overview": [
+          "ROULEZ DANS LE HAUT ATLAS",
+          "Les montagnes de l’Atlas offrent un cadre varié pour un séjour à vélo au Maroc. Les pistes traversent des versants accidentés, les routes grimpent vers de hauts cols et les itinéraires sillonnent des vallées où les champs et les villages épousent le relief. À vélo, vous prenez le temps de découvrir progressivement ces paysages changeants, avec des haltes aux points de vue et des découvertes locales en chemin.",
+          "Aucun parcours ne convient à tous les cyclistes. Les vététistes peuvent préférer les sentiers techniques et les descentes ; les adeptes du VTT électrique peuvent souhaiter une assistance dans les longues montées ; les cyclistes gravel apprécier les pistes tranquilles et les routes rurales ; et les cyclistes sur route s’intéresser aux ascensions soutenues et aux cols. Le meilleur programme tient compte de votre expérience, du temps disponible, des conditions saisonnières et de la quantité de vélo souhaitée chaque jour.",
+          "Les transferts, l’altitude, le revêtement, l’assistance et l’hébergement influencent tous le déroulement d’un voyage de plusieurs jours. Communiquez vos priorités avant de confirmer l’itinéraire afin que les aspects pratiques soient pris en compte au même titre que l’expérience que vous recherchez en montagne."
+        ],
+        "headline": "Au-dessus des vallées, loin de l’ordinaire.",
+        "short": "Explorez les cols spectaculaires, les vallées en terrasses et les sentiers de montagne du Haut Atlas.",
+        "features": [
+          "Hauts cols de montagne",
+          "Sentiers de village et routes de vallée",
+          "Terrains variés"
+        ],
+        "seoTitle": "Cyclisme dans l’Atlas : VTT, VTTAE, gravel et route",
+        "seoDescription": "Découvrez le Haut Atlas marocain à vélo, des singletracks de village aux cols et routes de montagne. Explorez nos circuits guidés locaux."
+      },
+      "imlil-toubkal": {
+        "name": "Imlil et Toubkal",
+        "description": "Explorez le Haut Atlas autour d’Imlil et des contreforts du Toubkal, où vallées en terrasses, villages de montagne et versants accidentés façonnent la randonnée. Comparez les possibilités de VTT, VTT électrique, gravel et vélo de route et choisissez un parcours adapté au groupe, à la saison et à l’expérience des cyclistes.",
+        "tag": "HAUT ATLAS · RANDONNÉES EN MONTAGNE ET DANS LES VILLAGES",
+        "introTitle": "Du village d’Imlil aux contreforts du Toubkal, découvrez l’Atlas à vélo.",
+        "overview": [
+          "ROULEZ À IMLIL ET TOUBKAL",
+          "Imlil et les contreforts du Toubkal se trouvent au milieu de champs en terrasses, de villages traditionnels et de pentes abruptes du Haut Atlas. Le paysage évolue rapidement avec l’altitude, des routes de vallées cultivées aux pistes de montagne accidentées. La région peut servir de point de départ à diverses expériences cyclistes, des sentiers VTT techniques et ascensions assistées aux sorties gravel et aux parcours sur des routes asphaltées adaptées. Le meilleur choix dépend du parcours, de la saison et du type de vélo que vous aimez pratiquer.",
+          "Un bon itinéraire commence par une discussion franche sur la condition physique, la maîtrise du vélo, le type de vélo, la distance quotidienne et le temps disponible. Les itinéraires VTT et enduro peuvent comporter des surfaces accidentées ou techniques ; les parcours en VTT électrique doivent tenir compte de l’utilisation de la batterie ; les voyages gravel dépendent de l’état des pistes ; les étapes sur route doivent prendre en compte le dénivelé, la circulation et l’état de la chaussée. Vérifier ces éléments permet de concevoir un programme réaliste pour votre groupe.",
+          "Vous pouvez commencer par une courte randonnée locale ou envisager un voyage plus long reliant certaines vallées et zones de pratique. Le temps consacré aux transferts, à la récupération, aux haltes dans les villages et aux conditions changeantes de la montagne doit être prévu dans le programme, plutôt qu’ajouté au dernier moment."
+        ],
+        "headline": "Les montagnes qui sont chez nous.",
+        "short": "Découvrez les champs en terrasses, les remarquables sentiers de village et les contreforts accidentés qui entourent Imlil et le Toubkal.",
+        "features": [
+          "Village d’Imlil et contreforts",
+          "Pistes de vallée et sentiers de montagne",
+          "Connaissance locale du Haut Atlas"
+        ],
+        "seoTitle": "Imlil et Toubkal à vélo : sentiers du Haut Atlas",
+        "seoDescription": "Découvrez Imlil et le mont Toubkal à vélo, entre villages traditionnels, vallées en terrasses, pistes rocheuses et sentiers du Haut Atlas marocain."
+      },
+      "toubkal": {
+        "name": "Région du mont Toubkal",
+        "description": "Autour du Toubkal, le paysage s’élève rapidement des vallées cultivées vers un relief accidenté de haute montagne. Les circuits à vélo se préparent en accordant une attention particulière à l’altitude, à la météo, à l’état des pistes et au temps disponible. Cette région peut constituer une étape mémorable d’un itinéraire guidé en VTT ou en VTT électrique lorsque le programme est adapté à la saison et aux participants.",
+        "tag": "SOMMETS SPECTACULAIRES · HAUT ATLAS",
+        "introTitle": "Une région de montagne emblématique. Quatre façons de la découvrir à vélo.",
+        "overview": [
+          "ROULEZ DANS LA RÉGION DU TOUBKAL",
+          "Le Toubkal domine un paysage de montagne spectaculaire, composé de champs en terrasses, de villages traditionnels et de versants accidentés du Haut Atlas. La région peut servir de point de départ à diverses expériences cyclistes, des sentiers VTT techniques et ascensions assistées aux sorties gravel et parcours sur des routes asphaltées adaptées. Le meilleur choix dépend du parcours, de la saison et du type de vélo que vous aimez pratiquer.",
+          "Un bon itinéraire commence par une discussion franche sur la condition physique, la maîtrise du vélo, le type de vélo, la distance quotidienne et le temps disponible. Les itinéraires VTT et enduro peuvent comporter des surfaces accidentées ou techniques ; les parcours en VTT électrique doivent tenir compte de l’utilisation de la batterie ; les voyages gravel dépendent de l’état des pistes ; les étapes sur route doivent prendre en compte le dénivelé, la circulation et l’état de la chaussée. Vérifier ces éléments permet de concevoir un programme réaliste pour votre groupe.",
+          "Vous pouvez commencer par une courte randonnée locale ou envisager un voyage plus long reliant certaines vallées et zones de pratique. Le temps consacré aux transferts, à la récupération, aux haltes dans les villages et aux conditions changeantes de la montagne doit être prévu dans le programme, plutôt qu’ajouté au dernier moment."
+        ],
+        "headline": "Une randonnée au pied de sommets impressionnants.",
+        "short": "Découvrez les saisissants paysages de montagne et les itinéraires villageois de la région du Toubkal.",
+        "features": [
+          "Contreforts du Toubkal",
+          "Paysages montagneux accidentés",
+          "Planification tenant compte de l’altitude"
+        ],
+        "seoTitle": "Cyclisme au mont Toubkal, Haut Atlas marocain",
+        "seoDescription": "Explorez les contreforts du mont Toubkal à vélo, entre villages de montagne, vallées accidentées et parcours adaptés à votre niveau."
+      },
+      "anti-atlas": {
+        "name": "Anti-Atlas",
+        "description": "L’Anti-Atlas apporte un caractère différent à un séjour cycliste au Maroc, avec ses formations rocheuses, ses vallées sèches, ses villages isolés et ses routes paisibles. Il peut convenir aux cyclistes qui recherchent un voyage loin des zones de montagne plus fréquentées, notamment en gravel ou sur route. La distance entre les services, la température, l’eau et la logistique de l’assistance doivent être prises en compte pour chaque étape.",
+        "tag": "COLLINES ROCHEUSES · ITINÉRAIRES PAISIBLES",
+        "introTitle": "Collines de granit, parcours tranquilles et quatre façons de découvrir la région à vélo.",
+        "overview": [
+          "ROULEZ DANS LE SUD DU MAROC",
+          "L’Anti-Atlas offre une ambiance différente des régions montagneuses plus élevées du Maroc. Autour de Tafraoute et dans la campagne environnante, les cyclistes découvrent des collines accidentées, d’impressionnantes formations rocheuses, des vallées sèches et de petits villages reliés par des routes et pistes rurales. La région se prête à plusieurs disciplines, mais le parcours idéal dépend de vos préférences : VTT technique, vélo à assistance électrique, gravel ou longues journées sur route asphaltée.",
+          "La planification commence par votre expérience, votre équipement, vos dates de voyage et votre distance quotidienne préférée. Les parcours VTT peuvent traverser des terrains accidentés ou rocheux ; les itinéraires électriques doivent prendre en compte l’autonomie de la batterie et l’exposition ; les voyages gravel dépendent du revêtement et de l’orientation ; les étapes sur route doivent tenir compte du dénivelé, de la circulation et de l’état de la chaussée. Dans tous les cas, l’eau, la température et des distances réalistes sont essentiels.",
+          "Vous pouvez vous renseigner sur une courte sortie autour de Tafraoute ou un voyage plus long reliant différentes zones du sud du Maroc. Les transferts, les hébergements de nuit, le temps de récupération et les conditions locales du parcours doivent être vérifiés avant d’arrêter l’itinéraire définitif."
+        ],
+        "headline": "Paysages sauvages. Routes plus paisibles.",
+        "short": "Parcourez les collines rocheuses, les vallées sèches et les paysages remarquables de l’Anti-Atlas marocain.",
+        "features": [
+          "Collines et vallées rocheuses",
+          "Routes tranquilles et pistes isolées",
+          "Tafraoute et paysages du Sud"
+        ],
+        "seoTitle": "Circuits à vélo dans l’Anti-Atlas et le sud du Maroc",
+        "seoDescription": "Explorez l’Anti-Atlas en VTT, gravel ou vélo de route. Découvrez ses paysages rocheux, routes paisibles et villages isolés lors de circuits privés."
+      },
+      "marrakech": {
+        "name": "Marrakech et ses campagnes",
+        "description": "Marrakech est un point de départ pratique pour de courtes randonnées guidées ou des voyages plus longs dans la campagne environnante. Depuis la ville, un itinéraire cycliste peut rejoindre les routes rurales, les contreforts et les vallées voisines, ou d’autres régions du Maroc. Tenez compte des temps de transfert, de l’heure de la journée, de la circulation, du type de vélo et du temps que vous souhaitez consacrer à rouler.",
+        "tag": "VILLE ROUGE · RANDONNÉES AU-DELÀ DE LA CITÉ",
+        "introTitle": "Culture urbaine, grands espaces et quatre façons de les découvrir à vélo.",
+        "overview": [
+          "PARTEZ DE LA VILLE ROUGE",
+          "Marrakech constitue un point de départ pratique pour un séjour cycliste, qui peut aller d’une courte randonnée à la campagne à un voyage plus long vers les montagnes de l’Atlas ou l’Atlantique. En quittant l’agitation de la ville, vous changez de rythme : routes rurales, contreforts dégagés, villages et paysages en bordure du désert sont autant de possibilités selon le parcours retenu. Le vélo permet de découvrir les paysages au-delà des principaux sites et de construire un voyage autour de la pratique qui vous plaît.",
+          "Chaque discipline appelle un parcours différent. Le VTT et l’enduro peuvent emprunter des pistes accidentées ou des descentes techniques ; les itinéraires en VTT électrique doivent tenir compte de la capacité de la batterie et du dénivelé ; les voyages gravel dépendent de la qualité du revêtement ; les étapes sur route doivent prendre en compte les pentes, la circulation et l’état de la chaussée. Précisez rapidement votre expérience, votre équipement et la distance quotidienne souhaitée afin que le parcours proposé soit évalué de façon réaliste.",
+          "Que vous souhaitiez une sortie pendant un séjour en ville ou plusieurs jours reliant Marrakech aux campagnes environnantes, une bonne organisation doit laisser du temps pour les transferts, les pauses pour boire, la récupération et les découvertes locales. Les itinéraires exacts, les disponibilités et les prestations incluses doivent être confirmés pour vos dates."
+        ],
+        "headline": "Au-delà de la ville, un monde à découvrir.",
+        "short": "Quittez la Ville rouge pour des campagnes dégagées, des contreforts paisibles et des escapades cyclistes mémorables.",
+        "features": [
+          "Départs possibles de Marrakech",
+          "Routes rurales et contreforts",
+          "Sorties à la journée et escapades prolongées"
+        ],
+        "seoTitle": "Cyclisme à Marrakech : circuits et excursions à vélo",
+        "seoDescription": "Trouvez des circuits près de Marrakech, des sorties à la campagne et pistes du désert d’Agafay aux aventures de plusieurs jours dans le Haut Atlas."
+      },
+      "agafay-desert": {
+        "name": "Désert d’Agafay",
+        "description": "À proximité de Marrakech, la région d’Agafay offre un paysage dégagé et rocheux qui contraste avec les vallées plus verdoyantes de l’Atlas. Certaines pistes peuvent convenir au VTT, au VTT électrique ou au gravel selon leur revêtement et les conditions. Préparez soigneusement la sortie en tenant compte de la chaleur, de l’eau, de l’exposition, de la distance et du vélo utilisé, et confirmez le parcours avant le départ.",
+        "tag": "HORIZONS OUVERTS · TERRAIN ROCHEUX",
+        "introTitle": "Pistes rocheuses, vastes horizons et quatre façons de parcourir Agafay.",
+        "overview": [
+          "AUX PORTES DU DÉSERT ROCHEUX",
+          "Agafay est un paysage aride et rocheux à proximité de Marrakech, offrant un contraste saisissant avec les rues de la ville et les vallées plus verdoyantes des montagnes. Plutôt que de vastes dunes de sable, la région est connue pour ses collines pierreuses, ses pistes sèches et ses vues dégagées. Le meilleur parcours dépend du revêtement disponible, de votre équipement, de la saison et de votre aisance à rouler en terrain exposé.",
+          "Chaque discipline nécessite une approche différente. Les itinéraires VTT exigent de l’assurance sur des surfaces irrégulières et rocheuses ; les sorties électriques doivent tenir compte de l’autonomie et de la recharge ; les parcours gravel doivent être adaptés à la largeur des pneus et à l’état des pistes ; et le vélo de route doit emprunter des routes asphaltées appropriées, en tenant compte de la circulation et des pentes. Communiquez votre expérience, votre équipement et votre distance préférée pour permettre une évaluation réaliste du parcours.",
+          "Que vous souhaitiez une sortie d’une journée ou un voyage plus long combinant Agafay avec le lac Lalla Takerkoust ou les contreforts de l’Atlas, la planification doit prévoir la chaleur, l’eau, les transferts et des pauses régulières. Les parcours exacts, l’accès, les disponibilités et les prestations doivent être confirmés pour vos dates."
+        ],
+        "headline": "Là où les collines rencontrent l’horizon.",
+        "short": "Découvrez les pistes rocheuses d’Agafay, ses horizons ouverts et ses vues vers l’Atlas.",
+        "features": [
+          "Pistes désertiques rocheuses",
+          "Vues dégagées sur l’Atlas",
+          "Sorties à la journée et voyages multirégions"
+        ],
+        "seoTitle": "Désert d’Agafay à vélo : circuits depuis Marrakech",
+        "seoDescription": "Parcourez les paysages rocheux d’Agafay près de Marrakech. Explorez les pistes ouvertes et contreforts en VTT, vélo électrique ou gravel."
+      },
+      "sahara-desert": {
+        "name": "Sahara et sud du Maroc",
+        "description": "Le sud du Maroc ajoute de larges horizons, des vallées sèches, des oasis habitées et des pistes en bordure du désert à un voyage cycliste. Les itinéraires peuvent être conçus autour de paysages et de découvertes régionales ; mais les distances, la température, l’eau et l’assistance deviennent particulièrement importantes loin des grandes villes. Un voyage multirégional doit prévoir un temps de transfert réaliste ainsi que du temps à vélo.",
+        "tag": "PISTES DÉSERTIQUES · VASTES PAYSAGES",
+        "introTitle": "Routes désertiques, pistes isolées et quatre façons de découvrir le sud du Maroc.",
+        "overview": [
+          "ITINÉRAIRES DÉSERTIQUES DU SUD MAROCAIN",
+          "La porte du Sahara marocain se situe bien au-delà de Marrakech et offre un paysage très différent du Haut Atlas : vastes vallées sèches, palmeraies, plateaux et grandes dunes près de Merzouga. Un voyage à vélo exige une préparation minutieuse car les parcours, accès, points d’eau et services d’assistance peuvent être très éloignés. Le meilleur parcours dépend du revêtement disponible, de votre équipement, de la saison et de votre aisance à rouler en terrain exposé.",
+          "Chaque discipline nécessite une approche différente. Les itinéraires VTT exigent de l’assurance sur des surfaces irrégulières et rocheuses ; les sorties électriques doivent tenir compte de l’autonomie et de la recharge ; les parcours gravel doivent être adaptés à la largeur des pneus et à l’état des pistes ; et le vélo de route doit emprunter des routes asphaltées appropriées, en tenant compte de la circulation et des pentes. Communiquez votre expérience, votre équipement et votre distance préférée pour permettre une évaluation réaliste du parcours.",
+          "Que vous souhaitiez une sortie plus courte ou un voyage reliant Merzouga, l’Erg Chebbi, la vallée du Drâa ou les contreforts de l’Atlas, la planification doit prévoir la chaleur, l’eau, les transferts, les points de ravitaillement et les pauses régulières. Les parcours exacts, l’accès, les disponibilités et les prestations doivent être confirmés pour vos dates."
+        ],
+        "headline": "Voyage dans le grand Sud.",
+        "short": "Explorez les routes isolées en bordure du désert, les vastes vallées et les paysages changeants du sud marocain.",
+        "features": [
+          "Pistes en bordure du désert",
+          "Oasis et vallées sèches",
+          "Expéditions multirégions"
+        ],
+        "seoTitle": "Circuits à vélo vers le Sahara et le sud du Maroc",
+        "seoDescription": "Explorez le sud marocain à vélo, entre pistes en bordure du désert, vallées sèches et oasis. Découvrez nos expéditions privées vers le Sahara."
+      },
+      "atlantic-coast": {
+        "name": "Côte atlantique",
+        "description": "La côte atlantique marocaine offre un rythme différent, avec des vues sur l’océan, des communautés côtières et des parcours à travers la campagne. Elle peut convenir aux cyclistes sur route et gravel qui recherchent des routes dégagées et des paysages changeants, ou aux voyageurs qui souhaitent associer le vélo à un séjour en bord de mer. Le choix du parcours doit tenir compte du vent, de l’état des routes, des distances et du rythme souhaité par le groupe.",
+        "tag": "AIR MARIN · RANDONNÉES CÔTIÈRES",
+        "introTitle": "Air marin, pistes rurales et routes dégagées : quatre façons de découvrir Essaouira.",
+        "overview": [
+          "LA CÔTE ATLANTIQUE MAROCAINE",
+          "Essaouira constitue un point de départ singulier pour un séjour cycliste au Maroc. Le cadre atlantique, la campagne environnante et les parcours vers des lieux comme Sidi Kaouki offrent une alternative au relief de haute montagne de l’Atlas. Selon le voyage, les cyclistes peuvent découvrir des routes asphaltées adaptées, des pistes fermes et certains sentiers, avec un itinéraire construit autour des paysages et du style de pratique qu’ils apprécient.",
+          "Chaque discipline demande une préparation différente. Les itinéraires VTT doivent être adaptés à votre niveau technique et à l’état des sentiers ; les voyages électriques exigent un plan réaliste d’autonomie et de recharge ; les circuits gravel nécessitent des pneus adaptés et une évaluation attentive des sections meubles ou sablonneuses ; le vélo de route doit prendre en compte le vent, la circulation, le revêtement et le dénivelé. Le meilleur parcours est celui qui convient au cycliste et aux conditions, plutôt qu’une distance fixée à l’avance.",
+          "Une courte randonnée côtière peut s’intégrer à un séjour en ville, tandis qu’un itinéraire plus long permet de découvrir davantage la campagne ou de relier certaines zones à Marrakech. Confirmez les accès, les distances quotidiennes, les conditions météorologiques, l’assistance, l’hébergement et les transferts avant de finaliser le voyage."
+        ],
+        "headline": "Un autre rythme, au bord de l’océan.",
+        "short": "Découvrez les communautés côtières, les campagnes dégagées et les itinéraires plus paisibles près de l’Atlantique.",
+        "features": [
+          "Essaouira et villages côtiers",
+          "Routes dégagées et pistes rurales",
+          "Air marin et voyage à un rythme plus calme"
+        ],
+        "seoTitle": "Côte atlantique à vélo : Essaouira et environs",
+        "seoDescription": "Découvrez les routes côtières, l’arrière-pays d’arganiers et les pistes près d’Essaouira. Explorez nos voyages guidés sur route et gravel."
+      }
+    }
+  },
+  "es": {
+    "ui": {
+      "indexTitle": "Destinos ciclistas en Marruecos",
+      "indexDescription": "Explora los valles montañosos del Alto Atlas, el abrupto Anti-Atlas, los paisajes desérticos del sur y las carreteras tranquilas de la costa atlántica marroquí.",
+      "regions": "Regiones",
+      "regionCount": "{n} destinos distintos",
+      "landscapes": "Paisajes",
+      "landscapeValue": "Atlas, desierto y costa",
+      "rideOptions": "Opciones de ciclismo",
+      "rideValue": "MTB, e-MTB, gravel y carretera",
+      "eyebrow": "Aventuras ciclistas privadas",
+      "explore": "Explorar destinos",
+      "plan": "Planifica tu viaje",
+      "indexHeading": "Un país. Muchas maneras de explorarlo.",
+      "indexLead": "Los paisajes cambian radicalmente desde el Alto Atlas hasta el sur de Marruecos y el Atlántico. Cada región ofrece un carácter, terreno y ritmo distintos.",
+      "indexP1": "Alrededor de Marrakech, las estribaciones y Agafay ofrecen puntos de partida accesibles para viajes cortos. Imlil y Toubkal revelan valles de alta montaña, pueblos amazigh tradicionales y rutas más exigentes. Más al sur, el Anti-Atlas y el Sáhara ofrecen pistas remotas, valles secos y paisajes rocosos impresionantes.",
+      "indexP2": "Para otra perspectiva, la costa atlántica conecta comunidades costeras y carreteras rurales. Elige según la disciplina que disfrutes, las distancias deseadas y el tiempo disponible. Nuestro equipo local puede combinar regiones en un itinerario privado.",
+      "indexImageAlt": "Ciclistas atravesando un valle abrupto del Alto Atlas",
+      "indexCaption": "Las montañas y valles alrededor de Imlil y Toubkal",
+      "marrakechLink": "Rutas desde Marrakech",
+      "atlasLink": "Rutas del Alto Atlas",
+      "contrasts": "Un país de contrastes",
+      "eight": "Ocho lugares extraordinarios para pedalear.",
+      "indexGridDescription": "Elige un paisaje y descubre los viajes en bicicleta y experiencias locales que lo hacen especial.",
+      "localKnowledge": "Explora con conocimiento local",
+      "approachHeading": "Elige la región ideal para tu ruta.",
+      "approachText": "Temporada, altitud, firme y traslados dan forma a un viaje en bicicleta. Consulta tus fechas, distancias preferidas y nivel técnico con nuestro equipo antes de elegir ruta. Podemos comparar destinos, planificar etapas realistas y determinar el alojamiento y apoyo adecuados para tu grupo.",
+      "allTours": "Descubre todas nuestras rutas",
+      "approachImageAlt": "Ciclistas contemplando las montañas del Atlas",
+      "designed": "Diseñado para tu grupo",
+      "endTitle": "Marruecos, a tu manera.",
+      "endText": "Comparte tus fechas, modalidad ciclista y los paisajes que sueñas descubrir. Nuestro equipo local te ayudará a planificar unas vacaciones privadas en bicicleta.",
+      "privateJourney": "Planificar un viaje privado",
+      "whatsapp": "Pregúntanos por WhatsApp",
+      "exploreDestination": "Explorar destino",
+      "landscape": "Paisaje",
+      "ridingExperience": "Experiencia ciclista",
+      "regionalFocus": "Aspectos destacados de la región",
+      "cyclingMorocco": "Ciclismo en Marruecos",
+      "journeys": "Descubre las rutas",
+      "chooseRide": "Elige tu ruta",
+      "planRegion": "Planifica una salida en esta región",
+      "regionImageAlt": "Paisajes ciclistas de esta región",
+      "nextAdventure": "Tu próxima aventura",
+      "regionJourneys": "Rutas: {name}",
+      "regionJourneysDescription": "Selección de rutas existentes que comienzan en esta región o la incluyen. El itinerario exacto y los servicios se confirman con tu guía.",
+      "custom": "Crear un itinerario a medida",
+      "chooseStyle": "Elige tu modalidad",
+      "findRide": "Encuentra una ruta a tu medida.",
+      "stylesIntro": "Explora nuestras disciplinas o consulta una ruta adaptada a este destino.",
+      "inquire": "Consultar sobre {style}",
+      "goodToKnow": "Conviene saber",
+      "planningTitle": "Planifica con cuidado. Disfruta más.",
+      "discussRoute": "Comentar tu ruta",
+      "planningImageAlt": "Escenas de viajes ciclistas por la región",
+      "moreMorocco": "Descubre más de Marruecos",
+      "moreDestinations": "Explora otros destinos.",
+      "allDestinations": "Todos los destinos",
+      "mtbDescription": "Senderos naturales estrechos, terrenos abruptos y descensos emocionantes del Atlas.",
+      "emtbDescription": "Más montañas y más libertad con asistencia eléctrica.",
+      "gravelDescription": "Carreteras tranquilas, pistas remotas y extraordinarios espacios abiertos.",
+      "roadDescription": "Puertos de montaña emblemáticos y la belleza de las vías abiertas.",
+      "relatedCollections": "Explorar colecciones ciclistas relacionadas",
+      "seoTitle": "Dónde pedalear en Marruecos: destinos ciclistas",
+      "seoDescription": "Descubre las regiones ciclistas de Marruecos, desde el Atlas e Imlil hasta Agafay, el Sáhara, el Anti-Atlas y la costa atlántica. Encuentra tu terreno ideal.",
+      "detailSeoTitle": "Ciclismo: {name}",
+      "endRegionText": "Comparte tus fechas, modalidad ciclista y los paisajes que sueñas descubrir. Nuestro equipo local te ayudará a planificar unas vacaciones privadas en bicicleta en esta región: {name}."
+    },
+    "destinations": {
+      "atlas-mountains": {
+        "name": "Montañas del Atlas",
+        "description": "El Alto Atlas es una de las regiones más gratificantes de Marruecos para descubrir en bicicleta. Pistas de montaña, valles abruptos, caminos entre pueblos y miradores de altura ofrecen un entorno variado para MTB, e-MTB, gravel y ciclismo de carretera. La ruta adecuada depende de la altitud, la temporada, la distancia diaria y la experiencia del grupo; conviene dejar margen para adaptar el plan a las condiciones.",
+        "tag": "PUERTOS DE ALTURA · SENDEROS DE MONTAÑA",
+        "introTitle": "Un viaje de montaña marcado por senderos, pueblos y amplias panorámicas.",
+        "overview": [
+          "PEDALEA POR EL ALTO ATLAS",
+          "Las montañas del Atlas ofrecen un marco variado para unas vacaciones en bicicleta en Marruecos. Las pistas cruzan laderas abruptas, las carreteras ascienden hacia grandes puertos y las rutas atraviesan valles donde campos y pueblos se adaptan al relieve. Pedalear permite descubrir poco a poco estos paisajes cambiantes, con paradas en miradores y experiencias locales a lo largo del camino.",
+          "No existe una sola ruta que convenga a todos los ciclistas. Los aficionados al MTB pueden preferir senderos técnicos y descensos; quienes usan e-MTB quizá quieran asistencia en las ascensiones más largas; los ciclistas gravel pueden disfrutar de pistas tranquilas y carreteras rurales; y los ciclistas de carretera pueden sentirse atraídos por las subidas prolongadas y los puertos. El mejor plan tiene en cuenta tu experiencia, el tiempo disponible, las condiciones de la temporada y cuánto quieres pedalear cada día.",
+          "Los traslados, la altitud, el firme, la asistencia y el alojamiento influyen en la forma de un viaje de varios días. Comparte tus prioridades antes de confirmar el itinerario para considerar los aspectos prácticos junto con la experiencia que buscas en la montaña."
+        ],
+        "headline": "Por encima de los valles, lejos de lo habitual.",
+        "short": "Descubre puertos extraordinarios, valles en terrazas y senderos de montaña del Alto Atlas.",
+        "features": [
+          "Puertos de alta montaña",
+          "Senderos de pueblo y carreteras de valle",
+          "Terreno variado"
+        ],
+        "seoTitle": "Ciclismo en el Atlas: MTB, e-MTB, gravel y carretera",
+        "seoDescription": "Descubre el Alto Atlas de Marruecos en bicicleta, desde senderos de pueblo hasta puertos y carreteras de montaña. Explora rutas guiadas locales."
+      },
+      "imlil-toubkal": {
+        "name": "Imlil y Toubkal",
+        "description": "Descubre el Alto Atlas alrededor de Imlil y las estribaciones del Toubkal, donde los valles en terrazas, los pueblos de montaña y las laderas abruptas configuran el recorrido. Compara las opciones de MTB, e-MTB, gravel y carretera, con rutas adecuadas al grupo, a la temporada y a la experiencia de los ciclistas.",
+        "tag": "ALTO ATLAS · RUTAS POR PUEBLOS Y MONTAÑAS",
+        "introTitle": "Desde el pueblo de Imlil hasta las estribaciones del Toubkal, descubre el Atlas en bicicleta.",
+        "overview": [
+          "PEDALEA POR IMLIL Y TOUBKAL",
+          "Imlil y las estribaciones del Toubkal se encuentran entre campos en terrazas, poblaciones tradicionales y laderas escarpadas del Alto Atlas. El paisaje cambia rápidamente con la altitud, desde carreteras de valles cultivados hasta pistas de montaña abruptas. La zona puede ser el punto de partida de distintas experiencias ciclistas, desde senderos técnicos de MTB y subidas con asistencia eléctrica hasta rutas gravel y salidas por carreteras asfaltadas adecuadas. La mejor opción depende de la ruta, la temporada y el tipo de ciclismo que disfrutes.",
+          "Un buen itinerario comienza con una conversación sincera sobre forma física, manejo de la bicicleta, tipo de bici, distancia diaria y tiempo disponible. Las rutas de MTB y enduro pueden incluir superficies irregulares o técnicas; los planes de e-MTB deben considerar el uso de la batería; las rutas gravel dependen del estado de las pistas; y las etapas de carretera deben ajustarse al desnivel, al tráfico y al estado del asfalto. Comprobar estos aspectos ayuda a mantener un plan realista para el grupo.",
+          "Puedes empezar con una salida local breve o plantear un viaje más largo que conecte determinados valles y zonas de ciclismo. El tiempo de traslados, recuperación, paradas en pueblos y posibles cambios en las condiciones de montaña debe estar previsto en el plan, no añadirse a última hora."
+        ],
+        "headline": "Las montañas que llamamos hogar.",
+        "short": "Descubre campos en terrazas, magníficos senderos entre pueblos y las abruptas estribaciones de Imlil y Toubkal.",
+        "features": [
+          "Pueblo de Imlil y estribaciones",
+          "Pistas de valle y senderos de montaña",
+          "Conocimiento local del Alto Atlas"
+        ],
+        "seoTitle": "Imlil y Toubkal en bicicleta: senderos del Alto Atlas",
+        "seoDescription": "Descubre el ciclismo alrededor de Imlil y el monte Toubkal, con pueblos tradicionales, valles en terrazas, pistas rocosas y senderos del Alto Atlas."
+      },
+      "toubkal": {
+        "name": "Región del monte Toubkal",
+        "description": "En torno al Toubkal, el paisaje asciende rápidamente desde valles cultivados hasta un terreno abrupto de alta montaña. Las rutas ciclistas deben planificarse prestando atención al desnivel, el tiempo, el estado de las pistas y el tiempo disponible. Esta región puede constituir una parte memorable de un itinerario guiado de MTB o e-MTB cuando el plan se adapta a la temporada y a los ciclistas participantes.",
+        "tag": "CUMBRES IMPRESIONANTES · ALTO ATLAS",
+        "introTitle": "Una región montañosa emblemática. Cuatro maneras de explorarla en bicicleta.",
+        "overview": [
+          "PEDALEA POR LA REGIÓN DEL TOUBKAL",
+          "El Toubkal se eleva en un paisaje montañoso impresionante, con campos en terrazas, pueblos tradicionales y laderas abruptas del Alto Atlas. La zona puede ser el punto de partida de distintas experiencias, desde senderos técnicos de MTB y subidas asistidas hasta rutas gravel y salidas por carreteras asfaltadas adecuadas. La mejor opción depende de la ruta, la temporada y el tipo de ciclismo que disfrutes.",
+          "Un buen itinerario comienza con una conversación sincera sobre forma física, manejo de la bicicleta, tipo de bici, distancia diaria y tiempo disponible. Las rutas de MTB y enduro pueden incluir superficies irregulares o técnicas; los planes de e-MTB deben considerar el uso de la batería; las rutas gravel dependen del estado de las pistas; y las etapas de carretera deben ajustarse al desnivel, al tráfico y al estado del asfalto. Comprobar estos aspectos ayuda a mantener un plan realista para el grupo.",
+          "Puedes empezar con una salida local breve o plantear un viaje más largo que conecte determinados valles y zonas de ciclismo. El tiempo de traslados, recuperación, paradas en pueblos y posibles cambios en las condiciones de montaña debe estar previsto en el plan, no añadirse a última hora."
+        ],
+        "headline": "Una ruta al pie de cumbres espectaculares.",
+        "short": "Vive los impresionantes paisajes montañosos y caminos entre pueblos de la región del Toubkal.",
+        "features": [
+          "Estribaciones del Toubkal",
+          "Paisajes montañosos abruptos",
+          "Planificación que considera la altitud"
+        ],
+        "seoTitle": "Ciclismo en el monte Toubkal, Alto Atlas marroquí",
+        "seoDescription": "Descubre rutas ciclistas en las estribaciones del Toubkal, con pueblos de montaña, valles abruptos e itinerarios adaptados a tu nivel."
+      },
+      "anti-atlas": {
+        "name": "Anti-Atlas",
+        "description": "El Anti-Atlas aporta un carácter diferente a unas vacaciones en bicicleta en Marruecos, con formaciones rocosas, valles secos, poblaciones remotas y carreteras tranquilas. Puede ser ideal para quienes buscan un viaje lejos de las zonas montañosas más transitadas, especialmente en gravel y carretera. La distancia entre servicios, la temperatura, el agua y la logística de apoyo deben considerarse al planificar cada etapa.",
+        "tag": "COLINAS ROCOSAS · RUTAS TRANQUILAS",
+        "introTitle": "Colinas de granito, rutas tranquilas y cuatro maneras de descubrir la región en bicicleta.",
+        "overview": [
+          "PEDALEA POR EL SUR DE MARRUECOS",
+          "El Anti-Atlas ofrece un ambiente distinto al de las regiones montañosas más altas de Marruecos. En Tafraoute y los alrededores, los ciclistas pueden encontrar colinas abruptas, espectaculares formaciones rocosas, valles secos y pequeñas localidades conectadas por carreteras y pistas rurales. La región admite varias disciplinas, pero la ruta adecuada depende de si prefieres MTB técnico, bicicleta con asistencia eléctrica, gravel o jornadas más largas sobre asfalto.",
+          "La planificación debe partir de tu experiencia, bicicleta, fechas de viaje y distancia diaria preferida. Las rutas MTB pueden atravesar terreno irregular o rocoso; los planes e-MTB deben tener en cuenta la autonomía y la exposición; los itinerarios gravel dependen del firme y la navegación; y las etapas de carretera deben ajustarse al desnivel, al tráfico y al estado de las vías. En todos los casos importan el agua, la temperatura y las distancias realistas.",
+          "Puedes consultar una salida breve por Tafraoute o un viaje más largo que conecte distintas zonas del sur de Marruecos. Los traslados, las pernoctaciones, la recuperación y las condiciones locales de la ruta deben comprobarse antes de acordar el itinerario definitivo."
+        ],
+        "headline": "Paisajes salvajes. Caminos más tranquilos.",
+        "short": "Recorre colinas rocosas, valles secos y los magníficos paisajes del Anti-Atlas marroquí.",
+        "features": [
+          "Colinas y valles rocosos",
+          "Carreteras tranquilas y pistas remotas",
+          "Tafraoute y paisajes del sur"
+        ],
+        "seoTitle": "Rutas ciclistas por el Anti-Atlas y el sur de Marruecos",
+        "seoDescription": "Explora el Anti-Atlas en MTB, gravel o carretera. Descubre sus paisajes rocosos, carreteras tranquilas y pueblos remotos en viajes privados."
+      },
+      "marrakech": {
+        "name": "Marrakech y su entorno rural",
+        "description": "Marrakech es un punto de partida práctico para salidas guiadas cortas y viajes más largos por el entorno rural. Desde la ciudad, un itinerario puede dirigirse hacia carreteras rurales, estribaciones y valles cercanos, o conectar con otras regiones de Marruecos. Ten en cuenta los tiempos de traslado, la hora del día, el tráfico, el tipo de bicicleta y cuánto deseas pedalear.",
+        "tag": "CIUDAD ROJA · RUTAS MÁS ALLÁ DE LA CIUDAD",
+        "introTitle": "Cultura urbana, paisajes abiertos y cuatro maneras de explorarlos en bicicleta.",
+        "overview": [
+          "SAL DESDE LA CIUDAD ROJA",
+          "Marrakech ofrece un práctico punto de partida para unas vacaciones ciclistas que pueden ir desde una breve ruta rural hasta un viaje más largo hacia el Atlas o el Atlántico. Dejar atrás el bullicio de la ciudad cambia el ritmo: carreteras rurales, estribaciones abiertas, pueblos y paisajes junto al desierto son posibles según la ruta elegida. El ciclismo permite descubrir el paisaje más allá de los principales lugares de interés y diseñar un viaje alrededor del tipo de ciclismo que disfrutas.",
+          "Cada disciplina requiere rutas distintas. Las salidas de MTB y enduro pueden incluir pistas irregulares o descensos técnicos; los itinerarios de e-MTB deben considerar la capacidad de la batería y el desnivel; los viajes gravel dependen de la calidad del firme; y las etapas de carretera deben ajustarse a las pendientes, el tráfico y el estado del asfalto. Comparte desde el principio tu experiencia, equipo y distancia diaria preferida para evaluar la ruta propuesta de forma realista.",
+          "Tanto si quieres una única salida durante una escapada urbana como varios días uniendo Marrakech con el entorno rural, una buena planificación debe dejar tiempo para traslados, paradas de hidratación, recuperación y descubrimientos locales. Las rutas exactas, la disponibilidad y las prestaciones incluidas deben confirmarse para tus fechas."
+        ],
+        "headline": "Más allá de la ciudad, todo un mundo por descubrir.",
+        "short": "Deja atrás la Ciudad Roja para descubrir el campo abierto, estribaciones tranquilas y escapadas ciclistas memorables.",
+        "features": [
+          "Opciones de salida desde Marrakech",
+          "Carreteras rurales y estribaciones",
+          "Salidas de un día y viajes más largos"
+        ],
+        "seoTitle": "Ciclismo en Marrakech: rutas y excursiones en bicicleta",
+        "seoDescription": "Encuentra rutas cerca de Marrakech, desde salidas rurales y pistas de Agafay hasta aventuras de varios días por el Alto Atlas."
+      },
+      "agafay-desert": {
+        "name": "Desierto de Agafay",
+        "description": "Cerca de Marrakech, Agafay ofrece un paisaje abierto y rocoso que contrasta con los valles más verdes del Atlas. Algunas pistas pueden ser adecuadas para MTB, e-MTB o gravel según el firme y las condiciones. Planifica teniendo en cuenta el calor, el agua, la exposición, la distancia y la idoneidad de la bicicleta, y confirma el recorrido antes de salir.",
+        "tag": "HORIZONTES ABIERTOS · TERRENO ROCOSO",
+        "introTitle": "Pistas rocosas, horizontes abiertos y cuatro maneras de pedalear por Agafay.",
+        "overview": [
+          "EN EL BORDE DEL DESIERTO ROCOSO",
+          "Agafay es un paisaje árido y rocoso cerca de Marrakech, en marcado contraste con las calles de la ciudad y los valles montañosos más verdes. Más que por extensas dunas, la zona se conoce por colinas pedregosas, pistas secas y vistas abiertas. La mejor ruta depende del firme disponible, tu bicicleta, la época del año y tu comodidad al rodar en entornos expuestos.",
+          "Cada disciplina necesita un enfoque diferente. Las rutas MTB requieren confianza sobre terreno irregular y pedregoso; los planes e-MTB deben considerar la autonomía y la recarga; las rutas gravel han de adaptarse a la anchura de los neumáticos y al estado del firme; y el ciclismo de carretera debe utilizar vías asfaltadas adecuadas teniendo en cuenta el tráfico y las pendientes. Comparte tu experiencia, equipo y distancia preferida para evaluar la ruta de forma realista.",
+          "Ya quieras una salida de un día o un viaje más largo que combine Agafay con el lago Lalla Takerkoust o las estribaciones del Atlas, la planificación debe considerar el calor, el agua, los traslados y las pausas regulares. Las rutas exactas, el acceso, la disponibilidad y los servicios incluidos deben confirmarse para tus fechas."
+        ],
+        "headline": "Donde las colinas se encuentran con el horizonte.",
+        "short": "Descubre las pistas rocosas de Agafay, sus extensos horizontes y las vistas hacia el Atlas.",
+        "features": [
+          "Pistas desérticas rocosas",
+          "Vistas abiertas al Atlas",
+          "Salidas de un día y rutas por varias regiones"
+        ],
+        "seoTitle": "Desierto de Agafay en bicicleta: rutas desde Marrakech",
+        "seoDescription": "Pedalea por los paisajes rocosos de Agafay cerca de Marrakech. Explora pistas abiertas y estribaciones en MTB, bicicleta eléctrica o gravel."
+      },
+      "sahara-desert": {
+        "name": "Sáhara y sur de Marruecos",
+        "description": "El sur de Marruecos aporta amplios horizontes, valles secos, poblaciones de oasis y pistas en el borde del desierto a un viaje en bicicleta. Las rutas pueden diseñarse para disfrutar del paisaje y descubrir la región, pero las distancias, la temperatura, el agua y la asistencia son especialmente importantes lejos de las grandes ciudades. Un itinerario por varias regiones debe permitir tiempos realistas de traslado además del tiempo sobre la bicicleta.",
+        "tag": "PISTAS DESÉRTICAS · PAISAJES INMENSOS",
+        "introTitle": "Carreteras del desierto, pistas remotas y cuatro maneras de explorar el sur de Marruecos.",
+        "overview": [
+          "RUTAS DESÉRTICAS DEL SUR DE MARRUECOS",
+          "La puerta de entrada al Sáhara marroquí se encuentra mucho más allá de Marrakech y ofrece un paisaje muy diferente del Alto Atlas: grandes valles secos, palmerales, mesetas y las enormes dunas cercanas a Merzouga. Un viaje ciclista requiere una planificación cuidadosa, ya que las rutas, los accesos, los puntos de agua y la asistencia pueden estar muy alejados. La mejor ruta depende del firme disponible, tu bicicleta, la época del año y tu comodidad al rodar en entornos expuestos.",
+          "Cada disciplina necesita un enfoque diferente. Las rutas MTB requieren confianza sobre terreno irregular y pedregoso; los planes e-MTB deben considerar la autonomía y la recarga; las rutas gravel han de adaptarse a la anchura de los neumáticos y al estado del firme; y el ciclismo de carretera debe utilizar vías asfaltadas adecuadas teniendo en cuenta el tráfico y las pendientes. Comparte tu experiencia, equipo y distancia preferida para evaluar la ruta de forma realista.",
+          "Tanto si buscas una salida corta como un viaje más largo conectando Merzouga, Erg Chebbi, el valle del Draa o las estribaciones del Atlas, la planificación debe tener en cuenta el calor, el agua, los traslados, los puntos de avituallamiento y las pausas regulares. Las rutas exactas, el acceso, la disponibilidad y los servicios incluidos deben confirmarse para tus fechas."
+        ],
+        "headline": "Un viaje al gran sur.",
+        "short": "Explora las carreteras remotas al borde del desierto, amplios valles y paisajes cambiantes del sur de Marruecos.",
+        "features": [
+          "Pistas al borde del desierto",
+          "Oasis y valles secos",
+          "Expediciones por varias regiones"
+        ],
+        "seoTitle": "Rutas ciclistas hacia el Sáhara y el sur de Marruecos",
+        "seoDescription": "Explora el sur de Marruecos en bicicleta, por pistas del borde del desierto, valles secos y oasis. Descubre expediciones privadas hacia el Sáhara."
+      },
+      "atlantic-coast": {
+        "name": "Costa atlántica",
+        "description": "La costa atlántica de Marruecos ofrece un ritmo diferente, con vistas al océano, comunidades costeras y rutas por el campo. Puede ser adecuada para ciclistas de carretera y gravel que buscan vías abiertas y paisajes cambiantes, o viajeros que quieren combinar ciclismo con tiempo junto al mar. Al elegir la ruta deben considerarse el viento, el estado de las carreteras, las distancias y el ritmo preferido del grupo.",
+        "tag": "AIRE MARINO · CICLISMO COSTERO",
+        "introTitle": "Aire costero, pistas rurales y carreteras abiertas: cuatro maneras de explorar Essaouira.",
+        "overview": [
+          "LA COSTA ATLÁNTICA DE MARRUECOS",
+          "Essaouira constituye una base singular para unas vacaciones ciclistas en Marruecos. El entorno atlántico, el campo circundante y las rutas hacia lugares como Sidi Kaouki ofrecen una alternativa al terreno de alta montaña del Atlas. Según el viaje, los ciclistas pueden descubrir carreteras asfaltadas adecuadas, pistas firmes y determinados senderos, con un itinerario diseñado en torno al paisaje y estilo de ciclismo que disfrutan.",
+          "Cada disciplina exige un plan distinto. Las rutas MTB deben ajustarse a tu habilidad técnica y al estado de los senderos; los viajes e-MTB requieren planes realistas de autonomía y recarga; las rutas gravel necesitan neumáticos adecuados y evaluar cuidadosamente los tramos sueltos o arenosos; y el ciclismo de carretera debe considerar el viento, el tráfico, el firme y el desnivel. La mejor ruta es la que se adapta al ciclista y a las condiciones, no una distancia fija elegida de antemano.",
+          "Una ruta costera breve puede encajar en una escapada urbana, mientras que un itinerario más largo permite explorar más zonas rurales o conectar determinadas áreas ciclistas con Marrakech. Confirma el acceso, la distancia diaria, las condiciones meteorológicas, el apoyo, el alojamiento y los traslados antes de cerrar el viaje."
+        ],
+        "headline": "Un ritmo diferente junto al océano.",
+        "short": "Descubre comunidades costeras, paisajes abiertos del campo y rutas más tranquilas cerca del Atlántico.",
+        "features": [
+          "Essaouira y pueblos costeros",
+          "Carreteras abiertas y pistas rurales",
+          "Aire marino y viajes a un ritmo más pausado"
+        ],
+        "seoTitle": "Ciclismo en la costa atlántica: Essaouira y alrededores",
+        "seoDescription": "Descubre carreteras costeras, tierras de argán y pistas rurales cerca de Essaouira y la costa atlántica. Explora viajes guiados de carretera y gravel."
+      }
+    }
+  },
+  "it": {
+    "ui": {
+      "indexTitle": "Destinazioni ciclistiche in Marocco",
+      "indexDescription": "Esplorate le valli dell’Alto Atlante, l’impervio Anti Atlante, i paesaggi desertici del sud e le tranquille strade della costa atlantica marocchina.",
+      "regions": "Regioni",
+      "regionCount": "{n} destinazioni distinte",
+      "landscapes": "Paesaggi",
+      "landscapeValue": "Atlante, deserto e costa",
+      "rideOptions": "Opzioni di ciclismo",
+      "rideValue": "MTB, e-MTB, gravel e strada",
+      "eyebrow": "Avventure ciclistiche private",
+      "explore": "Esplora le destinazioni",
+      "plan": "Pianifica il tuo viaggio",
+      "indexHeading": "Un Paese. Tanti modi di esplorarlo.",
+      "indexLead": "I paesaggi cambiano radicalmente dall’Alto Atlante al sud del Marocco e all’Atlantico. Ogni regione offre carattere, terreno e ritmo diversi.",
+      "indexP1": "Intorno a Marrakech, i contrafforti e Agafay offrono punti di partenza accessibili per viaggi brevi. Imlil e Toubkal rivelano valli di alta montagna, villaggi amazigh tradizionali e sentieri più impegnativi. Più a sud, Anti Atlante e Sahara offrono piste remote, valli aride e paesaggi rocciosi straordinari.",
+      "indexP2": "Per una prospettiva diversa, la costa atlantica collega comunità costiere e strade rurali. Scegliete in base al tipo di ciclismo, alle distanze desiderate e al tempo disponibile. Il nostro team locale può combinare regioni in un itinerario privato.",
+      "indexImageAlt": "Ciclisti attraversano una valle impervia dell’Alto Atlante",
+      "indexCaption": "Montagne e valli intorno a Imlil e Toubkal",
+      "marrakechLink": "Partenze da Marrakech",
+      "atlasLink": "Tour dell’Alto Atlante",
+      "contrasts": "Un Paese di contrasti",
+      "eight": "Otto luoghi straordinari dove pedalare.",
+      "indexGridDescription": "Scegliete un paesaggio, poi scoprite i viaggi in bicicletta e le esperienze locali che lo rendono speciale.",
+      "localKnowledge": "Esplora con conoscenza locale",
+      "approachHeading": "Scegli la regione ideale per la tua pedalata.",
+      "approachText": "Stagione, altitudine, fondo e tempi di trasferimento caratterizzano un viaggio in bici. Discutete date, distanze quotidiane e livello tecnico con il team prima di scegliere il percorso. Possiamo confrontare destinazioni, pianificare tappe realistiche e definire alloggi e assistenza adatti al gruppo.",
+      "allTours": "Scopri tutti i nostri tour",
+      "approachImageAlt": "Ciclisti con vista sulle montagne dell’Atlante",
+      "designed": "Pensato per il vostro gruppo",
+      "endTitle": "Il Marocco, a modo tuo.",
+      "endText": "Indicate date, disciplina e paesaggi che desiderate esplorare. Il nostro team locale vi aiuterà a organizzare una vacanza ciclistica privata.",
+      "privateJourney": "Pianifica un viaggio privato",
+      "whatsapp": "Chiedici su WhatsApp",
+      "exploreDestination": "Esplora la destinazione",
+      "landscape": "Paesaggio",
+      "ridingExperience": "Esperienza ciclistica",
+      "regionalFocus": "Caratteristiche della regione",
+      "cyclingMorocco": "Ciclismo in Marocco",
+      "journeys": "Scopri i viaggi",
+      "chooseRide": "Scegli la tua pedalata",
+      "planRegion": "Pianifica una pedalata in questa regione",
+      "regionImageAlt": "Paesaggi ciclistici della regione",
+      "nextAdventure": "La prossima avventura",
+      "regionJourneys": "Tour: {name}",
+      "regionJourneysDescription": "Una selezione di tour esistenti che partono da questa regione o la includono. Percorso esatto e servizi vengono confermati con la guida.",
+      "custom": "Crea un itinerario su misura",
+      "chooseStyle": "Scegli la disciplina",
+      "findRide": "Trova una pedalata adatta a te.",
+      "stylesIntro": "Esplora le discipline o chiedi una pedalata personalizzata in questa destinazione.",
+      "inquire": "Informazioni su {style}",
+      "goodToKnow": "Da sapere",
+      "planningTitle": "Pianificare con cura. Pedalare meglio.",
+      "discussRoute": "Discuti il percorso",
+      "planningImageAlt": "Scene di viaggi in bici nella regione",
+      "moreMorocco": "Scopri altro del Marocco",
+      "moreDestinations": "Esplora altre destinazioni.",
+      "allDestinations": "Tutte le destinazioni",
+      "mtbDescription": "Singletrack naturali, sentieri impervi ed emozionanti discese dell’Atlante.",
+      "emtbDescription": "Più montagne, più libertà con l’assistenza elettrica.",
+      "gravelDescription": "Strade tranquille, piste remote e paesaggi straordinariamente aperti.",
+      "roadDescription": "Valichi montani iconici e bellezza delle strade aperte.",
+      "relatedCollections": "Esplora le collezioni ciclistiche correlate",
+      "seoTitle": "Dove pedalare in Marocco: destinazioni ciclistiche",
+      "seoDescription": "Esplora le regioni ciclistiche del Marocco, dall’Atlante e Imlil ad Agafay, Sahara, Anti Atlante e costa atlantica. Trova il terreno ideale.",
+      "detailSeoTitle": "Ciclismo: {name}",
+      "endRegionText": "Indicate date, disciplina e paesaggi che desiderate esplorare. Il nostro team locale vi aiuterà a organizzare una vacanza ciclistica privata in questa regione: {name}."
+    },
+    "destinations": {
+      "atlas-mountains": {
+        "name": "Montagne dell’Atlante",
+        "description": "L’Alto Atlante è una delle regioni più gratificanti del Marocco da esplorare in bicicletta. Piste di montagna, valli impervie, strade di paese e punti panoramici in quota offrono un contesto vario per MTB, e-MTB, gravel e ciclismo su strada. Il percorso giusto dipende da altitudine, stagione, distanza giornaliera ed esperienza del gruppo: prevedete un margine per adattare il programma alle condizioni.",
+        "tag": "VALICHI IN QUOTA · SENTIERI DI MONTAGNA",
+        "introTitle": "Un viaggio in montagna scandito da sentieri, villaggi e panorami sconfinati.",
+        "overview": [
+          "PEDALA NELL’ALTO ATLANTE",
+          "Le montagne dell’Atlante offrono un ambiente variegato per una vacanza in bicicletta in Marocco. Le piste attraversano pendii impervi, le strade salgono verso valichi in quota e gli itinerari percorrono valli dove campi e villaggi seguono la conformazione del territorio. Pedalare permette di vivere gradualmente questi paesaggi mutevoli, con soste panoramiche e scoperte locali lungo il percorso.",
+          "Non esiste un unico itinerario adatto a tutti. Chi pratica MTB può preferire sentieri tecnici e discese; chi usa un’e-MTB può desiderare assistenza nelle salite lunghe; i ciclisti gravel possono apprezzare piste tranquille e strade rurali; e chi pedala su strada può essere attratto da salite prolungate e valichi. Il programma migliore considera esperienza, tempo disponibile, condizioni stagionali e quanto si desidera pedalare ogni giorno.",
+          "Trasferimenti, altitudine, fondo stradale, assistenza e alloggio determinano la struttura di un viaggio di più giorni. Condividete le vostre priorità prima di confermare un itinerario, affinché gli aspetti pratici siano valutati insieme all’esperienza che desiderate vivere in montagna."
+        ],
+        "headline": "Sopra le valli, oltre l’ordinario.",
+        "short": "Scoprite gli straordinari valichi, le valli terrazzate e i sentieri di montagna dell’Alto Atlante.",
+        "features": [
+          "Valichi d’alta montagna",
+          "Sentieri di paese e strade di valle",
+          "Terreni vari"
+        ],
+        "seoTitle": "Ciclismo nell’Atlante: MTB, e-MTB, gravel e strada",
+        "seoDescription": "Esplora l’Alto Atlante marocchino in bici, dai singletrack dei villaggi ai valichi e alle strade di montagna. Scopri i tour guidati locali."
+      },
+      "imlil-toubkal": {
+        "name": "Imlil e Toubkal",
+        "description": "Esplorate l’Alto Atlante intorno a Imlil e ai contrafforti del Toubkal, dove valli terrazzate, villaggi montani e pendii impervi caratterizzano il viaggio. Confrontate le opzioni MTB, e-MTB, gravel e strada, scegliendo il percorso in base al gruppo, alla stagione e all’esperienza ciclistica.",
+        "tag": "ALTO ATLANTE · ITINERARI TRA VILLAGGI E MONTAGNE",
+        "introTitle": "Dal villaggio di Imlil ai contrafforti del Toubkal, scoprite l’Atlante in bicicletta.",
+        "overview": [
+          "PEDALA A IMLIL E TOUBKAL",
+          "Imlil e i contrafforti del Toubkal si trovano tra campi terrazzati, insediamenti tradizionali e ripidi pendii dell’Alto Atlante. Il paesaggio cambia velocemente con l’altitudine, dalle strade nelle valli coltivate alle piste impervie di montagna. L’area può essere il punto di partenza di diverse esperienze, dai sentieri tecnici per MTB e salite assistite alle uscite gravel e su strade asfaltate adatte. La scelta migliore dipende dal percorso, dalla stagione e dal tipo di ciclismo che preferite.",
+          "Un buon itinerario inizia con un confronto sincero su condizione fisica, tecnica di guida, tipo di bicicletta, distanza giornaliera e tempo disponibile. I percorsi MTB ed enduro possono comprendere fondi sconnessi o tecnici; per le e-MTB serve tener conto del consumo della batteria; i viaggi gravel dipendono dallo stato delle piste; e le tappe su strada devono considerare dislivello, traffico e condizioni dell’asfalto. Verificare questi dettagli rende il programma praticabile per il gruppo.",
+          "Potete iniziare con una breve uscita locale o discutere un viaggio più lungo che colleghi alcune valli e aree ciclistiche. Tempi per trasferimenti, recupero, soste nei villaggi e condizioni montane mutevoli devono essere incorporati nel programma, non aggiunti all’ultimo minuto."
+        ],
+        "headline": "Le montagne che chiamiamo casa.",
+        "short": "Scoprite campi terrazzati, magnifici sentieri di paese e gli impervi contrafforti intorno a Imlil e Toubkal.",
+        "features": [
+          "Villaggio di Imlil e contrafforti",
+          "Piste di valle e sentieri montani",
+          "Conoscenza locale dell’Alto Atlante"
+        ],
+        "seoTitle": "Imlil e Toubkal in bici: sentieri dell’Alto Atlante",
+        "seoDescription": "Scopri il ciclismo intorno a Imlil e al monte Toubkal, tra villaggi tradizionali, valli terrazzate, piste rocciose e sentieri dell’Alto Atlante."
+      },
+      "toubkal": {
+        "name": "Regione del monte Toubkal",
+        "description": "Intorno al Toubkal il paesaggio sale rapidamente dalle valli coltivate all’impervio terreno di alta montagna. È meglio progettare gli itinerari ciclistici con attenzione a dislivello, meteo, condizioni delle piste e tempo a disposizione. La regione può essere una parte memorabile di un percorso guidato MTB o e-MTB quando il programma si adatta alla stagione e ai partecipanti.",
+        "tag": "VETTE SPETTACOLARI · ALTO ATLANTE",
+        "introTitle": "Una regione montana iconica. Quattro modi di esplorarla in bicicletta.",
+        "overview": [
+          "PEDALA NELLA REGIONE DEL TOUBKAL",
+          "Il Toubkal domina un paesaggio montano straordinario di campi terrazzati, insediamenti tradizionali e pendii impervi dell’Alto Atlante. L’area può essere il punto di partenza di diverse esperienze ciclistiche, dai sentieri tecnici MTB e salite assistite alle uscite gravel e su strade asfaltate adatte. La scelta migliore dipende dal percorso, dalla stagione e dal tipo di ciclismo che preferite.",
+          "Un buon itinerario inizia con un confronto sincero su condizione fisica, tecnica di guida, tipo di bicicletta, distanza giornaliera e tempo disponibile. I percorsi MTB ed enduro possono comprendere fondi sconnessi o tecnici; per le e-MTB serve tener conto del consumo della batteria; i viaggi gravel dipendono dallo stato delle piste; e le tappe su strada devono considerare dislivello, traffico e condizioni dell’asfalto. Verificare questi dettagli rende il programma praticabile per il gruppo.",
+          "Potete iniziare con una breve uscita locale o discutere un viaggio più lungo che colleghi alcune valli e aree ciclistiche. Tempi per trasferimenti, recupero, soste nei villaggi e condizioni montane mutevoli devono essere incorporati nel programma, non aggiunti all’ultimo minuto."
+        ],
+        "headline": "Una pedalata ai piedi di vette spettacolari.",
+        "short": "Vivete i magnifici panorami montani e i percorsi tra villaggi della regione del Toubkal.",
+        "features": [
+          "Contrafforti del Toubkal",
+          "Paesaggi montani impervi",
+          "Pianificazione attenta all’altitudine"
+        ],
+        "seoTitle": "Ciclismo sul monte Toubkal, Alto Atlante marocchino",
+        "seoDescription": "Scopri le esperienze in bici ai piedi del Toubkal, con villaggi montani, valli impervie e percorsi organizzati secondo il tuo livello."
+      },
+      "anti-atlas": {
+        "name": "Anti Atlante",
+        "description": "L’Anti Atlante conferisce un carattere diverso a una vacanza ciclistica in Marocco, con formazioni rocciose, valli aride, insediamenti remoti e strade tranquille. Può essere adatto a chi cerca un viaggio lontano dalle zone montane più frequentate, soprattutto su gravel e su strada. Distanza tra i servizi, temperatura, acqua e logistica dell’assistenza vanno valutate durante la pianificazione di ogni tappa.",
+        "tag": "COLLINE ROCCIOSE · PERCORSI TRANQUILLI",
+        "introTitle": "Colline di granito, percorsi tranquilli e quattro modi di esplorare in bicicletta.",
+        "overview": [
+          "PEDALA NEL SUD DEL MAROCCO",
+          "L’Anti Atlante offre un’atmosfera diversa dalle regioni montane più elevate del Marocco. Intorno a Tafraoute e nella campagna circostante, i ciclisti possono incontrare colline impervie, spettacolari formazioni rocciose, valli aride e piccoli insediamenti collegati da strade e piste rurali. La regione è adatta a diversi tipi di ciclismo, ma il percorso ideale dipende dalla preferenza per MTB tecnica, pedalata assistita, gravel o giornate più lunghe sull’asfalto.",
+          "La programmazione dovrebbe partire dall’esperienza, dall’attrezzatura, dalle date del viaggio e dalla distanza quotidiana desiderata. I percorsi MTB possono attraversare terreni sconnessi o rocciosi; i programmi e-MTB devono considerare autonomia e condizioni di esposizione; gli itinerari gravel dipendono dal fondo e dall’orientamento; e le tappe su strada devono riflettere dislivello, traffico e condizioni stradali. Acqua, temperatura e distanze realistiche sono importanti in tutti i casi.",
+          "Potete chiedere informazioni su una breve uscita intorno a Tafraoute o un viaggio più lungo che colleghi aree selezionate del sud del Marocco. Trasferimenti, pernottamenti, recupero e condizioni locali vanno verificati prima di concordare l’itinerario definitivo."
+        ],
+        "headline": "Paesaggi selvaggi. Strade più tranquille.",
+        "short": "Pedalate attraverso le colline rocciose, le valli aride e gli straordinari paesaggi dell’Anti Atlante marocchino.",
+        "features": [
+          "Colline e valli rocciose",
+          "Strade tranquille e piste remote",
+          "Tafraoute e paesaggi del sud"
+        ],
+        "seoTitle": "Tour in bici nell’Anti Atlante e nel sud del Marocco",
+        "seoDescription": "Esplora l’Anti Atlante in MTB, gravel o bici da strada. Scopri paesaggi rocciosi, strade tranquille e villaggi remoti con tour privati."
+      },
+      "marrakech": {
+        "name": "Marrakech e dintorni rurali",
+        "description": "Marrakech è un pratico punto di partenza per brevi uscite guidate e viaggi più lunghi nella campagna circostante. Dalla città, un itinerario ciclistico può raggiungere strade rurali, contrafforti e valli vicine, oppure collegarsi ad altre regioni del Marocco. Considerate i tempi di trasferimento, l’ora del giorno, il traffico, il tipo di bici e quanto tempo desiderate trascorrere pedalando.",
+        "tag": "CITTÀ ROSSA · ITINERARI OLTRE LA CITTÀ",
+        "introTitle": "Cultura urbana, paesaggi aperti e quattro modi per esplorarli in bicicletta.",
+        "overview": [
+          "PARTI DALLA CITTÀ ROSSA",
+          "Marrakech offre un pratico punto di partenza per una vacanza ciclistica che può spaziare da una breve uscita in campagna a un viaggio più lungo verso le montagne dell’Atlante o l’Atlantico. Lasciare alle spalle il fermento della città cambia il ritmo: secondo il percorso scelto, si possono incontrare strade rurali, contrafforti aperti, villaggi e paesaggi ai margini del deserto. La bicicletta permette di vivere il paesaggio oltre le attrazioni principali e costruire un viaggio intorno al ciclismo che preferite.",
+          "Discipline diverse richiedono percorsi diversi. MTB ed enduro possono includere piste sconnesse o discese tecniche; i programmi e-MTB devono considerare capacità della batteria e dislivello; i viaggi gravel dipendono dalla qualità del fondo; e le tappe su strada devono riflettere pendenze, traffico e condizioni dell’asfalto. Condividete per tempo esperienza, attrezzatura e distanza quotidiana preferita per valutare realisticamente il percorso proposto.",
+          "Che desideriate una singola uscita durante una visita in città o più giorni per collegare Marrakech alla campagna circostante, una buona pianificazione riserva tempo a trasferimenti, soste per bere, recupero e scoperte locali. Percorsi esatti, disponibilità e servizi inclusi devono essere confermati per le date del viaggio."
+        ],
+        "headline": "Oltre la città, un mondo da scoprire.",
+        "short": "Lasciate la Città Rossa per la campagna aperta, i tranquilli contrafforti e memorabili fughe in bicicletta.",
+        "features": [
+          "Partenze da Marrakech",
+          "Strade rurali e contrafforti",
+          "Uscite giornaliere e viaggi più lunghi"
+        ],
+        "seoTitle": "Ciclismo a Marrakech: tour e uscite giornaliere",
+        "seoDescription": "Trova tour vicino a Marrakech, dalle uscite in campagna e piste di Agafay alle avventure di più giorni nell’Alto Atlante."
+      },
+      "agafay-desert": {
+        "name": "Deserto di Agafay",
+        "description": "A breve distanza da Marrakech, Agafay offre un paesaggio aperto e roccioso che contrasta con le valli più verdi dell’Atlante. Alcune piste possono essere adatte a MTB, e-MTB o gravel a seconda del fondo e delle condizioni. Pianificate attentamente in funzione di caldo, acqua, esposizione, distanza e idoneità della bici, e confermate il percorso prima di partire.",
+        "tag": "ORIZZONTI APERTI · TERRENO ROCCIOSO",
+        "introTitle": "Piste rocciose, orizzonti aperti e quattro modi di pedalare ad Agafay.",
+        "overview": [
+          "AI MARGINI DEL DESERTO ROCCIOSO",
+          "Agafay è un paesaggio arido e roccioso a portata di Marrakech, in netto contrasto con le strade della città e le più verdi valli di montagna. Invece delle ampie dune di sabbia, l’area è nota per colline pietrose, piste asciutte e vedute aperte. Il percorso migliore dipende dal fondo disponibile, dalla bici, dalla stagione e dalla sicurezza con cui affrontate condizioni di esposizione.",
+          "Ogni disciplina richiede un approccio diverso. I percorsi MTB richiedono sicurezza su terreno irregolare e roccioso; i piani e-MTB devono considerare autonomia e ricarica; i percorsi gravel devono essere adatti a larghezza dei pneumatici e condizioni del fondo; e il ciclismo su strada deve utilizzare strade asfaltate idonee, tenendo conto di traffico e pendenze. Condividete esperienza, attrezzatura e distanza desiderata per una valutazione realistica del percorso.",
+          "Che vogliate un’uscita giornaliera o un viaggio più lungo combinando Agafay con la zona del lago Lalla Takerkoust o i contrafforti dell’Atlante, la pianificazione deve considerare caldo, acqua, trasferimenti e soste regolari. Percorsi esatti, accesso, disponibilità e servizi inclusi vanno confermati per le date del viaggio."
+        ],
+        "headline": "Dove le colline incontrano l’orizzonte.",
+        "short": "Scoprite le piste rocciose di Agafay, gli ampi orizzonti e le viste verso l’Atlante.",
+        "features": [
+          "Piste desertiche rocciose",
+          "Vedute aperte sull’Atlante",
+          "Uscite giornaliere e viaggi tra regioni"
+        ],
+        "seoTitle": "Deserto di Agafay in bici: tour da Marrakech",
+        "seoDescription": "Pedala nei paesaggi rocciosi di Agafay vicino a Marrakech. Esplora piste aperte e contrafforti in MTB, bici elettrica o gravel."
+      },
+      "sahara-desert": {
+        "name": "Sahara e Marocco meridionale",
+        "description": "Il sud del Marocco aggiunge a un viaggio in bicicletta grandi orizzonti, valli aride, oasi abitate e piste ai margini del deserto. I percorsi possono essere progettati per pedalare tra panorami e scoprire la regione, ma distanze, temperatura, acqua e assistenza diventano particolarmente importanti lontano dalle grandi città. Un itinerario tra regioni deve prevedere tempi realistici per trasferimenti e pedalate.",
+        "tag": "PISTE DESERTICHE · AMPI PAESAGGI",
+        "introTitle": "Strade del deserto, piste remote e quattro modi per esplorare il sud del Marocco.",
+        "overview": [
+          "ITINERARI DESERTICI DEL MAROCCO MERIDIONALE",
+          "La porta del Sahara marocchino si trova ben oltre Marrakech e offre un paesaggio molto diverso dall’Alto Atlante: ampie valli aride, palmeti, altopiani e le grandi dune presso Merzouga. Un viaggio in bicicletta richiede un’attenta pianificazione poiché percorsi, accessi, fonti d’acqua e assistenza possono essere molto distanti. Il percorso migliore dipende dal fondo disponibile, dalla bici, dalla stagione e dalla sicurezza con cui affrontate condizioni di esposizione.",
+          "Ogni disciplina richiede un approccio diverso. I percorsi MTB richiedono sicurezza su terreno irregolare e roccioso; i piani e-MTB devono considerare autonomia e ricarica; i percorsi gravel devono essere adatti a larghezza dei pneumatici e condizioni del fondo; e il ciclismo su strada deve utilizzare strade asfaltate idonee, tenendo conto di traffico e pendenze. Condividete esperienza, attrezzatura e distanza desiderata per una valutazione realistica del percorso.",
+          "Che vogliate un’uscita breve o un viaggio più lungo tra Merzouga, Erg Chebbi, la valle del Draa o i contrafforti dell’Atlante, la pianificazione deve considerare caldo, acqua, trasferimenti, punti di rifornimento e soste regolari. Percorsi esatti, accesso, disponibilità e servizi inclusi vanno confermati per le date del viaggio."
+        ],
+        "headline": "Un viaggio nel grande sud.",
+        "short": "Esplorate strade remote ai margini del deserto, vaste valli e paesaggi mutevoli del sud del Marocco.",
+        "features": [
+          "Piste ai margini del deserto",
+          "Oasi e valli aride",
+          "Spedizioni tra regioni"
+        ],
+        "seoTitle": "Tour in bici verso il Sahara e il sud del Marocco",
+        "seoDescription": "Esplora il sud del Marocco in bici fra percorsi ai margini del deserto, valli aride e oasi. Scopri le spedizioni private verso il Sahara."
+      },
+      "atlantic-coast": {
+        "name": "Costa atlantica",
+        "description": "La costa atlantica del Marocco offre un ritmo diverso, con vedute sull’oceano, comunità costiere e percorsi attraverso la campagna. Può essere adatta a ciclisti su strada e gravel in cerca di strade aperte e panorami mutevoli, o a chi vuole combinare la bici con il tempo trascorso al mare. La scelta del percorso deve considerare vento, condizioni stradali, distanze e ritmo preferito del gruppo.",
+        "tag": "ARIA DELL’OCEANO · CICLISMO COSTIERO",
+        "introTitle": "Aria di mare, piste rurali e strade aperte: quattro modi per esplorare Essaouira.",
+        "overview": [
+          "LA COSTA ATLANTICA DEL MAROCCO",
+          "Essaouira è una base particolare per una vacanza ciclistica in Marocco. Il contesto atlantico, la campagna circostante e i percorsi verso luoghi come Sidi Kaouki offrono un’alternativa al terreno d’alta montagna dell’Atlante. A seconda del viaggio, i ciclisti possono esplorare strade asfaltate adatte, piste compatte e sentieri selezionati, con un itinerario costruito intorno ai paesaggi e allo stile di ciclismo preferiti.",
+          "Ogni disciplina richiede un programma diverso. I percorsi MTB devono essere adatti al livello tecnico e alle condizioni dei sentieri; i viaggi e-MTB richiedono piani realistici per autonomia e ricarica; quelli gravel necessitano di pneumatici idonei e valutazione attenta delle sezioni smosse o sabbiose; e il ciclismo su strada deve considerare vento, traffico, fondo e dislivello. Il percorso migliore è quello adatto al ciclista e alle condizioni, non una distanza fissa stabilita prima.",
+          "Una breve uscita costiera può inserirsi in una visita in città, mentre un itinerario più lungo può esplorare maggiormente l’entroterra rurale o collegare aree selezionate a Marrakech. Confermate accessi, distanza quotidiana, meteo, assistenza, alloggi e trasferimenti prima di finalizzare il viaggio."
+        ],
+        "headline": "Un ritmo diverso, vicino all’oceano.",
+        "short": "Scoprite comunità costiere, campagne aperte e percorsi più tranquilli vicino all’Atlantico.",
+        "features": [
+          "Essaouira e villaggi costieri",
+          "Strade aperte e piste rurali",
+          "Aria marina e viaggi più lenti"
+        ],
+        "seoTitle": "Costa atlantica in bici: Essaouira e dintorni",
+        "seoDescription": "Scopri strade costiere, zone di argan e piste rurali vicino a Essaouira e alla costa atlantica. Esplora viaggi guidati su strada e gravel."
+      }
+    }
+  },
+  "de": {
+    "ui": {
+      "indexTitle": "Radreiseziele in Marokko",
+      "indexDescription": "Entdecken Sie die Bergtäler des Hohen Atlas, den wilden Antiatlas, die Wüstenlandschaften im Süden und die ruhigen Straßen an Marokkos Atlantikküste.",
+      "regions": "Regionen",
+      "regionCount": "{n} verschiedene Reiseziele",
+      "landscapes": "Landschaften",
+      "landscapeValue": "Atlas, Wüste und Küste",
+      "rideOptions": "Radoptionen",
+      "rideValue": "MTB, E-MTB, Gravel und Rennrad",
+      "eyebrow": "Private Radabenteuer",
+      "explore": "Reiseziele entdecken",
+      "plan": "Reise planen",
+      "indexHeading": "Ein Land. Viele Möglichkeiten, es zu erkunden.",
+      "indexLead": "Die Landschaft verändert sich vom Hohen Atlas bis Südmarokko und zum Atlantik stark. Jede Region bietet einen eigenen Charakter, Untergrund und Fahrrhythmus.",
+      "indexP1": "Rund um Marrakesch bieten das Vorgebirge und Agafay leicht erreichbare Ausgangspunkte für kürzere Touren. Imlil und Toubkal zeigen Hochgebirgstäler, traditionelle Amazigh-Dörfer und anspruchsvollere Trails. Weiter südlich bieten Antiatlas und Sahara abgelegene Pisten, trockene Täler und markante Felslandschaften.",
+      "indexP2": "Eine andere Perspektive bietet die Atlantikküste mit Küstengemeinden und Landstraßen. Wählen Sie nach bevorzugter Radsportart, gewünschten Distanzen und verfügbarer Zeit. Unser lokales Team kann Regionen zu einer privaten Reise verbinden.",
+      "indexImageAlt": "Radfahrer durchqueren ein raues Tal im Hohen Atlas",
+      "indexCaption": "Berge und Täler rund um Imlil und Toubkal",
+      "marrakechLink": "Touren ab Marrakesch",
+      "atlasLink": "Touren im Hohen Atlas",
+      "contrasts": "Ein Land der Kontraste",
+      "eight": "Acht außergewöhnliche Orte zum Radfahren.",
+      "indexGridDescription": "Wählen Sie eine Landschaft und entdecken Sie die Radtouren und lokalen Erlebnisse, die sie besonders machen.",
+      "localKnowledge": "Mit Ortskenntnis entdecken",
+      "approachHeading": "Wählen Sie die passende Region für Ihre Tour.",
+      "approachText": "Jahreszeit, Höhe, Untergrund und Transferzeiten prägen eine Radreise. Besprechen Sie Reisedaten, Tagesdistanzen und Fahrtechnik mit unserem Team, bevor Sie eine Route wählen. Wir helfen beim Vergleich von Zielen, realistischen Etappen und passenden Unterkünften und Leistungen für Ihre Gruppe.",
+      "allTours": "Alle Radtouren entdecken",
+      "approachImageAlt": "Radfahrer mit Blick auf das Atlasgebirge",
+      "designed": "Für Ihre Gruppe geplant",
+      "endTitle": "Marokko, auf Ihre Art.",
+      "endText": "Teilen Sie Ihre Termine, Radsportart und Wunschlandschaften mit. Unser lokales Team hilft Ihnen, einen privaten Radurlaub zu planen.",
+      "privateJourney": "Private Reise planen",
+      "whatsapp": "Fragen Sie uns auf WhatsApp",
+      "exploreDestination": "Reiseziel entdecken",
+      "landscape": "Landschaft",
+      "ridingExperience": "Fahrerlebnis",
+      "regionalFocus": "Regionale Schwerpunkte",
+      "cyclingMorocco": "Radfahren in Marokko",
+      "journeys": "Touren entdecken",
+      "chooseRide": "Tour auswählen",
+      "planRegion": "Tour in dieser Region planen",
+      "regionImageAlt": "Radlandschaften dieser Region",
+      "nextAdventure": "Ihr nächstes Abenteuer",
+      "regionJourneys": "Touren: {name}",
+      "regionJourneysDescription": "Eine Auswahl bestehender Touren, die in dieser Region beginnen oder sie einbeziehen. Genaue Strecke und Leistungen werden mit Ihrem Guide bestätigt.",
+      "custom": "Individuelle Route erstellen",
+      "chooseStyle": "Radsportart wählen",
+      "findRide": "Finden Sie die passende Tour.",
+      "stylesIntro": "Entdecken Sie unsere Radsportarten oder fragen Sie nach einer individuellen Tour für dieses Ziel.",
+      "inquire": "Anfrage zu {style}",
+      "goodToKnow": "Gut zu wissen",
+      "planningTitle": "Sorgfältig geplant. Besser unterwegs.",
+      "discussRoute": "Route besprechen",
+      "planningImageAlt": "Eindrücke von Radreisen in der Region",
+      "moreMorocco": "Mehr von Marokko entdecken",
+      "moreDestinations": "Weitere Reiseziele erkunden.",
+      "allDestinations": "Alle Reiseziele",
+      "mtbDescription": "Natürliche Singletrails, raue Wege und mitreißende Abfahrten im Atlas.",
+      "emtbDescription": "Mehr Berge, mehr Freiheit mit elektrischer Unterstützung.",
+      "gravelDescription": "Ruhige Straßen, abgelegene Pisten und außergewöhnlich weite Landschaften.",
+      "roadDescription": "Ikonische Bergpässe und die Schönheit offener Straßen.",
+      "relatedCollections": "Ähnliche Radkollektionen entdecken",
+      "seoTitle": "Radfahren in Marokko: die besten Radreiseziele",
+      "seoDescription": "Entdecken Sie Marokkos Radregionen vom Atlasgebirge und Imlil bis Agafay, Sahara, Antiatlas und Atlantikküste. Finden Sie Ihr ideales Gelände.",
+      "detailSeoTitle": "Radfahren: {name}",
+      "endRegionText": "Teilen Sie Ihre Termine, Radsportart und Wunschlandschaften mit. Unser lokales Team hilft Ihnen, einen privaten Radurlaub in dieser Region zu planen: {name}."
+    },
+    "destinations": {
+      "atlas-mountains": {
+        "name": "Atlasgebirge",
+        "description": "Der Hohe Atlas zählt zu den reizvollsten Regionen Marokkos für Entdeckungen mit dem Fahrrad. Bergpisten, schroffe Täler, Dorfwege und hoch gelegene Aussichtspunkte bieten abwechslungsreiches Gelände für MTB, E-MTB, Gravel und Rennrad. Die richtige Route hängt von Höhe, Jahreszeit, Tagesdistanz und Erfahrung der Gruppe ab; lassen Sie daher Spielraum, um den Plan den Bedingungen anzupassen.",
+        "tag": "HOHE PÄSSE · BERGTRAILS",
+        "introTitle": "Eine Bergreise, geprägt von Trails, Dörfern und weiten Ausblicken.",
+        "overview": [
+          "RADFAHREN IM HOHEN ATLAS",
+          "Das Atlasgebirge bietet eine abwechslungsreiche Kulisse für einen Radurlaub in Marokko. Pisten durchqueren raue Hänge, Straßen steigen zu hohen Pässen an, und Routen führen durch Täler, in denen Felder und Dörfer dem Gelände folgen. Beim Radfahren erleben Sie diese wechselnden Landschaften nach und nach, mit Aussichtspausen und Begegnungen vor Ort.",
+          "Es gibt keine Route, die allen Radfahrern gerecht wird. Mountainbiker bevorzugen möglicherweise technische Trails und Abfahrten; E-MTB-Fahrer wünschen sich Unterstützung bei längeren Anstiegen; Gravelbiker schätzen ruhige Pisten und Landstraßen; Rennradfahrer reizt vielleicht ein langer Anstieg oder Bergpass. Die beste Planung berücksichtigt Erfahrung, verfügbare Zeit, saisonale Bedingungen und das gewünschte tägliche Fahrpensum.",
+          "Transfers, Höhenlage, Untergrund, Betreuung und Unterkunft prägen eine mehrtägige Reise. Teilen Sie Ihre Prioritäten vor der Bestätigung der Route mit, damit neben dem gewünschten Bergerlebnis auch die praktischen Fragen berücksichtigt werden."
+        ],
+        "headline": "Über den Tälern, abseits des Alltäglichen.",
+        "short": "Entdecken Sie außergewöhnliche Pässe, terrassierte Täler und Bergtrails im Hohen Atlas.",
+        "features": [
+          "Hohe Bergpässe",
+          "Dorfwege und Talstraßen",
+          "Abwechslungsreiches Gelände"
+        ],
+        "seoTitle": "Radfahren im Atlas: MTB, E-MTB, Gravel und Rennrad",
+        "seoDescription": "Entdecken Sie den Hohen Atlas per Rad, von dörflichen Singletrails bis zu Pässen und Bergstraßen. Erkunden Sie geführte Radtouren mit lokalen Guides."
+      },
+      "imlil-toubkal": {
+        "name": "Imlil und Toubkal",
+        "description": "Erkunden Sie den Hohen Atlas rund um Imlil und das Toubkal-Vorgebirge, wo terrassierte Täler, Bergdörfer und schroffe Hänge die Tour prägen. Vergleichen Sie passende MTB-, E-MTB-, Gravel- und Rennradoptionen und stimmen Sie die Route auf Gruppe, Jahreszeit und Fahrerfahrung ab.",
+        "tag": "HOHER ATLAS · DORF- UND BERGTOUREN",
+        "introTitle": "Vom Dorf Imlil bis ins Toubkal-Vorgebirge: Entdecken Sie den Atlas mit dem Rad.",
+        "overview": [
+          "RADFAHREN IN IMLIL UND TOUBKAL",
+          "Imlil und das Toubkal-Vorgebirge liegen zwischen Terrassenfeldern, traditionellen Siedlungen und steilen Hängen des Hohen Atlas. Die Landschaft verändert sich mit der Höhe schnell, von Straßen durch bewirtschaftete Täler bis zu rauen Bergpisten. Das Gebiet kann Ausgangspunkt verschiedener Raderlebnisse sein: von technischen MTB-Trails und elektrisch unterstützten Anstiegen über Gravelausflüge bis zu Rennradtouren auf geeigneten Asphaltstraßen. Die beste Wahl hängt von Route, Jahreszeit und bevorzugter Fahrweise ab.",
+          "Ein guter Tourenplan beginnt mit einem ehrlichen Gespräch über Fitness, Fahrtechnik, Fahrradtyp, Tagesdistanz und verfügbare Zeit. MTB- und Endurostrecken können rauen oder technischen Untergrund beinhalten; bei E-MTB-Touren muss der Akkuverbrauch berücksichtigt werden; Gravelreisen hängen vom Zustand der Pisten ab; Rennradetappen sollen Höhenmeter, Verkehr und Straßenzustand berücksichtigen. Mit diesen Details bleibt der Plan für Ihre Gruppe realistisch.",
+          "Sie können mit einer kurzen lokalen Fahrt beginnen oder eine längere Reise zwischen ausgewählten Tälern und Radgebieten besprechen. Zeit für Transfers, Erholung, Dorfbesuche und wechselnde Bergbedingungen sollte von Beginn an eingeplant und nicht erst kurzfristig ergänzt werden."
+        ],
+        "headline": "Die Berge, in denen wir zu Hause sind.",
+        "short": "Entdecken Sie Terrassenfelder, besondere Dorfwege und schroffe Ausläufer rund um Imlil und Toubkal.",
+        "features": [
+          "Dorf Imlil und Vorgebirge",
+          "Talpisten und Bergtrails",
+          "Ortskenntnis im Hohen Atlas"
+        ],
+        "seoTitle": "Radfahren in Imlil und Toubkal: Trails im Hohen Atlas",
+        "seoDescription": "Entdecken Sie Imlil und den Toubkal per Rad: traditionelle Dörfer, terrassierte Täler, felsige Pisten und Bergtrails im Hohen Atlas."
+      },
+      "toubkal": {
+        "name": "Region des Toubkal",
+        "description": "Rund um den Toubkal steigt die Landschaft rasch von bewirtschafteten Tälern in raues Hochgebirgsgelände an. Bei der Routenplanung sind Höhenunterschiede, Wetter, Pistenzustand und verfügbare Zeit besonders zu beachten. Diese Region kann ein unvergesslicher Teil einer geführten MTB- oder E-MTB-Reise sein, wenn der Fahrplan zu Jahreszeit und Teilnehmern passt.",
+        "tag": "MARKANTE GIPFEL · HOHER ATLAS",
+        "introTitle": "Eine berühmte Bergregion. Vier Möglichkeiten, sie mit dem Rad zu erkunden.",
+        "overview": [
+          "RADFAHREN IN DER TOUBKAL-REGION",
+          "Der Toubkal erhebt sich in einer beeindruckenden Berglandschaft aus Terrassenfeldern, traditionellen Siedlungen und schroffen Hängen des Hohen Atlas. Das Gebiet kann Ausgangspunkt verschiedener Raderlebnisse sein: von technischen MTB-Trails und elektrisch unterstützten Anstiegen bis zu Gravelausflügen und Rennradtouren auf geeigneten Asphaltstraßen. Die beste Wahl hängt von Route, Jahreszeit und bevorzugter Fahrweise ab.",
+          "Ein guter Tourenplan beginnt mit einem ehrlichen Gespräch über Fitness, Fahrtechnik, Fahrradtyp, Tagesdistanz und verfügbare Zeit. MTB- und Endurostrecken können rauen oder technischen Untergrund beinhalten; bei E-MTB-Touren muss der Akkuverbrauch berücksichtigt werden; Gravelreisen hängen vom Zustand der Pisten ab; Rennradetappen sollen Höhenmeter, Verkehr und Straßenzustand berücksichtigen. Mit diesen Details bleibt der Plan für Ihre Gruppe realistisch.",
+          "Sie können mit einer kurzen lokalen Fahrt beginnen oder eine längere Reise zwischen ausgewählten Tälern und Radgebieten besprechen. Zeit für Transfers, Erholung, Dorfbesuche und wechselnde Bergbedingungen sollte von Beginn an eingeplant und nicht erst kurzfristig ergänzt werden."
+        ],
+        "headline": "Eine Tour unter beeindruckenden Gipfeln.",
+        "short": "Erleben Sie die markanten Berglandschaften und Dorfwege der Toubkal-Region.",
+        "features": [
+          "Toubkal-Vorgebirge",
+          "Schroffe Berglandschaft",
+          "Routenplanung mit Blick auf die Höhe"
+        ],
+        "seoTitle": "Radfahren am Toubkal im marokkanischen Hohen Atlas",
+        "seoDescription": "Entdecken Sie Radtouren im Toubkal-Vorgebirge mit Bergdörfern, rauen Tälern und Routen, die auf Ihr Fahrkönnen abgestimmt sind."
+      },
+      "anti-atlas": {
+        "name": "Antiatlas",
+        "description": "Der Antiatlas verleiht einem Radurlaub in Marokko mit schroffen Felsformationen, trockenen Tälern, abgelegenen Siedlungen und ruhigen Straßen einen anderen Charakter. Er eignet sich möglicherweise besonders für Radfahrer, die jenseits stärker besuchter Bergregionen unterwegs sein möchten, vor allem auf Gravel- und Rennradstrecken. Entfernungen zwischen Versorgungsmöglichkeiten, Temperatur, Wasser und Betreuungslogistik sind bei jeder Etappe zu berücksichtigen.",
+        "tag": "FELSIGE HÜGEL · RUHIGE ROUTEN",
+        "introTitle": "Granithügel, ruhige Routen und vier Wege, die Region zu erradeln.",
+        "overview": [
+          "RADFAHREN IN SÜDMAROKKO",
+          "Der Antiatlas bietet ein anderes Gefühl als Marokkos höhere Bergregionen. Rund um Tafraoute und in der umliegenden Landschaft können Radfahrer schroffe Hügel, markante Felsformationen, trockene Täler und kleine Siedlungen erleben, die durch Landstraßen und Pisten verbunden sind. Die Region eignet sich für mehrere Radsportarten; die richtige Strecke hängt davon ab, ob Sie technisches Mountainbiking, elektrisch unterstütztes Radfahren, Gravelrouten oder längere Tage auf Asphalt bevorzugen.",
+          "Die Planung sollte mit Ihrer Erfahrung, Radausstattung, Reisedaten und bevorzugten Tagesdistanz beginnen. MTB-Strecken können raues oder felsiges Gelände umfassen; bei E-MTB-Touren sind Akkureichweite und exponierte Bedingungen zu berücksichtigen; Gravelreisen hängen von Untergrund und Orientierung ab; Rennradetappen sollten Höhenmeter, Verkehr und Straßenzustand beachten. Wasser, Temperatur und realistische Distanzen sind in allen Fällen wichtig.",
+          "Sie können nach einer kurzen Tour rund um Tafraoute oder einer längeren Reise zwischen ausgewählten Gebieten Südmarokkos fragen. Transfers, Übernachtungen, Erholungszeiten und lokale Streckenbedingungen sollten vor Vereinbarung der endgültigen Route geprüft werden."
+        ],
+        "headline": "Wilde Landschaften. Ruhigere Straßen.",
+        "short": "Fahren Sie durch felsige Hügel, trockene Täler und die außergewöhnliche Landschaft des marokkanischen Antiatlas.",
+        "features": [
+          "Felsige Hügel und Täler",
+          "Ruhige Straßen und abgelegene Pisten",
+          "Tafraoute und südliche Landschaften"
+        ],
+        "seoTitle": "Radtouren im Antiatlas und in Südmarokko",
+        "seoDescription": "Erkunden Sie den Antiatlas mit MTB, Gravel- oder Rennrad. Entdecken Sie Felslandschaften, ruhige Straßen und abgelegene Dörfer auf Privattouren."
+      },
+      "marrakech": {
+        "name": "Marrakesch und Umland",
+        "description": "Marrakesch ist ein praktischer Ausgangspunkt für kurze geführte Fahrten und längere Reisen ins Umland. Von der Stadt aus kann eine Radroute zu Landstraßen, Ausläufern und nahen Tälern führen oder andere Regionen Marokkos verbinden. Berücksichtigen Sie Transferzeiten, Tageszeit, Verkehr, Fahrradtyp und die Zeit, die Sie auf dem Rad verbringen möchten.",
+        "tag": "ROTE STADT · TOUREN JENSEITS DER STADT",
+        "introTitle": "Stadtkultur, offene Landschaften und vier Möglichkeiten, sie mit dem Rad zu erkunden.",
+        "overview": [
+          "STARTEN SIE IN DER ROTEN STADT",
+          "Marrakesch ist ein praktischer Ausgangspunkt für Radurlaub, von kurzen Fahrten ins Umland bis zu längeren Reisen ins Atlasgebirge oder zum Atlantik. Wer die geschäftige Stadt verlässt, erlebt einen anderen Rhythmus: Landstraßen, offenes Vorgebirge, Dörfer und Landschaften am Wüstenrand sind je nach Route möglich. Radfahren bietet die Gelegenheit, Landschaften jenseits der wichtigsten Sehenswürdigkeiten zu entdecken und eine Reise nach Ihren Vorlieben zu gestalten.",
+          "Unterschiedliche Disziplinen erfordern unterschiedliche Routen. MTB- und Endurotouren können raue Pisten oder technische Abfahrten umfassen; E-MTB-Routen müssen Akkukapazität und Höhenmeter berücksichtigen; Gravelreisen hängen von der Qualität des Untergrunds ab; Rennradetappen sollten Steigungen, Verkehr und Asphaltzustand berücksichtigen. Teilen Sie frühzeitig Ihre Erfahrung, Radausstattung und bevorzugte Tagesdistanz mit, damit die vorgeschlagene Route realistisch eingeschätzt werden kann.",
+          "Ob eine Fahrt während eines Stadtaufenthalts oder mehrere Tage zwischen Marrakesch und Umland: Gute Planung lässt Zeit für Transfers, Trinkpausen, Erholung und Entdeckungen vor Ort. Genaue Routen, Verfügbarkeit und enthaltene Leistungen sind für Ihre Reisedaten zu bestätigen."
+        ],
+        "headline": "Jenseits der Stadt wartet eine Welt voller Entdeckungen.",
+        "short": "Verlassen Sie die Rote Stadt für offenes Land, ruhiges Vorgebirge und unvergessliche Radausflüge.",
+        "features": [
+          "Startmöglichkeiten in Marrakesch",
+          "Landstraßen und Vorgebirge",
+          "Tagestouren und längere Reisen"
+        ],
+        "seoTitle": "Radfahren in Marrakesch: Radreisen und Tagestouren",
+        "seoDescription": "Finden Sie Radtouren bei Marrakesch, von Fahrten ins Umland und Agafay-Pisten bis hin zu mehrtägigen Abenteuern im Hohen Atlas."
+      },
+      "agafay-desert": {
+        "name": "Agafay-Wüste",
+        "description": "Unweit von Marrakesch bietet Agafay eine offene, felsige Landschaft, die sich von den grüneren Atlastälern abhebt. Ausgewählte Pisten können je nach Untergrund und Bedingungen für MTB, E-MTB oder Gravel geeignet sein. Planen Sie sorgfältig unter Berücksichtigung von Hitze, Wasser, Exposition, Streckenlänge und Fahrradeignung, und bestätigen Sie die vorgesehene Route vor dem Start.",
+        "tag": "WEITE HORIZONTE · FELSIGES GELÄNDE",
+        "introTitle": "Felsige Pisten, weite Horizonte und vier Möglichkeiten, Agafay zu erradeln.",
+        "overview": [
+          "AM RAND DER STEINWÜSTE",
+          "Agafay ist eine felsige, trockene Landschaft in Reichweite von Marrakesch und bildet einen markanten Gegensatz zu den Stadtstraßen und grüneren Bergtälern. Statt großer Sanddünen ist die Region für steinige Hügel, trockene Pisten und freie Ausblicke bekannt. Die beste Radroute hängt von verfügbarem Untergrund, Radausstattung, Jahreszeit und Erfahrung unter exponierten Bedingungen ab.",
+          "Jede Disziplin braucht einen anderen Ansatz. MTB-Routen verlangen Sicherheit auf unebenem, felsigem Boden; E-MTB-Touren müssen Akkureichweite und Lademöglichkeiten berücksichtigen; Gravelstrecken müssen zu Reifenbreite und Untergrund passen; Rennradfahrten sollten geeignete Asphaltstraßen nutzen und Verkehr sowie Steigungen berücksichtigen. Teilen Sie Erfahrung, Ausrüstung und gewünschte Distanz mit, damit die Route realistisch beurteilt werden kann.",
+          "Ob Tagestour oder längere Reise zwischen Agafay, dem Lalla-Takerkoust-See und dem Atlas-Vorgebirge: Planen Sie Hitze, Wasser, Transfers und regelmäßige Pausen ein. Genaue Routen, Zugang, Verfügbarkeit und enthaltene Leistungen sollten für Ihre Reisedaten bestätigt werden."
+        ],
+        "headline": "Wo die Hügel auf den Horizont treffen.",
+        "short": "Entdecken Sie Agafays felsige Wüstenpisten, weite Horizonte und Ausblicke auf das Atlasgebirge.",
+        "features": [
+          "Felsige Wüstenpisten",
+          "Freie Ausblicke auf den Atlas",
+          "Tagesfahrten und Touren durch mehrere Regionen"
+        ],
+        "seoTitle": "Radfahren in der Agafay-Wüste: Touren ab Marrakesch",
+        "seoDescription": "Erkunden Sie Agafays felsige Landschaft bei Marrakesch. Fahren Sie mit MTB, E-Bike oder Gravelrad auf offenen Pisten und im Vorgebirge."
+      },
+      "sahara-desert": {
+        "name": "Sahara und Südmarokko",
+        "description": "Südmarokko bereichert eine Radreise um weite Horizonte, trockene Täler, Oasensiedlungen und Pisten am Wüstenrand. Routen können auf landschaftliche Erlebnisse und regionale Entdeckungen zugeschnitten werden, doch abseits größerer Orte werden Distanzen, Temperatur, Wasserverfügbarkeit und Betreuung besonders wichtig. Eine Reise durch mehrere Regionen sollte realistische Transferzeiten und ausreichend Zeit auf dem Rad vorsehen.",
+        "tag": "WÜSTENPISTEN · WEITE LANDSCHAFTEN",
+        "introTitle": "Wüstenstraßen, abgelegene Pisten und vier Wege, Südmarokko zu erkunden.",
+        "overview": [
+          "WÜSTENROUTEN IN SÜDMAROKKO",
+          "Marokkos Tor zur Sahara liegt weit jenseits von Marrakesch und bietet eine völlig andere Landschaft als der Hohe Atlas: breite trockene Täler, Palmenhaine, Hochebenen und die großen Dünen nahe Merzouga. Eine Radreise erfordert sorgfältige Planung, da Routen, Zugänge, Wasserquellen und Betreuung weit auseinanderliegen können. Die beste Route hängt von verfügbarem Untergrund, Radausstattung, Jahreszeit und Erfahrung unter exponierten Bedingungen ab.",
+          "Jede Disziplin braucht einen anderen Ansatz. MTB-Routen verlangen Sicherheit auf unebenem, felsigem Boden; E-MTB-Touren müssen Akkureichweite und Lademöglichkeiten berücksichtigen; Gravelstrecken müssen zu Reifenbreite und Untergrund passen; Rennradfahrten sollten geeignete Asphaltstraßen nutzen und Verkehr sowie Steigungen berücksichtigen. Teilen Sie Erfahrung, Ausrüstung und gewünschte Distanz mit, damit die Route realistisch beurteilt werden kann.",
+          "Ob kürzere Fahrt oder längere Reise zwischen Merzouga, Erg Chebbi, dem Draa-Tal oder dem Atlas-Vorgebirge: Planen Sie Hitze, Wasser, Transfers, Versorgungsstellen und regelmäßige Pausen ein. Genaue Routen, Zugang, Verfügbarkeit und enthaltene Leistungen sollten für Ihre Reisedaten bestätigt werden."
+        ],
+        "headline": "Eine Reise in den großen Süden.",
+        "short": "Entdecken Sie abgelegene Straßen am Wüstenrand, weite Täler und wechselnde Landschaften Südmarokkos.",
+        "features": [
+          "Pisten am Wüstenrand",
+          "Oasen und trockene Täler",
+          "Expeditionen durch mehrere Regionen"
+        ],
+        "seoTitle": "Sahara-Radtouren in Südmarokko",
+        "seoDescription": "Entdecken Sie Südmarokko per Rad: Strecken am Wüstenrand, trockene Täler und Oasenlandschaften. Erkunden Sie private Expeditionen zur Sahara."
+      },
+      "atlantic-coast": {
+        "name": "Atlantikküste",
+        "description": "Marokkos Atlantikküste bietet mit Meerblick, Küstengemeinden und Routen durch die Landschaft einen anderen Rhythmus. Sie kann sich für Rennrad- und Gravelbiker eignen, die offene Straßen und wechselnde Landschaften suchen, oder für Reisende, die Radfahren mit Zeit am Meer verbinden möchten. Die Routenwahl sollte Wind, Straßenzustand, Distanzen und bevorzugtes Tempo der Gruppe berücksichtigen.",
+        "tag": "MEERESLUFT · KÜSTENTOUREN",
+        "introTitle": "Küstenluft, ländliche Pisten und offene Straßen – vier Möglichkeiten, Essaouira zu erkunden.",
+        "overview": [
+          "MAROKKOS ATLANTIKKÜSTE",
+          "Essaouira ist ein besonderer Ausgangspunkt für einen Radurlaub in Marokko. Die Atlantikküste, das Umland und Routen nach Orten wie Sidi Kaouki bieten eine Alternative zum Hochgebirge des Atlas. Je nach Reise können Radfahrer geeignete Asphaltstraßen, feste Pisten und ausgewählte Trails erkunden, mit einer Route nach den gewünschten Landschaften und Fahrstilen.",
+          "Jede Disziplin erfordert einen anderen Plan. MTB-Strecken sollten zur Fahrtechnik und zum Zustand der Trails passen; E-MTB-Reisen brauchen realistische Akku- und Ladeplanungen; Gravelrouten geeignete Reifen und eine sorgfältige Prüfung loser oder sandiger Abschnitte; Rennradtouren sollten Wind, Verkehr, Straßenbelag und Höhenmeter berücksichtigen. Die beste Route passt zu Fahrer und Bedingungen, statt einer im Voraus festgelegten Distanz zu folgen.",
+          "Eine kurze Küstenfahrt kann in einen Stadtaufenthalt passen, während eine längere Route mehr Umland erkunden oder ausgewählte Radregionen mit Marrakesch verbinden kann. Bestätigen Sie Streckenzugang, Tageskilometer, Wetterbedingungen, Betreuung, Unterkunft und Transfers vor Abschluss der Planung."
+        ],
+        "headline": "Ein anderer Rhythmus am Meer.",
+        "short": "Entdecken Sie Küstengemeinden, offene Landschaften und ruhigere Radrouten am Atlantik.",
+        "features": [
+          "Essaouira und Küstendörfer",
+          "Offene Straßen und ländliche Pisten",
+          "Meeresluft und entschleunigtes Reisen"
+        ],
+        "seoTitle": "Radfahren an Marokkos Atlantikküste: Essaouira",
+        "seoDescription": "Entdecken Sie Küstenstraßen, Arganlandschaften und ländliche Pisten bei Essaouira. Erkunden Sie geführte Rennrad- und Gravelreisen."
+      }
+    }
+  },
+  "nl": {
+    "ui": {
+      "indexTitle": "Fietsbestemmingen in Marokko",
+      "indexDescription": "Verken de bergvalleien van de Hoge Atlas, het ruige Anti-Atlasgebergte, de woestijnlandschappen in het zuiden en rustige wegen langs Marokko’s Atlantische kust.",
+      "regions": "Regio’s",
+      "regionCount": "{n} verschillende bestemmingen",
+      "landscapes": "Landschappen",
+      "landscapeValue": "Atlas, woestijn en kust",
+      "rideOptions": "Fietsmogelijkheden",
+      "rideValue": "MTB, e-MTB, gravel en racefiets",
+      "eyebrow": "Privéfietsavonturen",
+      "explore": "Bestemmingen verkennen",
+      "plan": "Plan je reis",
+      "indexHeading": "Eén land. Vele manieren om het te ontdekken.",
+      "indexLead": "Het landschap verandert sterk van de Hoge Atlas naar Zuid-Marokko en de Atlantische Oceaan. Elke regio biedt een ander karakter, terrein en ritme.",
+      "indexP1": "Rond Marrakech bieden de uitlopers en Agafay toegankelijke vertrekpunten voor kortere fietstochten. Imlil en Toubkal tonen hooggelegen bergvalleien, traditionele Amazigh-dorpen en uitdagendere trails. Verder naar het zuiden bieden Anti-Atlas en Sahara afgelegen paden, droge valleien en opvallende rotslandschappen.",
+      "indexP2": "Voor een ander perspectief verbindt de Atlantische kust kustgemeenschappen en landwegen. Kies op basis van je fietsstijl, gewenste afstanden en beschikbare tijd. Ons lokale team kan regio’s combineren tot een privéreis.",
+      "indexImageAlt": "Fietsers door een ruige vallei van de Hoge Atlas",
+      "indexCaption": "Bergen en valleien rond Imlil en Toubkal",
+      "marrakechLink": "Ritten vanuit Marrakech",
+      "atlasLink": "Tochten in de Hoge Atlas",
+      "contrasts": "Een land van contrasten",
+      "eight": "Acht bijzondere plekken om te fietsen.",
+      "indexGridDescription": "Kies een landschap en ontdek de fietstochten en lokale ervaringen die het bijzonder maken.",
+      "localKnowledge": "Verken met lokale kennis",
+      "approachHeading": "Kies de juiste regio voor jouw rit.",
+      "approachText": "Seizoen, hoogte, ondergrond en transfertijden bepalen een fietstocht. Bespreek data, dagafstanden en technische vaardigheden met ons team voordat je een route kiest. We kunnen bestemmingen vergelijken, realistische etappes plannen en bepalen welk verblijf en welke ondersteuning bij je groep passen.",
+      "allTours": "Ontdek al onze fietstochten",
+      "approachImageAlt": "Fietsers met uitzicht op de Atlas",
+      "designed": "Ontworpen voor jouw groep",
+      "endTitle": "Marokko, op jouw manier.",
+      "endText": "Deel je reisdata, fietsstijl en de landschappen die je wilt ontdekken. Ons lokale team helpt een privéfietsvakantie te plannen.",
+      "privateJourney": "Plan een privéreis",
+      "whatsapp": "Vraag ons via WhatsApp",
+      "exploreDestination": "Verken de bestemming",
+      "landscape": "Landschap",
+      "ridingExperience": "Fietservaring",
+      "regionalFocus": "Regionale kenmerken",
+      "cyclingMorocco": "Fietsen in Marokko",
+      "journeys": "Ontdek de reizen",
+      "chooseRide": "Kies je rit",
+      "planRegion": "Plan een rit in deze regio",
+      "regionImageAlt": "Fietslandschappen in deze regio",
+      "nextAdventure": "Jouw volgende avontuur",
+      "regionJourneys": "Tochten: {name}",
+      "regionJourneysDescription": "Een selectie bestaande tochten die in deze regio beginnen of erdoorheen gaan. De exacte route en regelingen worden met je gids bevestigd.",
+      "custom": "Maak een route op maat",
+      "chooseStyle": "Kies jouw fietsstijl",
+      "findRide": "Vind een rit die bij je past.",
+      "stylesIntro": "Verken onze disciplines of vraag een rit op maat voor deze bestemming aan.",
+      "inquire": "Informeer naar {style}",
+      "goodToKnow": "Goed om te weten",
+      "planningTitle": "Doordachte planning. Een betere rit.",
+      "discussRoute": "Bespreek je route",
+      "planningImageAlt": "Beelden van fietstochten in de regio",
+      "moreMorocco": "Ontdek meer van Marokko",
+      "moreDestinations": "Verken andere bestemmingen.",
+      "allDestinations": "Alle bestemmingen",
+      "mtbDescription": "Natuurlijke singletracks, ruige trails en spannende afdalingen in de Atlas.",
+      "emtbDescription": "Meer bergen, meer vrijheid met elektrische ondersteuning.",
+      "gravelDescription": "Rustige wegen, afgelegen paden en bijzondere open landschappen.",
+      "roadDescription": "Iconische bergpassen en de schoonheid van open wegen.",
+      "relatedCollections": "Verken verwante fietscollecties",
+      "seoTitle": "Waar fietsen in Marokko? Fietsbestemmingen",
+      "seoDescription": "Verken de fietsregio’s van Marokko, van Atlasgebergte en Imlil tot Agafay, Sahara, Anti-Atlas en Atlantische kust. Vind je ideale terrein.",
+      "detailSeoTitle": "Fietsen: {name}",
+      "endRegionText": "Deel je reisdata, fietsstijl en de landschappen die je wilt ontdekken. Ons lokale team helpt je een privéfietsvakantie te plannen in deze regio: {name}."
+    },
+    "destinations": {
+      "atlas-mountains": {
+        "name": "Atlasgebergte",
+        "description": "De Hoge Atlas is een van de meest indrukwekkende delen van Marokko om per fiets te verkennen. Bergpaden, ruige valleien, dorpswegen en hooggelegen uitzichtpunten bieden afwisselend terrein voor MTB, e-MTB, gravel en racefiets. De juiste route hangt af van hoogte, seizoen, dagafstand en de rijervaring van je groep. Houd ruimte om het plan aan de omstandigheden aan te passen.",
+        "tag": "HOGE BERGPASSEN · BERGPADEN",
+        "introTitle": "Een bergreis gevormd door paden, dorpen en weidse uitzichten.",
+        "overview": [
+          "FIETS IN DE HOGE ATLAS",
+          "Het Atlasgebergte biedt een afwisselend decor voor een fietsvakantie in Marokko. Paden doorkruisen ruige hellingen, wegen klimmen naar hoge passen en routes lopen door valleien waar akkers en dorpen de vorm van het landschap volgen. Op de fiets beleef je die wisselende landschappen geleidelijk, met stops bij uitzichtpunten en lokale ontdekkingen onderweg.",
+          "Er is niet één route die geschikt is voor elke fietser. Mountainbikers geven mogelijk de voorkeur aan technische trails en afdalingen; e-MTB-rijders willen wellicht ondersteuning tijdens langere beklimmingen; gravelfietsers genieten misschien van rustige paden en landwegen; en racefietsers voelen zich aangetrokken tot lange beklimmingen en bergpassen. Het beste plan houdt rekening met je ervaring, beschikbare tijd, seizoensomstandigheden en hoeveel je dagelijks wilt fietsen.",
+          "Transfers, hoogte, ondergrond, ondersteuning en verblijf bepalen samen de vorm van een meerdaagse reis. Deel je prioriteiten voordat je een route bevestigt, zodat de praktische zaken samen met de gewenste bergervaring kunnen worden meegewogen."
+        ],
+        "headline": "Boven de valleien, ver van het alledaagse.",
+        "short": "Ontdek bijzondere hoge passen, valleien met terrassen en bergpaden van de Hoge Atlas.",
+        "features": [
+          "Hoge bergpassen",
+          "Dorpspaden en valleienwegen",
+          "Afwisselend terrein"
+        ],
+        "seoTitle": "Fietsen in de Atlas: MTB, e-MTB, gravel en racefiets",
+        "seoDescription": "Verken de Marokkaanse Hoge Atlas per fiets, van singletracks bij dorpen tot hoge passen en bergwegen. Ontdek lokale begeleide fietstochten."
+      },
+      "imlil-toubkal": {
+        "name": "Imlil en Toubkal",
+        "description": "Verken de Hoge Atlas rond Imlil en de uitlopers van de Toubkal, waar valleien met terrassen, bergdorpen en ruige hellingen de rit bepalen. Vergelijk geschikte MTB-, e-MTB-, gravel- en racefietsopties en stem de route af op de groep, het seizoen en rijervaring.",
+        "tag": "HOGE ATLAS · DORPEN EN BERGRITTEN",
+        "introTitle": "Van het dorp Imlil tot de uitlopers van de Toubkal: ontdek de Atlas per fiets.",
+        "overview": [
+          "FIETS IN IMLIL EN TOUBKAL",
+          "Imlil en de uitlopers van de Toubkal liggen tussen terrasvelden, traditionele nederzettingen en steile hellingen van de Hoge Atlas. Het landschap verandert snel met de hoogte, van wegen door bebouwde valleien tot ruige bergpaden. Het gebied kan een vertrekpunt zijn voor uiteenlopende fietservaringen, van technische mountainbiketrails en elektrisch ondersteunde beklimmingen tot gravelritten en ritten op geschikte asfaltwegen. De beste keuze hangt af van de route, het seizoen en het soort fietsen dat je graag doet.",
+          "Een goed reisplan begint met een eerlijk gesprek over conditie, stuurvaardigheid, fietstype, dagafstand en beschikbare tijd. MTB- en enduroroutes kunnen een ruwe of technische ondergrond hebben; e-MTB-plannen moeten rekening houden met accugebruik; graveltochten hangen af van de conditie van de paden; en racefietsetappes moeten rekening houden met hoogteverschil, verkeer en wegconditie. Deze details helpen het plan haalbaar te houden voor je groep.",
+          "Je kunt beginnen met een korte lokale rit of een langere reis door gekozen valleien en fietsgebieden bespreken. Tijd voor transfers, herstel, stops in dorpen en veranderende bergomstandigheden moet in het plan worden opgenomen, niet op het laatste moment toegevoegd."
+        ],
+        "headline": "De bergen die wij ons thuis noemen.",
+        "short": "Ontdek terrasvelden, bijzondere dorpspaden en ruige uitlopers rond Imlil en Toubkal.",
+        "features": [
+          "Dorp Imlil en uitlopers",
+          "Valleipaden en bergtrails",
+          "Lokale kennis van de Hoge Atlas"
+        ],
+        "seoTitle": "Fietsen in Imlil en Toubkal: routes in de Hoge Atlas",
+        "seoDescription": "Ontdek fietsen rond Imlil en de Toubkal, met traditionele dorpen, terrasvalleien, rotsachtige paden en bergtrails in de Hoge Atlas."
+      },
+      "toubkal": {
+        "name": "Regio rond de Toubkal",
+        "description": "Rond de Toubkal stijgt het landschap snel van bebouwde valleien naar ruig hooggebergte. Fietsroutes moeten zorgvuldig worden gepland met aandacht voor hoogte, weer, padcondities en beschikbare tijd. Deze regio kan een onvergetelijk deel zijn van een begeleide MTB- of e-MTB-reis als het fietsplan bij het seizoen en de deelnemers past.",
+        "tag": "INDRUKWEKKENDE TOPPEN · HOGE ATLAS",
+        "introTitle": "Een iconisch berggebied. Vier manieren om het per fiets te ontdekken.",
+        "overview": [
+          "FIETS IN DE REGIO TOUBKAL",
+          "De Toubkal ligt in een indrukwekkend berglandschap van terrasvelden, traditionele nederzettingen en ruige hellingen van de Hoge Atlas. Het gebied kan een vertrekpunt zijn voor uiteenlopende fietservaringen, van technische mountainbiketrails en elektrisch ondersteunde beklimmingen tot gravelritten en ritten op geschikte asfaltwegen. De beste keuze hangt af van de route, het seizoen en het soort fietsen dat je graag doet.",
+          "Een goed reisplan begint met een eerlijk gesprek over conditie, stuurvaardigheid, fietstype, dagafstand en beschikbare tijd. MTB- en enduroroutes kunnen een ruwe of technische ondergrond hebben; e-MTB-plannen moeten rekening houden met accugebruik; graveltochten hangen af van de conditie van de paden; en racefietsetappes moeten rekening houden met hoogteverschil, verkeer en wegconditie. Deze details helpen het plan haalbaar te houden voor je groep.",
+          "Je kunt beginnen met een korte lokale rit of een langere reis door gekozen valleien en fietsgebieden bespreken. Tijd voor transfers, herstel, stops in dorpen en veranderende bergomstandigheden moet in het plan worden opgenomen, niet op het laatste moment toegevoegd."
+        ],
+        "headline": "Een rit onder indrukwekkende bergtoppen.",
+        "short": "Ervaar de opvallende berglandschappen en dorpsroutes van de Toubkal-regio.",
+        "features": [
+          "Uitlopers van de Toubkal",
+          "Ruig berglandschap",
+          "Routeplanning met aandacht voor hoogte"
+        ],
+        "seoTitle": "Fietsen bij de Toubkal in de Marokkaanse Hoge Atlas",
+        "seoDescription": "Ontdek fietservaringen aan de voet van de Toubkal, met bergdorpen, ruige valleien en routes afgestemd op je fietsvaardigheid."
+      },
+      "anti-atlas": {
+        "name": "Anti-Atlas",
+        "description": "De Anti-Atlas geeft een Marokkaanse fietsvakantie een ander karakter, met ruige rotsformaties, droge valleien, afgelegen nederzettingen en rustige wegen. Het gebied kan geschikt zijn voor wie een reis zoekt ver van de drukkere berggebieden, vooral over gravel- en racefietsroutes. Afstanden tussen voorzieningen, temperatuur, water en ondersteuningslogistiek verdienen aandacht bij de planning van elke etappe.",
+        "tag": "ROTSACHTIGE HEUVELS · RUSTIGE ROUTES",
+        "introTitle": "Granieten heuvels, rustige routes en vier manieren om het gebied per fiets te ontdekken.",
+        "overview": [
+          "FIETS IN ZUID-MAROKKO",
+          "De Anti-Atlas heeft een ander karakter dan de hogere berggebieden van Marokko. Rond Tafraoute en in het omringende landschap treffen fietsers ruige heuvels, opvallende rotsformaties, droge valleien en kleine nederzettingen verbonden door landwegen en paden. De regio is geschikt voor meerdere fietsdisciplines, maar de juiste route hangt af van je voorkeur voor technisch mountainbiken, elektrisch ondersteund fietsen, gravel of langere dagen op asfalt.",
+          "Begin de planning met je ervaring, fietsuitrusting, reisdata en gewenste dagafstand. MTB-routes kunnen ruw of rotsachtig terrein bevatten; e-MTB-plannen moeten rekening houden met accubereik en onbeschutte omstandigheden; gravelroutes hangen af van ondergrond en navigatie; en racefietsetappes moeten rekening houden met hoogteverschil, verkeer en wegconditie. Water, temperatuur en realistische afstanden zijn altijd belangrijk.",
+          "Je kunt informatie vragen over een korte rit rond Tafraoute of een langere reis langs geselecteerde gebieden in Zuid-Marokko. Transfers, overnachtingen, hersteltijd en lokale routecondities moeten worden gecontroleerd voordat de definitieve route wordt afgesproken."
+        ],
+        "headline": "Wilde landschappen. Rustigere wegen.",
+        "short": "Fiets door rotsachtige heuvels, droge valleien en het bijzondere landschap van de Marokkaanse Anti-Atlas.",
+        "features": [
+          "Rotsachtige heuvels en valleien",
+          "Rustige wegen en afgelegen paden",
+          "Tafraoute en zuidelijke landschappen"
+        ],
+        "seoTitle": "Fietstochten in de Anti-Atlas en Zuid-Marokko",
+        "seoDescription": "Verken de Anti-Atlas op MTB, gravelbike of racefiets. Ontdek rotslandschappen, rustige wegen en afgelegen dorpen op privétochten."
+      },
+      "marrakech": {
+        "name": "Marrakech en het omliggende platteland",
+        "description": "Marrakech is een praktisch vertrekpunt voor korte begeleide ritten en langere reizen door het omliggende platteland. Vanuit de stad kan een fietsroute naar landwegen, uitlopers en nabijgelegen valleien leiden of andere delen van Marokko verbinden. Houd rekening met transfertijden, het tijdstip, verkeer, fietstype en hoeveel tijd je op de fiets wilt doorbrengen.",
+        "tag": "RODE STAD · TOCHTEN BUITEN DE STAD",
+        "introTitle": "Stadscultuur, open landschappen en vier manieren om ze per fiets te ontdekken.",
+        "overview": [
+          "VERTREK VANUIT DE RODE STAD",
+          "Marrakech is een praktisch startpunt voor een fietsvakantie, van een korte rit op het platteland tot een langere reis naar het Atlasgebergte of de Atlantische kust. De drukke stad achter je laten brengt een ander ritme: landwegen, open uitlopers, dorpen en landschappen aan de woestijnrand zijn mogelijk afhankelijk van de gekozen route. Fietsen biedt gelegenheid het landschap voorbij de belangrijkste bezienswaardigheden te ervaren en een reis op te bouwen rond het soort fietsen dat je graag doet.",
+          "Verschillende disciplines vragen om verschillende routes. MTB- en enduroritten kunnen ruwe paden of technische afdalingen omvatten; e-MTB-routes moeten rekening houden met accucapaciteit en hoogteverschil; graveltochten hangen af van de kwaliteit van de ondergrond; en racefietsetappes moeten steile hellingen, verkeer en asfaltconditie meewegen. Deel je ervaring, fietsuitrusting en gewenste dagafstand vroegtijdig, zodat de voorgestelde route realistisch kan worden beoordeeld.",
+          "Of je nu één rit tijdens een stedentrip wilt of meerdere dagen Marrakech met het omliggende platteland verbindt, goede planning biedt tijd voor transfers, drinkpauzes, herstel en lokale ontdekkingen. Exacte routes, beschikbaarheid en inbegrepen diensten moeten voor je reisdata worden bevestigd."
+        ],
+        "headline": "Voorbij de stad, een wereld om te ontdekken.",
+        "short": "Laat de Rode Stad achter je voor open platteland, rustige uitlopers en onvergetelijke fietstochten.",
+        "features": [
+          "Vertrekmogelijkheden uit Marrakech",
+          "Landwegen en uitlopers",
+          "Dagritten en langere reizen"
+        ],
+        "seoTitle": "Fietsen in Marrakech: fietstochten en dagritten",
+        "seoDescription": "Vind fietstochten rond Marrakech, van landelijke ritten en Agafay-paden tot meerdaagse avonturen in de Hoge Atlas."
+      },
+      "agafay-desert": {
+        "name": "Agafay-woestijn",
+        "description": "Binnen bereik van Marrakech biedt Agafay een open, rotsachtig landschap dat contrasteert met de groenere valleien van de Atlas. Geselecteerde paden kunnen geschikt zijn voor MTB, e-MTB of gravel, afhankelijk van ondergrond en omstandigheden. Plan zorgvuldig rond hitte, water, blootstelling, routeafstand en geschiktheid van de fiets, en bevestig de route voor vertrek.",
+        "tag": "OPEN HORIZONTEN · ROTSACHTIG TERREIN",
+        "introTitle": "Rotsachtige paden, open horizonten en vier manieren om door Agafay te fietsen.",
+        "overview": [
+          "AAN DE RAND VAN DE STEENWOESTIJN",
+          "Agafay is een rotsachtig, droog landschap op bereikbare afstand van Marrakech, een opvallend contrast met de stadsstraten en groenere bergvalleien. In plaats van uitgestrekte zandduinen staat het gebied bekend om stenige heuvels, droge paden en open uitzichten. De beste fietsroute hangt af van de beschikbare ondergrond, je fietsuitrusting, het seizoen en hoe vertrouwd je bent met fietsen onder onbeschutte omstandigheden.",
+          "Elke discipline vraagt een andere aanpak. MTB-routes vereisen vertrouwen op oneffen, rotsachtige ondergrond; e-MTB-plannen moeten rekening houden met accubereik en opladen; gravelroutes moeten bij de bandbreedte en ondergrond passen; en racefietsen moet op geschikte asfaltwegen gebeuren, rekening houdend met verkeer en hellingen. Deel je rijervaring, uitrusting en gewenste afstand zodat de route realistisch kan worden beoordeeld.",
+          "Of je nu een dagrit wilt of een langere reis die Agafay combineert met het Lalla Takerkoust-meer of de uitlopers van de Atlas, houd bij de planning rekening met hitte, water, transfers en regelmatige pauzes. Exacte routes, toegang, beschikbaarheid en inbegrepen diensten moeten voor je reisdata worden bevestigd."
+        ],
+        "headline": "Waar de heuvels de horizon raken.",
+        "short": "Ontdek de rotsachtige woestijnpaden van Agafay, open horizonten en uitzicht op de Atlas.",
+        "features": [
+          "Rotsachtige woestijnpaden",
+          "Vrij uitzicht op de Atlas",
+          "Dagritten en reizen door meerdere regio’s"
+        ],
+        "seoTitle": "Fietsen in de Agafay-woestijn: tochten vanuit Marrakech",
+        "seoDescription": "Fiets door Agafays rotslandschap bij Marrakech. Verken open paden en uitlopers op MTB, e-bike of gravelbike."
+      },
+      "sahara-desert": {
+        "name": "Sahara en Zuid-Marokko",
+        "description": "Zuid-Marokko voegt weidse horizonten, droge valleien, oasenederzettingen en paden aan de woestijnrand toe aan een fietsreis. Routes kunnen worden ontworpen rond mooie fietservaringen en regionale ontdekkingen, maar afstanden, temperatuur, waterbeschikbaarheid en ondersteuning worden bijzonder belangrijk ver van grotere plaatsen. Een route door meerdere regio’s moet realistische transfertijden en tijd op de fiets bieden.",
+        "tag": "WOESTIJNPADEN · WEIDSE LANDSCHAPPEN",
+        "introTitle": "Woestijnwegen, afgelegen paden en vier manieren om Zuid-Marokko te ontdekken.",
+        "overview": [
+          "WOESTIJNROUTES IN ZUID-MAROKKO",
+          "De toegangspoort tot de Marokkaanse Sahara ligt ver voorbij Marrakech en biedt een heel ander landschap dan de Hoge Atlas: brede droge valleien, palmbossen, plateaus en de grote duinen bij Merzouga. Een fietsreis hier vereist zorgvuldige planning omdat routes, toegangspunten, waterbronnen en ondersteuning ver uit elkaar kunnen liggen. De beste fietsroute hangt af van beschikbare ondergrond, fietsuitrusting, het seizoen en je vertrouwen in onbeschutte omstandigheden.",
+          "Elke discipline vraagt een andere aanpak. MTB-routes vereisen vertrouwen op oneffen, rotsachtige ondergrond; e-MTB-plannen moeten rekening houden met accubereik en opladen; gravelroutes moeten bij de bandbreedte en ondergrond passen; en racefietsen moet op geschikte asfaltwegen gebeuren, rekening houdend met verkeer en hellingen. Deel je rijervaring, uitrusting en gewenste afstand zodat de route realistisch kan worden beoordeeld.",
+          "Of je nu een kortere rit wilt of een langere reis via Merzouga, Erg Chebbi, de Draa-vallei of de uitlopers van de Atlas, houd bij de planning rekening met hitte, water, transfers, bevoorradingspunten en regelmatige pauzes. Exacte routes, toegang, beschikbaarheid en inbegrepen diensten moeten voor je reisdata worden bevestigd."
+        ],
+        "headline": "Een reis naar het verre zuiden.",
+        "short": "Verken afgelegen wegen aan de woestijnrand, weidse valleien en wisselende landschappen van Zuid-Marokko.",
+        "features": [
+          "Paden aan de woestijnrand",
+          "Oases en droge valleien",
+          "Expedities door meerdere regio’s"
+        ],
+        "seoTitle": "Fietstochten naar de Sahara en Zuid-Marokko",
+        "seoDescription": "Verken Zuid-Marokko op de fiets, langs woestijnranden, droge valleien en oases. Ontdek privé-expedities richting de Sahara."
+      },
+      "atlantic-coast": {
+        "name": "Atlantische kust",
+        "description": "De Atlantische kust van Marokko biedt een ander ritme, met zeezicht, kustgemeenschappen en routes door het platteland. De regio kan aantrekkelijk zijn voor racefietsers en gravelfietsers die open wegen en afwisselend landschap zoeken, of reizigers die fietsen met tijd aan zee willen combineren. Houd bij de routekeuze rekening met wind, wegcondities, afstanden en het gewenste tempo van de groep.",
+        "tag": "ZEELUCHT · KUSTROUTES",
+        "introTitle": "Kustlucht, landelijke paden en open wegen – vier manieren om Essaouira te ontdekken.",
+        "overview": [
+          "DE ATLANTISCHE KUST VAN MAROKKO",
+          "Essaouira vormt een bijzondere uitvalsbasis voor een fietsvakantie in Marokko. De Atlantische kust, het omringende platteland en routes richting plaatsen als Sidi Kaouki bieden een alternatief voor het hooggebergte van de Atlas. Afhankelijk van de reis kunnen fietsers geschikte asfaltwegen, stevige paden en geselecteerde trails ontdekken, met een route afgestemd op de landschappen en fietsstijl die zij waarderen.",
+          "Elke discipline vraagt een ander plan. MTB-routes moeten passen bij je technische vaardigheid en de conditie van de trails; e-MTB-reizen vereisen realistische accu- en laadplannen; gravelroutes vereisen geschikte banden en zorgvuldige beoordeling van losse of zanderige delen; en racefietsen moet rekening houden met wind, verkeer, wegdek en hoogteverschil. De beste route past bij de fietser en de omstandigheden, in plaats van een vooraf gekozen vaste afstand.",
+          "Een korte kustrit past in een stedentrip, terwijl een langere route meer platteland kan verkennen of geselecteerde fietsgebieden met Marrakech verbinden. Bevestig toegang, dagafstanden, weer, ondersteuning, accommodatie en transfers voordat de reis definitief wordt."
+        ],
+        "headline": "Een ander ritme, aan de oceaan.",
+        "short": "Ontdek kustgemeenschappen, open platteland en rustigere fietsroutes bij de Atlantische Oceaan.",
+        "features": [
+          "Essaouira en kustdorpen",
+          "Open wegen en landelijke paden",
+          "Zeelucht en reizen in een rustiger tempo"
+        ],
+        "seoTitle": "Fietsen langs de Atlantische kust: Essaouira",
+        "seoDescription": "Ontdek kustwegen, argangebieden en landpaden bij Essaouira en de Atlantische kust. Verken begeleide racefiets- en graveltochten."
+      }
+    }
+  },
+  "no": {
+    "ui": {
+      "indexTitle": "Sykkeldestinasjoner i Marokko",
+      "indexDescription": "Utforsk fjelldalene i Høye Atlas, det ville Anti-Atlas, ørkenlandskapene i sør og de rolige veiene langs Marokkos atlanterhavskyst.",
+      "regions": "Regioner",
+      "regionCount": "{n} ulike destinasjoner",
+      "landscapes": "Landskap",
+      "landscapeValue": "Atlas, ørken og kyst",
+      "rideOptions": "Sykkelmuligheter",
+      "rideValue": "MTB, el-MTB, gravel og landevei",
+      "eyebrow": "Private sykkeleventyr",
+      "explore": "Utforsk destinasjoner",
+      "plan": "Planlegg reisen",
+      "indexHeading": "Ett land. Mange måter å utforske det på.",
+      "indexLead": "Landskapet endrer seg dramatisk fra Høye Atlas til Sør-Marokko og Atlanterhavet. Hver region byr på egen karakter, terreng og sykkeltempo.",
+      "indexP1": "Rundt Marrakech gir fjellfoten og Agafay lett tilgjengelige utgangspunkt for kortere sykkelturer. Imlil og Toubkal byr på høyfjellsdaler, tradisjonelle amazighlandsbyer og mer krevende stier. Lenger sør byr Anti-Atlas og Sahara på avsides spor, tørre daler og slående steinlandskap.",
+      "indexP2": "For en annen opplevelse forbinder atlanterhavskysten kystsamfunn og bygdeveier. Velg etter sykkelstil, ønsket distanse og tilgjengelig tid. Vårt lokale team kan kombinere regioner i en privat reiseplan.",
+      "indexImageAlt": "Syklister gjennom en røff dal i Høye Atlas",
+      "indexCaption": "Fjellene og dalene rundt Imlil og Toubkal",
+      "marrakechLink": "Turer fra Marrakech",
+      "atlasLink": "Turer i Høye Atlas",
+      "contrasts": "Et land med kontraster",
+      "eight": "Åtte fantastiske steder å sykle.",
+      "indexGridDescription": "Velg landskap og oppdag sykkelturene og lokale opplevelsene som gjør det spesielt.",
+      "localKnowledge": "Utforsk med lokalkunnskap",
+      "approachHeading": "Velg riktig region for turen.",
+      "approachText": "Sesong, høyde, underlag og transporttid former en sykkeltur. Diskuter datoer, dagsdistanser og tekniske ferdigheter med teamet før du velger rute. Vi kan hjelpe med å sammenligne destinasjoner, planlegge realistiske etapper og finne overnatting og støtte som passer gruppen.",
+      "allTours": "Se alle sykkelturene våre",
+      "approachImageAlt": "Syklister med utsikt over Atlasfjellene",
+      "designed": "Tilpasset gruppen din",
+      "endTitle": "Marokko, på din måte.",
+      "endText": "Del datoer, sykkelstil og landskapene du drømmer om å utforske. Vårt lokale team hjelper deg å planlegge en privat sykkelferie.",
+      "privateJourney": "Planlegg en privat reise",
+      "whatsapp": "Spør oss på WhatsApp",
+      "exploreDestination": "Utforsk destinasjonen",
+      "landscape": "Landskap",
+      "ridingExperience": "Sykkelopplevelse",
+      "regionalFocus": "Regionale høydepunkter",
+      "cyclingMorocco": "Sykling i Marokko",
+      "journeys": "Oppdag reisene",
+      "chooseRide": "Velg turen din",
+      "planRegion": "Planlegg en tur i denne regionen",
+      "regionImageAlt": "Sykkellandskap i denne regionen",
+      "nextAdventure": "Ditt neste eventyr",
+      "regionJourneys": "Turer: {name}",
+      "regionJourneysDescription": "Et utvalg eksisterende turer som starter i eller inkluderer denne regionen. Nøyaktig rute og tjenester bekreftes med guiden.",
+      "custom": "Lag en skreddersydd rute",
+      "chooseStyle": "Velg sykkelstil",
+      "findRide": "Finn en tur som passer deg.",
+      "stylesIntro": "Utforsk disiplinene våre, eller spør om en tur tilpasset destinasjonen.",
+      "inquire": "Spør om {style}",
+      "goodToKnow": "Godt å vite",
+      "planningTitle": "Omhyggelig planlegging. En bedre tur.",
+      "discussRoute": "Diskuter ruten",
+      "planningImageAlt": "Bilder fra sykkelreiser i regionen",
+      "moreMorocco": "Oppdag mer av Marokko",
+      "moreDestinations": "Utforsk andre destinasjoner.",
+      "allDestinations": "Alle destinasjoner",
+      "mtbDescription": "Naturlige singletrack-stier, røffe spor og spennende utforkjøringer i Atlas.",
+      "emtbDescription": "Mer fjell, mer frihet med elektrisk assistanse.",
+      "gravelDescription": "Rolige veier, avsides spor og enestående åpne landskap.",
+      "roadDescription": "Ikoniske fjellpass og skjønnheten i åpne veier.",
+      "relatedCollections": "Utforsk beslektede sykkelkolleksjoner",
+      "seoTitle": "Hvor sykle i Marokko? Sykkeldestinasjoner",
+      "seoDescription": "Utforsk Marokkos sykkelregioner fra Atlasfjellene og Imlil til Agafay, Sahara, Anti-Atlas og atlanterhavskysten. Finn ditt ideelle terreng.",
+      "detailSeoTitle": "Sykling: {name}",
+      "endRegionText": "Del datoer, sykkelstil og landskapene du drømmer om å utforske. Vårt lokale team hjelper deg å planlegge en privat sykkelferie i denne regionen: {name}."
+    },
+    "destinations": {
+      "atlas-mountains": {
+        "name": "Atlasfjellene",
+        "description": "Høye Atlas er en av Marokkos mest givende regioner å utforske på sykkel. Fjellspor, bratte daler, landsbyveier og høytliggende utsiktspunkter gir variert terreng for MTB, el-terrengsykkel, gravel og landeveissykling. Den rette ruten avhenger av høyde, sesong, dagsdistanse og gruppens sykkelerfaring, så sett av rom for å tilpasse planen til forholdene.",
+        "tag": "HØYE FJELLPASS · FJELLSTIER",
+        "introTitle": "En fjellreise formet av stier, landsbyer og vid utsikt.",
+        "overview": [
+          "SYKLE I HØYE ATLAS",
+          "Atlasfjellene gir et variert landskap for sykkelferie i Marokko. Fjellspor krysser bratte lier, veiene stiger mot høye pass, og rutene går gjennom daler der åkrer og landsbyer følger terrenget. På sykkel får du tid til å oppleve de skiftende landskapene gradvis, med utsiktspauser og lokale oppdagelser underveis.",
+          "Ingen enkelt rute passer alle syklister. Terrengsyklister foretrekker kanskje tekniske stier og utforkjøringer; el-terrengsyklister kan ønske assistanse i lange stigninger; gravelsyklister kan sette pris på stille spor og bygdeveier; og landeveissyklister kan være tiltrukket av lange stigninger og fjellpass. Den beste planen tar hensyn til erfaring, tilgjengelig tid, sesongforhold og hvor mye du vil sykle hver dag.",
+          "Transport, høyde, underlag, støtte og overnatting påvirker utformingen av en flerdagersreise. Del prioriteringene dine før du bekrefter reiseplanen, slik at praktiske detaljer kan vurderes sammen med opplevelsen du ønsker i fjellet."
+        ],
+        "headline": "Over dalene, langt fra det hverdagslige.",
+        "short": "Utforsk fantastiske høye fjellpass, terrasserte daler og fjellstier i Høye Atlas.",
+        "features": [
+          "Høye fjellpass",
+          "Landsbystier og dalveier",
+          "Variert sykkelterreng"
+        ],
+        "seoTitle": "Sykling i Atlasfjellene: MTB, el-MTB, gravel og landevei",
+        "seoDescription": "Utforsk Marokkos Høye Atlas på sykkel, fra landsbystier til høye pass og fjellveier. Oppdag lokale guidede sykkelturer."
+      },
+      "imlil-toubkal": {
+        "name": "Imlil og Toubkal",
+        "description": "Utforsk Høye Atlas rundt Imlil og foten av Toubkal, der terrasserte daler, fjellandsbyer og bratte lier former turen. Sammenlign egnede MTB-, el-MTB-, gravel- og landeveisalternativer, og tilpass ruten til gruppen, sesongen og sykkelerfaringen.",
+        "tag": "HØYE ATLAS · LANDSBY- OG FJELLTURER",
+        "introTitle": "Fra landsbyen Imlil til foten av Toubkal: Oppdag Atlas på sykkel.",
+        "overview": [
+          "SYKLE I IMLIL OG TOUBKAL",
+          "Imlil og foten av Toubkal ligger blant terrasserte åkrer, tradisjonelle bosetninger og bratte lier i Høye Atlas. Landskapet endres raskt med høyden, fra dyrkede dalers veier til krevende fjellspor. Området kan være utgangspunkt for ulike sykkelopplevelser, fra tekniske terrengstier og elektrisk assisterte stigninger til gravelturer og landeveisturer på egnede asfalterte veier. Det beste valget avhenger av rute, sesong og hvilken sykling du liker.",
+          "En god reiseplan begynner med en ærlig samtale om form, sykkelteknikk, sykkeltype, dagsdistanse og tilgjengelig tid. MTB- og enduroruter kan innebære røft eller teknisk underlag; el-MTB-planer må ta hensyn til batteribruk; gravelturer avhenger av sporenes tilstand; og landeveisetapper bør ta hensyn til høydeforskjeller, trafikk og asfaltens tilstand. Sjekk av disse detaljene gjør planen praktisk gjennomførbar for gruppen.",
+          "Du kan starte med en kort lokal tur eller diskutere en lengre reise som forbinder utvalgte daler og sykkelområder. Tid til transport, restitusjon, landsbybesøk og skiftende fjellforhold bør bygges inn i planen, ikke legges til i siste liten."
+        ],
+        "headline": "Fjellene vi kaller hjem.",
+        "short": "Oppdag terrasserte åkrer, flotte landsbystier og bratte fjellandskap rundt Imlil og Toubkal.",
+        "features": [
+          "Landsbyen Imlil og fjellfoten",
+          "Dalspor og fjellstier",
+          "Lokalkunnskap i Høye Atlas"
+        ],
+        "seoTitle": "Sykling i Imlil og Toubkal: stier i Høye Atlas",
+        "seoDescription": "Oppdag sykling rundt Imlil og Toubkal, med tradisjonelle landsbyer, terrasserte daler, steinete spor og fjellstier i Høye Atlas."
+      },
+      "toubkal": {
+        "name": "Toubkal-regionen",
+        "description": "Rundt Toubkal stiger landskapet raskt fra dyrkede daler til røft høyfjellsterreng. Sykkelruter bør planlegges med nøye hensyn til høyde, vær, underlag og tilgjengelig tid. Regionen kan bli en minneverdig del av en guidet MTB- eller el-MTB-reise når planen passer sesongen og deltakerne.",
+        "tag": "DRAMATISKE FJELLTOPPER · HØYE ATLAS",
+        "introTitle": "En ikonisk fjellregion. Fire måter å utforske den på sykkel.",
+        "overview": [
+          "SYKLE I TOUBKAL-REGIONEN",
+          "Toubkal ligger i et imponerende fjellandskap med terrasserte åkrer, tradisjonelle bosetninger og bratte lier i Høye Atlas. Området kan være utgangspunkt for ulike sykkelopplevelser, fra tekniske terrengstier og elektrisk assisterte stigninger til gravelturer og landeveisturer på egnede asfalterte veier. Det beste valget avhenger av rute, sesong og hvilken sykling du liker.",
+          "En god reiseplan begynner med en ærlig samtale om form, sykkelteknikk, sykkeltype, dagsdistanse og tilgjengelig tid. MTB- og enduroruter kan innebære røft eller teknisk underlag; el-MTB-planer må ta hensyn til batteribruk; gravelturer avhenger av sporenes tilstand; og landeveisetapper bør ta hensyn til høydeforskjeller, trafikk og asfaltens tilstand. Sjekk av disse detaljene gjør planen praktisk gjennomførbar for gruppen.",
+          "Du kan starte med en kort lokal tur eller diskutere en lengre reise som forbinder utvalgte daler og sykkelområder. Tid til transport, restitusjon, landsbybesøk og skiftende fjellforhold bør bygges inn i planen, ikke legges til i siste liten."
+        ],
+        "headline": "En tur under dramatiske fjelltopper.",
+        "short": "Opplev de imponerende fjellandskapene og landsbyrutene i Toubkal-regionen.",
+        "features": [
+          "Foten av Toubkal",
+          "Røft fjellandskap",
+          "Ruteplanlegging med hensyn til høyden"
+        ],
+        "seoTitle": "Sykling ved Toubkal i Marokkos Høye Atlas",
+        "seoDescription": "Oppdag sykkelopplevelser ved foten av Toubkal, med fjellandsbyer, røffe daler og ruter tilpasset dine sykkelferdigheter."
+      },
+      "anti-atlas": {
+        "name": "Anti-Atlas",
+        "description": "Anti-Atlas tilfører en marokkansk sykkelferie et annet preg, med bratte fjellformasjoner, tørre daler, avsides bosetninger og rolige veier. Det kan passe syklister som ønsker en tur vekk fra de travlere fjellområdene, særlig på gravel- og landeveisruter. Avstander mellom tjenester, temperatur, vann og logistikk for støtte må vurderes ved planlegging av hver etappe.",
+        "tag": "STEINETE ÅSER · ROLIGE RUTER",
+        "introTitle": "Granittåser, rolige ruter og fire måter å utforske på sykkel.",
+        "overview": [
+          "SYKLE I SØR-MAROKKO",
+          "Anti-Atlas gir en annen opplevelse enn Marokkos høyere fjellområder. Rundt Tafraoute og i landskapet omkring kan syklister møte bratte åser, markante fjellformasjoner, tørre daler og små bosetninger forbundet med bygdeveier og spor. Regionen kan passe flere sykkelstiler, men riktig rute avhenger av om du foretrekker teknisk terrengsykling, elektrisk assistanse, gravel eller lengre dager på asfalt.",
+          "Planleggingen bør starte med erfaring, sykkelutstyr, reisedatoer og ønsket dagsdistanse. MTB-ruter kan innebære røft eller steinete terreng; el-MTB-planer må ta hensyn til batterirekkevidde og eksponerte forhold; gravelturer avhenger av underlag og navigasjon; og landeveisetapper bør ta hensyn til høydeforskjeller, trafikk og veiforhold. Vann, temperatur og realistiske distanser er viktige i alle tilfeller.",
+          "Du kan spørre om en kort tur rundt Tafraoute eller en lengre reise som forbinder utvalgte områder i Sør-Marokko. Transport, overnatting, restitusjonstid og lokale ruteforhold bør avklares før den endelige reiseplanen avtales."
+        ],
+        "headline": "Ville landskap. Roligere veier.",
+        "short": "Sykle gjennom steinete åser, tørre daler og det fantastiske landskapet i Marokkos Anti-Atlas.",
+        "features": [
+          "Steinete åser og daler",
+          "Rolige veier og avsides spor",
+          "Tafraoute og landskap i sør"
+        ],
+        "seoTitle": "Sykkelturer i Anti-Atlas og Sør-Marokko",
+        "seoDescription": "Utforsk Anti-Atlas på MTB, gravel eller landeveissykkel. Oppdag steinlandskap, stille veier og avsides landsbyer på private turer."
+      },
+      "marrakech": {
+        "name": "Marrakech og landsbygda",
+        "description": "Marrakech er et praktisk utgangspunkt for korte guidede turer og lengre reiser på landsbygda rundt byen. Fra byen kan en sykkelrute gå mot bygdeveier, fjellfoten og nærliggende daler, eller forbinde andre regioner i Marokko. Ta hensyn til transporttid, tid på dagen, trafikk, sykkeltype og hvor mye tid du ønsker på sykkelen.",
+        "tag": "DEN RØDE BYEN · TURER UTENFOR BYEN",
+        "introTitle": "Bykultur, åpne landskap og fire måter å utforske på sykkel.",
+        "overview": [
+          "START I DEN RØDE BYEN",
+          "Marrakech gir et praktisk utgangspunkt for sykkelferie, fra en kort tur på landsbygda til en lengre reise inn i Atlasfjellene eller mot Atlanterhavet. Å forlate den travle byen gir et nytt tempo, med bygdeveier, åpne fjellområder, landsbyer og landskap i utkanten av ørkenen avhengig av valgt rute. Sykling lar deg oppleve landskapet utenfor de viktigste severdighetene og bygge reisen rundt den sykkelstilen du liker.",
+          "Ulike disipliner krever ulike ruter. MTB- og enduroturer kan innebære røffe spor eller tekniske utforkjøringer; el-MTB-turer må ta hensyn til batterikapasitet og høydemeter; gravelturer avhenger av underlagets kvalitet; og landeveisetapper bør gjenspeile stigning, trafikk og asfaltforhold. Del erfaring, sykkelutstyr og ønsket dagsdistanse tidlig, slik at den foreslåtte ruten kan vurderes realistisk.",
+          "Enten du ønsker én tur under et byopphold eller flere dager mellom Marrakech og landsbygda, bør god planlegging gi tid til transport, drikkepauser, restitusjon og lokale oppdagelser. Nøyaktige ruter, tilgjengelighet og inkluderte tjenester må bekreftes for reisedatoene dine."
+        ],
+        "headline": "Utenfor byen venter en verden å oppdage.",
+        "short": "Forlat den røde byen for åpent landskap, rolige områder ved fjellfoten og minneverdige sykkelturer.",
+        "features": [
+          "Startmuligheter fra Marrakech",
+          "Bygdeveier og fjellfot",
+          "Dagsturer og lengre reiser"
+        ],
+        "seoTitle": "Sykling i Marrakech: sykkelturer og dagsturer",
+        "seoDescription": "Finn turer nær Marrakech, fra sykling på landsbygda og Agafay-spor til flerdagerseventyr i Høye Atlas."
+      },
+      "agafay-desert": {
+        "name": "Agafay-ørkenen",
+        "description": "Innen rekkevidde fra Marrakech byr Agafay på et åpent, steinete landskap i kontrast til Atlasfjellenes grønnere daler. Utvalgte spor kan passe MTB, el-MTB eller gravel, avhengig av underlag og forhold. Planlegg nøye med hensyn til varme, vann, eksponering, distanse og sykkelens egnethet, og bekreft ruten før avreise.",
+        "tag": "ÅPNE HORISONTER · STEINETE TERRENG",
+        "introTitle": "Steinete spor, åpne horisonter og fire måter å sykle i Agafay.",
+        "overview": [
+          "I UTKANTEN AV STEINØRKENEN",
+          "Agafay er et steinete, tørt landskap innen rekkevidde fra Marrakech og gir en sterk kontrast til bygater og grønnere fjelldaler. I stedet for store sanddyner er området kjent for steinete åser, tørre spor og åpen utsikt. Den beste sykkelruten avhenger av tilgjengelig underlag, sykkelutstyr, årstid og hvor komfortabel du er med å sykle i eksponerte forhold.",
+          "Hver disiplin trenger en egen tilnærming. MTB-ruter krever sikkerhet på ujevnt, steinete underlag; el-MTB-planer må ta hensyn til batterirekkevidde og lading; gravelruter må passe dekkbredde og underlag; og landeveissykling bør skje på egnede asfalterte veier med hensyn til trafikk og stigninger. Del erfaring, utstyr og ønsket distanse slik at ruten kan vurderes realistisk.",
+          "Enten du ønsker en dagstur eller en lengre reise som kombinerer Agafay med Lalla Takerkoust-sjøen eller foten av Atlasfjellene, bør planleggingen ta hensyn til varme, vann, transport og regelmessige pauser. Nøyaktige ruter, tilgang, tilgjengelighet og inkluderte tjenester bør bekreftes for reisedatoene."
+        ],
+        "headline": "Der åsene møter horisonten.",
+        "short": "Oppdag Agafays steinete ørkenspor, åpne horisonter og utsikten mot Atlas.",
+        "features": [
+          "Steinete ørkenspor",
+          "Åpen utsikt mot Atlas",
+          "Dagsturer og reiser i flere regioner"
+        ],
+        "seoTitle": "Sykling i Agafay-ørkenen: turer fra Marrakech",
+        "seoDescription": "Sykle gjennom Agafays steinete landskap nær Marrakech. Utforsk åpne spor og fjellfoten med MTB, elsykkel eller gravel."
+      },
+      "sahara-desert": {
+        "name": "Sahara og Sør-Marokko",
+        "description": "Sør-Marokko tilfører sykkelreisen vide horisonter, tørre daler, oasesamfunn og spor i utkanten av ørkenen. Ruter kan utformes rundt naturopplevelser og regionale oppdagelser, men avstander, temperatur, vanntilgang og støtte blir spesielt viktig langt fra større byer. En reise gjennom flere regioner bør gi realistisk tid til transport og sykling.",
+        "tag": "ØRKENSPOR · VIDE LANDSKAP",
+        "introTitle": "Ørkenveier, avsides spor og fire måter å utforske Sør-Marokko.",
+        "overview": [
+          "ØRKENRUTER I SØR-MAROKKO",
+          "Porten til Marokkos Sahara ligger langt forbi Marrakech og byr på et svært annerledes landskap enn Høye Atlas: brede tørre daler, palmelunder, platåer og store sanddyner nær Merzouga. En sykkeltur her krever nøye planlegging fordi ruter, tilgang, vannkilder og støtte kan ligge langt fra hverandre. Den beste ruten avhenger av tilgjengelig underlag, sykkelutstyr, årstid og hvor komfortabel du er med å sykle i eksponerte forhold.",
+          "Hver disiplin trenger en egen tilnærming. MTB-ruter krever sikkerhet på ujevnt, steinete underlag; el-MTB-planer må ta hensyn til batterirekkevidde og lading; gravelruter må passe dekkbredde og underlag; og landeveissykling bør skje på egnede asfalterte veier med hensyn til trafikk og stigninger. Del erfaring, utstyr og ønsket distanse slik at ruten kan vurderes realistisk.",
+          "Enten du ønsker en kortere tur eller en lengre reise mellom Merzouga, Erg Chebbi, Draa-dalen eller foten av Atlasfjellene, bør planleggingen ta hensyn til varme, vann, transport, forsyningspunkter og regelmessige pauser. Nøyaktige ruter, tilgang, tilgjengelighet og inkluderte tjenester bør bekreftes for reisedatoene."
+        ],
+        "headline": "En reise til det store sør.",
+        "short": "Utforsk avsides veier i utkanten av ørkenen, vide daler og Sør-Marokkos skiftende landskap.",
+        "features": [
+          "Spor i utkanten av ørkenen",
+          "Oaser og tørre daler",
+          "Ekspedisjoner i flere regioner"
+        ],
+        "seoTitle": "Sykkelturer mot Sahara og Sør-Marokko",
+        "seoDescription": "Utforsk Sør-Marokko på sykkel, langs ørkenkanter, tørre daler og oaselandskap. Oppdag private ekspedisjoner mot Sahara."
+      },
+      "atlantic-coast": {
+        "name": "Atlanterhavskysten",
+        "description": "Marokkos atlanterhavskyst byr på et annet tempo, med havutsikt, kystsamfunn og ruter gjennom landsbygda. Den kan passe landeveis- og gravelsyklister som søker åpne veier og skiftende landskap, eller reisende som ønsker å kombinere sykling med tid ved havet. Rutevalget bør ta hensyn til vind, veiforhold, distanser og ønsket tempo for gruppen.",
+        "tag": "HAVLUFT · KYSTSYKLING",
+        "introTitle": "Kystluft, landlige spor og åpne veier – fire måter å utforske Essaouira.",
+        "overview": [
+          "MAROKKOS ATLANTERHAVSKYST",
+          "Essaouira er et særpreget utgangspunkt for sykkelferie i Marokko. Atlanterhavsmiljøet, landsbygda rundt og rutene mot steder som Sidi Kaouki gir et alternativ til Atlasfjellenes høyfjellsterreng. Avhengig av reisen kan syklister utforske egnede asfalterte veier, faste spor og utvalgte stier, med en reiseplan tilpasset landskapet og sykkelstilen de liker.",
+          "Hver disiplin krever en egen plan. MTB-rutene bør passe tekniske ferdigheter og stienes tilstand; el-MTB-reiser trenger realistiske batteri- og ladeplaner; gravelruter krever egnede dekk og nøye vurdering av løse eller sandete partier; og landeveissykling bør ta hensyn til vind, trafikk, veidekke og høydemeter. Den beste ruten passer syklisten og forholdene fremfor en fast distanse valgt på forhånd.",
+          "En kort kysttur kan passe inn i en byferie, mens en lengre reise kan utforske mer av landsbygda eller forbinde utvalgte sykkelområder med Marrakech. Bekreft rutetilgang, daglige distanser, værhensyn, støtte, overnatting og transport før reisen ferdigstilles."
+        ],
+        "headline": "Et annet tempo, ved havet.",
+        "short": "Oppdag kystsamfunn, åpent landskap og roligere sykkelruter ved Atlanterhavet.",
+        "features": [
+          "Essaouira og kystlandsbyer",
+          "Åpne veier og landlige spor",
+          "Havluft og roligere reiser"
+        ],
+        "seoTitle": "Sykling langs atlanterhavskysten: Essaouira",
+        "seoDescription": "Oppdag kystveier, arganlandskap og landlige spor nær Essaouira. Utforsk guidede landeveis- og gravelturer ved Atlanterhavet."
+      }
+    }
+  },
+  "da": {
+    "ui": {
+      "indexTitle": "Cykeldestinationer i Marokko",
+      "indexDescription": "Udforsk bjergdalene i Høje Atlas, det vilde Anti-Atlas, ørkenlandskaberne i syd og de stille veje langs Marokkos atlanterhavskyst.",
+      "regions": "Regioner",
+      "regionCount": "{n} forskellige destinationer",
+      "landscapes": "Landskaber",
+      "landscapeValue": "Atlas, ørken og kyst",
+      "rideOptions": "Cykelmuligheder",
+      "rideValue": "MTB, el-MTB, gravel og landevej",
+      "eyebrow": "Private cykeleventyr",
+      "explore": "Udforsk destinationer",
+      "plan": "Planlæg din rejse",
+      "indexHeading": "Ét land. Mange måder at udforske det på.",
+      "indexLead": "Landskabet ændrer sig dramatisk fra Høje Atlas til det sydlige Marokko og Atlanterhavet. Hver region byder på sin egen karakter, terræn og cykelrytme.",
+      "indexP1": "Omkring Marrakech giver bjergudløberne og Agafay lettilgængelige udgangspunkter for kortere cykelture. Imlil og Toubkal byder på højfjeldsdale, traditionelle amazighlandsbyer og mere krævende stier. Længere mod syd byder Anti-Atlas og Sahara på afsides spor, tørre dale og imponerende klippelandskaber.",
+      "indexP2": "For et andet perspektiv forbinder atlanterhavskysten kystsamfund og landveje. Vælg efter din cykelstil, ønskede distancer og tilgængelige tid. Vores lokale team kan kombinere regioner i en privat rejseplan.",
+      "indexImageAlt": "Cyklister gennem en barsk dal i Høje Atlas",
+      "indexCaption": "Bjergene og dalene omkring Imlil og Toubkal",
+      "marrakechLink": "Ture fra Marrakech",
+      "atlasLink": "Ture i Høje Atlas",
+      "contrasts": "Et land med kontraster",
+      "eight": "Otte enestående steder at cykle.",
+      "indexGridDescription": "Vælg et landskab, og oplev cykelturene og lokale oplevelser, der gør det særligt.",
+      "localKnowledge": "Udforsk med lokalkendskab",
+      "approachHeading": "Vælg den rette region til din tur.",
+      "approachText": "Årstid, højde, underlag og transfertider former en cykeltur. Drøft datoer, daglige distancer og tekniske færdigheder med vores team, inden du vælger rute. Vi hjælper med at sammenligne destinationer, planlægge realistiske etaper og finde indkvartering og støtte til din gruppe.",
+      "allTours": "Oplev alle vores cykelture",
+      "approachImageAlt": "Cyklister med udsigt over Atlasbjergene",
+      "designed": "Skabt til din gruppe",
+      "endTitle": "Marokko, på din måde.",
+      "endText": "Del datoer, cykelstil og de landskaber, du drømmer om at udforske. Vores lokale team hjælper dig med at planlægge en privat cykelferie.",
+      "privateJourney": "Planlæg en privat rejse",
+      "whatsapp": "Spørg os på WhatsApp",
+      "exploreDestination": "Udforsk destinationen",
+      "landscape": "Landskab",
+      "ridingExperience": "Cykeloplevelse",
+      "regionalFocus": "Regionale højdepunkter",
+      "cyclingMorocco": "Cykling i Marokko",
+      "journeys": "Oplev rejserne",
+      "chooseRide": "Vælg din tur",
+      "planRegion": "Planlæg en tur i denne region",
+      "regionImageAlt": "Cykellandskaber i denne region",
+      "nextAdventure": "Dit næste eventyr",
+      "regionJourneys": "Ture: {name}",
+      "regionJourneysDescription": "Et udvalg af eksisterende ture, der starter i eller omfatter denne region. Nøjagtig rute og ydelser bekræftes med din guide.",
+      "custom": "Lav en skræddersyet rute",
+      "chooseStyle": "Vælg cykelstil",
+      "findRide": "Find en tur, der passer til dig.",
+      "stylesIntro": "Udforsk vores discipliner, eller spørg om en tur tilpasset destinationen.",
+      "inquire": "Spørg om {style}",
+      "goodToKnow": "Godt at vide",
+      "planningTitle": "Omhyggelig planlægning. En bedre tur.",
+      "discussRoute": "Drøft din rute",
+      "planningImageAlt": "Billeder fra cykelrejser i regionen",
+      "moreMorocco": "Oplev mere af Marokko",
+      "moreDestinations": "Udforsk andre destinationer.",
+      "allDestinations": "Alle destinationer",
+      "mtbDescription": "Naturlige singletracks, barske spor og spændende nedkørsler i Atlas.",
+      "emtbDescription": "Flere bjerge, mere frihed med elektrisk assistance.",
+      "gravelDescription": "Stille veje, afsides spor og enestående åbne landskaber.",
+      "roadDescription": "Ikoniske bjergpas og skønheden ved åbne veje.",
+      "relatedCollections": "Udforsk relaterede cykelkollektioner",
+      "seoTitle": "Hvor kan man cykle i Marokko? Cykeldestinationer",
+      "seoDescription": "Udforsk Marokkos cykelregioner fra Atlasbjergene og Imlil til Agafay, Sahara, Anti-Atlas og atlanterhavskysten. Find dit ideelle terræn.",
+      "detailSeoTitle": "Cykling: {name}",
+      "endRegionText": "Del datoer, cykelstil og landskaberne, du drømmer om at udforske. Vores lokale team hjælper dig med at planlægge en privat cykelferie i denne region: {name}."
+    },
+    "destinations": {
+      "atlas-mountains": {
+        "name": "Atlasbjergene",
+        "description": "Høje Atlas er et af Marokkos mest givende områder at udforske på cykel. Bjergspor, barske dale, landsbyveje og højtliggende udsigtspunkter giver varieret terræn til MTB, el-MTB, gravel og landevejscykling. Den rette rute afhænger af højden, årstiden, dagsdistancen og gruppens cykelerfaring, så giv plads til at tilpasse planen efter forholdene.",
+        "tag": "HØJE BJERGPAS · BJERGSTIER",
+        "introTitle": "En bjergrejse formet af stier, landsbyer og vidtstrakte udsigter.",
+        "overview": [
+          "CYKL I HØJE ATLAS",
+          "Atlasbjergene danner en varieret ramme om en cykelferie i Marokko. Bjergspor krydser barske skråninger, veje stiger mod høje pas, og ruter fører gennem dale, hvor marker og landsbyer følger terrænets form. På cykel får du tid til gradvist at opleve de skiftende landskaber med udsigtspauser og lokale opdagelser undervejs.",
+          "Ingen enkelt rute passer til alle cyklister. Mountainbikere foretrækker måske tekniske stier og nedkørsler; el-MTB-ryttere ønsker måske hjælp på længere stigninger; gravelryttere nyder rolige spor og landeveje; og landevejsryttere tiltrækkes måske af lange stigninger og bjergpas. Den bedste plan tager højde for erfaring, tilgængelig tid, sæsonforhold og hvor meget du ønsker at cykle hver dag.",
+          "Transfers, højde, underlag, støtte og indkvartering påvirker alle udformningen af en flerdagesrejse. Del dine prioriteter, før ruten bekræftes, så de praktiske detaljer kan overvejes sammen med den bjergoplevelse, du søger."
+        ],
+        "headline": "Over dalene, langt fra det sædvanlige.",
+        "short": "Oplev enestående høje bjergpas, terrassedale og bjergstier i Høje Atlas.",
+        "features": [
+          "Høje bjergpas",
+          "Landsbystier og dalveje",
+          "Varieret cykelterræn"
+        ],
+        "seoTitle": "Cykling i Atlasbjergene: MTB, el-MTB, gravel og landevej",
+        "seoDescription": "Udforsk Marokkos Høje Atlas på cykel, fra landsbystier til høje bjergpas og bjergveje. Oplev lokale guidede cykelture."
+      },
+      "imlil-toubkal": {
+        "name": "Imlil og Toubkal",
+        "description": "Udforsk Høje Atlas omkring Imlil og Toubkals udløbere, hvor terrassedale, bjerglandsbyer og barske skråninger former turen. Sammenlign egnede MTB-, el-MTB-, gravel- og landevejsmuligheder, og tilpas ruten til gruppen, sæsonen og cykelerfaringen.",
+        "tag": "HØJE ATLAS · LANDSBY- OG BJERGTURE",
+        "introTitle": "Fra landsbyen Imlil til Toubkals udløbere: Oplev Atlas på cykel.",
+        "overview": [
+          "CYKL I IMLIL OG TOUBKAL",
+          "Imlil og Toubkals udløbere ligger blandt terrassemarker, traditionelle bebyggelser og stejle skråninger i Høje Atlas. Landskabet ændrer sig hurtigt med højden, fra veje i dyrkede dale til barske bjergspor. Området kan være udgangspunkt for forskellige cykeloplevelser, fra tekniske MTB-stier og elektrisk assisterede stigninger til gravelture og landevejsture på egnede asfalterede veje. Det bedste valg afhænger af ruten, sæsonen og den form for cykling, du kan lide.",
+          "En god rejseplan starter med en ærlig samtale om form, cykelteknik, cykeltype, dagsdistance og tilgængelig tid. MTB- og enduroruter kan have ujævnt eller teknisk underlag; el-MTB-planer skal tage højde for batteriforbrug; gravelrejser afhænger af sporenes tilstand; og landevejsetaper bør tage højde for højdeforskelle, trafik og asfaltens tilstand. Ved at tjekke disse detaljer bliver planen realistisk for gruppen.",
+          "Du kan begynde med en kort lokal tur eller drøfte en længere rejse, der forbinder udvalgte dale og cykelområder. Tid til transfers, restitution, stop i landsbyer og skiftende bjergforhold bør indgå i planen frem for at blive tilføjet i sidste øjeblik."
+        ],
+        "headline": "Bjergene, vi kalder vores hjem.",
+        "short": "Oplev terrassemarker, fantastiske landsbystier og de barske udløbere omkring Imlil og Toubkal.",
+        "features": [
+          "Landsbyen Imlil og udløberne",
+          "Dalspor og bjergstier",
+          "Lokalkendskab i Høje Atlas"
+        ],
+        "seoTitle": "Cykling i Imlil og Toubkal: stier i Høje Atlas",
+        "seoDescription": "Oplev cykling omkring Imlil og Toubkal med traditionelle landsbyer, terrassedale, stenede spor og bjergstier i Høje Atlas."
+      },
+      "toubkal": {
+        "name": "Toubkal-regionen",
+        "description": "Omkring Toubkal stiger landskabet hurtigt fra dyrkede dale til barskt højfjeldsterræn. Cykelruter bør planlægges med omhyggelig hensyntagen til højde, vejr, sporforhold og tilgængelig tid. Regionen kan blive en mindeværdig del af en guidet MTB- eller el-MTB-rejse, når cykelplanen passer til sæsonen og deltagerne.",
+        "tag": "DRAMATISKE BJERGTOPPE · HØJE ATLAS",
+        "introTitle": "En ikonisk bjergregion. Fire måder at udforske den på cykel.",
+        "overview": [
+          "CYKL I TOUBKAL-REGIONEN",
+          "Toubkal ligger i et imponerende bjerglandskab med terrassemarker, traditionelle bebyggelser og barske skråninger i Høje Atlas. Området kan være udgangspunkt for forskellige cykeloplevelser, fra tekniske MTB-stier og elektrisk assisterede stigninger til gravelture og landevejsture på egnede asfalterede veje. Det bedste valg afhænger af ruten, sæsonen og den form for cykling, du kan lide.",
+          "En god rejseplan starter med en ærlig samtale om form, cykelteknik, cykeltype, dagsdistance og tilgængelig tid. MTB- og enduroruter kan have ujævnt eller teknisk underlag; el-MTB-planer skal tage højde for batteriforbrug; gravelrejser afhænger af sporenes tilstand; og landevejsetaper bør tage højde for højdeforskelle, trafik og asfaltens tilstand. Ved at tjekke disse detaljer bliver planen realistisk for gruppen.",
+          "Du kan begynde med en kort lokal tur eller drøfte en længere rejse, der forbinder udvalgte dale og cykelområder. Tid til transfers, restitution, stop i landsbyer og skiftende bjergforhold bør indgå i planen frem for at blive tilføjet i sidste øjeblik."
+        ],
+        "headline": "En tur under dramatiske bjergtoppe.",
+        "short": "Oplev de imponerende bjerglandskaber og landsbyruter i Toubkal-regionen.",
+        "features": [
+          "Toubkals udløbere",
+          "Barskt bjerglandskab",
+          "Ruteplanlægning med hensyn til højden"
+        ],
+        "seoTitle": "Cykling ved Toubkal i Marokkos Høje Atlas",
+        "seoDescription": "Oplev cykelture ved foden af Toubkal med bjerglandsbyer, barske dale og ruter tilpasset dine cykelfærdigheder."
+      },
+      "anti-atlas": {
+        "name": "Anti-Atlas",
+        "description": "Anti-Atlas giver en marokkansk cykelferie et andet præg med barske klippeformationer, tørre dale, afsides bebyggelser og stille veje. Området kan passe til cyklister, der søger en rejse væk fra mere besøgte bjergområder, særligt på gravel- og landevejsruter. Afstanden mellem faciliteter, temperatur, vand og støttelogistik skal overvejes, når hver etape planlægges.",
+        "tag": "STENEDE BAKKER · STILLE RUTER",
+        "introTitle": "Granitbakker, stille ruter og fire måder at udforske området på cykel.",
+        "overview": [
+          "CYKL I DET SYDLIGE MAROKKO",
+          "Anti-Atlas har en anden stemning end Marokkos højere bjergområder. Omkring Tafraoute og i det omgivende landskab kan cyklister møde barske bakker, slående klippeformationer, tørre dale og små bebyggelser forbundet af landveje og spor. Regionen passer til flere cykeldiscipliner, men den rette rute afhænger af, om du foretrækker teknisk MTB, cykling med elektrisk hjælp, gravel eller længere dage på asfalt.",
+          "Planlægningen bør begynde med din erfaring, cykeludstyr, rejsedatoer og ønskede dagsdistance. MTB-ruter kan omfatte barskt eller stenet terræn; el-MTB-planer skal tage højde for batterirækkevidde og udsatte forhold; gravelruter afhænger af underlag og navigation; og landevejsetaper bør tage hensyn til højdeforskelle, trafik og vejforhold. Vand, temperatur og realistiske distancer er vigtige i alle tilfælde.",
+          "Du kan spørge om en kort tur omkring Tafraoute eller en længere rejse, der forbinder udvalgte områder i det sydlige Marokko. Transfers, overnatninger, restitutionstid og lokale ruteforhold bør kontrolleres, inden den endelige rute aftales."
+        ],
+        "headline": "Vilde landskaber. Stille veje.",
+        "short": "Cykl gennem stenede bakker, tørre dale og de enestående landskaber i Marokkos Anti-Atlas.",
+        "features": [
+          "Stenede bakker og dale",
+          "Stille veje og afsides spor",
+          "Tafraoute og sydlige landskaber"
+        ],
+        "seoTitle": "Cykelture i Anti-Atlas og det sydlige Marokko",
+        "seoDescription": "Udforsk Anti-Atlas på MTB, gravel eller landevejscykel. Oplev klippelandskaber, stille veje og afsides landsbyer på private ture."
+      },
+      "marrakech": {
+        "name": "Marrakech og oplandet",
+        "description": "Marrakech er et praktisk udgangspunkt for korte guidede ture og længere rejser i det omgivende landskab. Fra byen kan en cykelrute gå mod landveje, bakkede udløbere og nærliggende dale eller forbinde andre regioner i Marokko. Overvej transfertider, tidspunkt, trafik, cykeltype og hvor meget tid du ønsker at tilbringe på cyklen.",
+        "tag": "DEN RØDE BY · TURE UDEN FOR BYEN",
+        "introTitle": "Bykultur, åbne landskaber og fire måder at opleve dem på cykel.",
+        "overview": [
+          "START I DEN RØDE BY",
+          "Marrakech giver et praktisk udgangspunkt for en cykelferie, fra en kort tur på landet til en længere rejse ind i Atlasbjergene eller mod Atlanterhavet. At forlade den travle by giver et andet tempo: landveje, åbne bjergudløbere, landsbyer og landskaber i ørkenens udkant er mulige alt efter den valgte rute. Cykling giver mulighed for at opleve landskabet uden for de vigtigste seværdigheder og bygge en rejse op omkring den form for cykling, du nyder.",
+          "Forskellige discipliner kræver forskellige ruter. MTB- og enduroture kan omfatte ujævne spor eller tekniske nedkørsler; el-MTB-ruter skal tage højde for batterikapacitet og højdeforskelle; gravelrejser afhænger af underlagets kvalitet; og landevejsetaper bør afspejle stigninger, trafik og asfaltforhold. Del tidligt din erfaring, cykeludstyr og ønskede dagsdistance, så den foreslåede rute kan vurderes realistisk.",
+          "Uanset om du ønsker én tur under en storbyferie eller flere dage mellem Marrakech og oplandet, bør god planlægning give tid til transfers, drikkepauser, restitution og lokale oplevelser. Nøjagtige ruter, tilgængelighed og inkluderede ydelser skal bekræftes for dine rejsedatoer."
+        ],
+        "headline": "Uden for byen venter en verden af oplevelser.",
+        "short": "Forlad Den Røde By for åbent landskab, stille bjergudløbere og mindeværdige cykelture.",
+        "features": [
+          "Startmuligheder fra Marrakech",
+          "Landveje og bjergudløbere",
+          "Dagsture og længere rejser"
+        ],
+        "seoTitle": "Cykling i Marrakech: cykelture og dagsture",
+        "seoDescription": "Find cykelture nær Marrakech, fra ture på landet og spor i Agafay til flerdageseventyr i Høje Atlas."
+      },
+      "agafay-desert": {
+        "name": "Agafay-ørkenen",
+        "description": "Inden for rækkevidde af Marrakech byder Agafay på et åbent, stenet landskab i kontrast til Atlasbjergenes grønnere dale. Udvalgte spor kan egne sig til MTB, el-MTB eller gravel afhængigt af underlag og forhold. Planlæg omhyggeligt med hensyn til varme, vand, udsathed, distance og cyklens egnethed, og bekræft ruten inden afgang.",
+        "tag": "ÅBNE HORISONTER · STENET TERRÆN",
+        "introTitle": "Stenede spor, åbne horisonter og fire måder at cykle i Agafay på.",
+        "overview": [
+          "I UDKANTEN AF STENØRKENEN",
+          "Agafay er et stenet, tørt landskab i nærheden af Marrakech, en markant kontrast til byens gader og grønnere bjergdale. Frem for brede sandklitter er området kendt for stenede bakker, tørre spor og åben udsigt. Den bedste cykelrute afhænger af det tilgængelige underlag, cykeludstyr, årstid og hvor tryg du er ved at cykle i udsatte omgivelser.",
+          "Hver disciplin kræver sin egen tilgang. MTB-ruter kræver sikkerhed på ujævnt, stenet underlag; el-MTB-planer skal tage højde for batterirækkevidde og opladning; gravelruter skal passe til dækbredde og underlag; og landevejscykling bør foregå på egnede asfalterede veje med hensyn til trafik og stigninger. Del din erfaring, udstyr og ønskede distance, så ruten kan vurderes realistisk.",
+          "Uanset om du ønsker en dagstur eller en længere rejse, der kombinerer Agafay med Lalla Takerkoust-søen eller Atlasbjergenes udløbere, bør planlægningen tage højde for varme, vand, transfers og regelmæssige pauser. Nøjagtige ruter, adgang, tilgængelighed og inkluderede ydelser bør bekræftes for rejsedatoerne."
+        ],
+        "headline": "Hvor bakkerne møder horisonten.",
+        "short": "Oplev Agafays stenede ørkenspor, åbne horisonter og udsigt mod Atlasbjergene.",
+        "features": [
+          "Stenede ørkenspor",
+          "Fri udsigt mod Atlas",
+          "Dagsture og rejser i flere regioner"
+        ],
+        "seoTitle": "Cykling i Agafay-ørkenen: ture fra Marrakech",
+        "seoDescription": "Cykl gennem Agafays stenede landskaber nær Marrakech. Udforsk åbne spor og bjergudløbere på MTB, elcykel eller gravel."
+      },
+      "sahara-desert": {
+        "name": "Sahara og det sydlige Marokko",
+        "description": "Det sydlige Marokko tilfører en cykelrejse vide horisonter, tørre dale, oasesamfund og spor i ørkenens udkant. Ruter kan tilrettelægges med fokus på naturoplevelser og regionale opdagelser, men afstande, temperatur, vandtilgængelighed og støtte bliver især vigtige langt fra større byer. En rejse gennem flere regioner bør give realistisk tid til transfers og cykling.",
+        "tag": "ØRKENSPOR · VIDTSTRAKTE LANDSKABER",
+        "introTitle": "Ørkenveje, afsides spor og fire måder at udforske det sydlige Marokko.",
+        "overview": [
+          "ØRKENRUTER I DET SYDLIGE MAROKKO",
+          "Porten til Marokkos Sahara ligger langt forbi Marrakech og byder på et helt andet landskab end Høje Atlas: brede tørre dale, palmelunde, plateauer og store sandklitter nær Merzouga. En cykeltur her kræver omhyggelig planlægning, fordi ruter, adgang, vandkilder og støtte kan ligge langt fra hinanden. Den bedste cykelrute afhænger af det tilgængelige underlag, cykeludstyr, årstid og hvor tryg du er ved at cykle i udsatte omgivelser.",
+          "Hver disciplin kræver sin egen tilgang. MTB-ruter kræver sikkerhed på ujævnt, stenet underlag; el-MTB-planer skal tage højde for batterirækkevidde og opladning; gravelruter skal passe til dækbredde og underlag; og landevejscykling bør foregå på egnede asfalterede veje med hensyn til trafik og stigninger. Del din erfaring, udstyr og ønskede distance, så ruten kan vurderes realistisk.",
+          "Uanset om du ønsker en kortere tur eller en længere rejse mellem Merzouga, Erg Chebbi, Draa-dalen eller Atlasbjergenes udløbere, bør planlægningen tage højde for varme, vand, transfers, forsyningssteder og regelmæssige pauser. Nøjagtige ruter, adgang, tilgængelighed og inkluderede ydelser bør bekræftes for rejsedatoerne."
+        ],
+        "headline": "En rejse til det fjerne syd.",
+        "short": "Udforsk afsides veje i ørkenens udkant, vide dale og skiftende landskaber i det sydlige Marokko.",
+        "features": [
+          "Spor i ørkenens udkant",
+          "Oaser og tørre dale",
+          "Ekspeditioner gennem flere regioner"
+        ],
+        "seoTitle": "Cykelture mod Sahara og det sydlige Marokko",
+        "seoDescription": "Udforsk det sydlige Marokko på cykel langs ørkenkanter, tørre dale og oaser. Oplev private ekspeditioner mod Sahara."
+      },
+      "atlantic-coast": {
+        "name": "Atlanterhavskysten",
+        "description": "Marokkos atlanterhavskyst byder på et andet tempo med havudsigt, kystsamfund og ruter gennem landskabet. Den kan passe til landevejs- og gravelryttere, der søger åbne veje og skiftende landskaber, eller rejsende, der vil kombinere cykling med tid ved havet. Rutevalget bør tage højde for vind, vejforhold, distancer og gruppens ønskede tempo.",
+        "tag": "HAVLUFT · KYSTCYKLING",
+        "introTitle": "Kystluft, landlige spor og åbne veje – fire måder at udforske Essaouira på.",
+        "overview": [
+          "MAROKKOS ATLANTERHAVSKYST",
+          "Essaouira er et særligt udgangspunkt for cykelferie i Marokko. Atlanterhavsmiljøet, det omkringliggende landskab og ruter mod steder som Sidi Kaouki er et alternativ til Atlasbjergenes højfjeldsterræn. Afhængigt af rejsen kan cyklister udforske egnede asfalterede veje, faste spor og udvalgte stier, med en rejseplan bygget omkring de landskaber og den cykelstil, de nyder.",
+          "Hver disciplin kræver en særskilt plan. MTB-ruter bør matche tekniske færdigheder og stiernes tilstand; el-MTB-ture kræver realistiske planer for batteri og opladning; gravelruter kræver egnede dæk og omhyggelig vurdering af løse eller sandede strækninger; landevejscykling bør tage hensyn til vind, trafik, vejbelægning og højdeforskelle. Den bedste rute passer til cyklisten og forholdene frem for en fast distance valgt på forhånd.",
+          "En kort kysttur kan passe ind i en storbyferie, mens en længere rute kan udforske mere af oplandet eller forbinde udvalgte cykelområder med Marrakech. Bekræft ruteadgang, dagsdistancer, vejrforhold, støtte, indkvartering og transfers, inden rejsen færdiggøres."
+        ],
+        "headline": "Et andet tempo ved havet.",
+        "short": "Oplev kystsamfund, åbne landskaber og roligere cykelruter tæt på Atlanterhavet.",
+        "features": [
+          "Essaouira og kystlandsbyer",
+          "Åbne veje og landlige spor",
+          "Havluft og roligere rejser"
+        ],
+        "seoTitle": "Cykling ved atlanterhavskysten: Essaouira",
+        "seoDescription": "Oplev kystveje, arganlandskaber og landlige spor nær Essaouira. Udforsk guidede landevejs- og gravelture ved Atlanterhavet."
+      }
+    }
+  }
+}

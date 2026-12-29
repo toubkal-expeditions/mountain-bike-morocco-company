@@ -1,0 +1,102 @@
+/* Compact premium navigation, tour titles and meaningful information over full-bleed photography. */
+/* Compatibility: V7 stylesheet and the earlier full-bleed patch both work with the
+   revised hero markup. Keep their itinerary, inclusion, booking and route styles. */
+#main .tour-page .expedition-hero{position:relative;isolation:isolate;overflow:hidden;padding:0;background:#1e382d;color:#fffdf4}
+#main .tour-page .expedition-hero>.expedition-hero-content{position:relative;z-index:1;display:flex;flex-direction:column;width:min(var(--max),calc(100% - 104px));max-width:none;margin:0 auto;padding:23px 0 24px}
+#main .tour-page .expedition-hero .expedition-breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-size:12px;color:#f0eee6;margin:0 0 16px;padding:0;max-width:calc(100% - 170px);pointer-events:auto;text-shadow:0 1px 8px #0d2019}
+#main .tour-page .expedition-hero .expedition-breadcrumb span{color:#d2dace}
+#main .tour-page .expedition-hero .expedition-cover{display:flex;align-items:flex-end;flex:1;position:static;min-height:0;width:100%;isolation:auto;overflow:visible;border-radius:0;background:transparent}
+#main .tour-page .expedition-hero>.expedition-cover-art{position:absolute;inset:0;height:100%;width:100%}
+#main .tour-page .expedition-hero>.expedition-cover-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%}
+#main .tour-page .expedition-hero .expedition-title-block{position:relative;min-width:0;pointer-events:auto}
+#main .tour-page .expedition-hero .expedition-photos-button{position:absolute;top:19px;bottom:auto;right:max(30px,calc((100% - 1320px)/2));z-index:2}
+#main .tour-page .expedition-hero .expedition-facts{grid-template-columns:repeat(6,minmax(0,1fr));margin:0;gap:1px;border-radius:6px;border:1px solid #f4eddb54;background:#dfcfa942;backdrop-filter:blur(9px)}
+#main .tour-page .expedition-hero .expedition-facts>div{background:#153327c9;min-width:0}
+#main .tour-page .expedition-hero .expedition-facts dt{color:#f3c997}
+#main .tour-page .expedition-hero .expedition-facts dd{color:#fffdf3}
+#main .tour-page .expedition-hero .expedition-facts dd small{color:#e0e8dc}
+@media(max-width:1100px){
+ #main .tour-page .expedition-hero>.expedition-hero-content{width:calc(100% - 60px)}
+ #main .tour-page .expedition-hero .expedition-facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:770px){
+ #main .tour-page .expedition-hero>.expedition-hero-content{padding:15px 0 19px}
+ #main .tour-page .expedition-hero .expedition-breadcrumb{font-size:11px;max-width:100%;margin-bottom:0}
+ #main .tour-page .expedition-hero>.expedition-cover-art>img{object-position:54% center}
+ #main .tour-page .expedition-hero .expedition-photos-button{top:53px;right:30px;min-height:38px}
+}
+@media(max-width:580px){
+ #main .tour-page .expedition-hero>.expedition-hero-content{width:calc(100% - 36px)}
+ #main .tour-page .expedition-hero .expedition-photos-button{top:50px;right:18px}
+ #main .tour-page .expedition-hero .expedition-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+#header .mbm-nav{font-size:12px;gap:clamp(10px,1.15vw,18px);letter-spacing:.015em}
+#header .mbm-nav .mbm-group>button{font-size:inherit}
+#header .mbm-mega-grid a strong{font-size:13px;line-height:1.4}
+#header .mbm-mega-grid a small{font-size:12px;line-height:1.45}
+#header .mbm-plan{font-size:12px}
+#header .mbm-toggle{font-size:13px}
+/* Also support the earlier navigation variant. */
+#header .nav{font-size:12px;gap:clamp(12px,1.6vw,25px)}
+#header .nav .drop>button{font-size:inherit}
+#header .nav .dropdown a{font-size:13px}
+#main .premium-tour-card .premium-card-body h3{font-size:clamp(20px,1.75vw,25px);line-height:1.22;letter-spacing:-.025em;margin-bottom:10px;font-weight:700;text-wrap:pretty}
+#main .premium-tour-card .premium-card-body>.premium-card-description{display:block;overflow:visible;-webkit-line-clamp:unset;min-height:0;font-size:15px;line-height:1.58;margin:0 0 17px;color:#556258}
+.hero-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid #e3c28b9e;border-bottom:1px solid #e3c28b6e;margin:21px 0 0;width:min(100%,790px);background:linear-gradient(90deg,#183026a8,#1830266b);text-shadow:none}
+.hero-facts>div{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:12px 15px;border-right:1px solid #e2c99c59}
+.hero-facts>div:last-child{border-right:0}
+.hero-facts dt{font-size:10px;line-height:1.35;letter-spacing:.12em;text-transform:uppercase;color:#f0ce97;font-weight:700}
+.hero-facts dd{margin:0;font-size:14px;line-height:1.38;font-weight:600;color:#fffdf5;overflow-wrap:anywhere}
+#main .tour-page .expedition-title-block h1{font-size:clamp(38px,4.1vw,64px);line-height:1.04;letter-spacing:-.035em;text-wrap:balance;margin:0 0 14px}
+#main .tour-page .expedition-title-block{width:min(880px,85%);padding:38px 0 27px}
+#main .tour-page .expedition-title-block>p{font-size:18px;line-height:1.56;max-width:795px}
+#main .tour-page .expedition-title-block .hero-facts{margin-top:18px}
+#main .tour-page .expedition-hero-content{min-height:clamp(610px,48vw,730px)}
+#main .tour-page .expedition-cover-art:after{background:linear-gradient(90deg,#0b2018e0 0%,#0b20189e 44%,#0b201819 90%),linear-gradient(0deg,#0c2419d9,transparent 75%)}
+#main .collection-cover .collection-cover-content{min-height:clamp(490px,43vw,630px);padding-bottom:38px}
+#main .collection-cover .collection-cover-copy{max-width:1060px;padding-top:42px}
+#main .collection-cover h1{font-size:clamp(43px,5vw,76px);line-height:1.03;overflow-wrap:break-word}
+#main .collection-cover .collection-cover-copy>p{font-size:clamp(17px,1.4vw,20px);line-height:1.58;max-width:800px}
+#main .collection-cover::after{background:linear-gradient(90deg,#11261de0 0%,#142b2378 62%,#142b230c),linear-gradient(0deg,#11271ede,transparent 76%)}
+#main .home-hero{height:auto;min-height:clamp(630px,50vw,780px)}
+#main .home-hero-content{flex:1 0 auto;padding-block:45px 30px}
+#main .home-hero h1{font-size:clamp(56px,6.2vw,95px);line-height:.98}
+#main .home-hero p{max-width:680px;margin:18px 0 0}
+#main .home-hero .hero-facts{width:min(100%,730px);margin-top:17px}
+#main .home-hero-actions{margin-top:20px}
+@media(max-width:1100px){
+ #header .mbm-nav{font-size:13px}
+ #header .mbm-nav>a:not(.mbm-plan),#header .mbm-group>button{font-size:13px;min-height:44px}
+ #header .mbm-mega-grid a strong{font-size:13px}
+}
+@media(max-width:760px){
+ #main .tour-page .expedition-title-block{width:100%;padding:clamp(125px,20vw,165px) 0 23px}
+ #main .tour-page .expedition-hero-content{min-height:0}
+ #main .tour-page .expedition-title-block h1{font-size:clamp(35px,7vw,49px)}
+ #main .tour-page .expedition-title-block>p{font-size:17px}
+ #main .tour-page .expedition-cover-art:after,#main .collection-cover::after{background:linear-gradient(180deg,#11261d70 0%,#11261d22 18%,#11261da8 45%,#0e241cee 100%),linear-gradient(90deg,#14281e60,transparent)}
+ #main .collection-cover .collection-cover-content{min-height:490px;padding-bottom:27px}
+ #main .collection-cover .collection-cover-copy{padding-top:65px}
+ #main .collection-cover h1{font-size:clamp(37px,7.4vw,54px)}
+ #main .home-hero{min-height:650px}
+ #main .home-hero-content{padding-block:90px 25px}
+ #main .home-hero h1{font-size:clamp(45px,9vw,66px)}
+ .hero-facts{margin-top:17px}
+ .hero-facts>div{padding:10px}
+ .hero-facts dd{font-size:13px}
+}
+@media(max-width:480px){
+ .hero-facts{grid-template-columns:1fr;max-width:100%}
+ .hero-facts>div{display:grid;grid-template-columns:94px minmax(0,1fr);gap:9px;align-items:center;padding:9px 10px;border-right:0;border-bottom:1px solid #e2c99c40}
+ .hero-facts>div:last-child{border-bottom:0}
+ .hero-facts dt{font-size:10px;letter-spacing:.08em}
+ .hero-facts dd{font-size:13px;line-height:1.35}
+ #main .tour-page .expedition-title-block h1{font-size:clamp(32px,8.4vw,43px)}
+ #main .tour-page .expedition-title-block{padding-top:118px}
+ #main .collection-cover .collection-cover-copy{padding-top:65px}
+ #main .home-hero-content{padding-block:85px 24px}
+ #main .premium-tour-card .premium-card-body h3{font-size:22px}
+}
+/* A slightly stronger panel ensures legibility on bright skies and desert photos. */
+.hero-facts{background:linear-gradient(90deg,#183026d9,#183026ad)}

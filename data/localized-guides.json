@@ -1,0 +1,3418 @@
+{
+  "fr": {
+    "ui": {
+      "seoTitle": "Circuits à vélo dans la vallée d’Imlil | Guide local",
+      "seoDescription": "Découvrez les routes de la vallée d’Imlil au Maroc, des sentiers VTT aux pistes villageoises et aux circuits électriques. Comparez les sorties guidées par des experts locaux.",
+      "focus": "Thème",
+      "inGuide": "Dans ce guide",
+      "planning": "Organisation",
+      "privateRides": "Sorties privées sur demande",
+      "expertise": "Expertise locale",
+      "explore": "Découvrir l’expérience",
+      "plan": "Préparer une sortie privée",
+      "enquire": "Se renseigner sur ce circuit",
+      "more": "En savoir plus",
+      "table": "Tableau",
+      "moreKnowledge": "L’expertise locale",
+      "moreWays": "Découvrez d’autres façons de pédaler.",
+      "allGuides": "Tous les guides cyclistes",
+      "readGuide": "Lire le guide",
+      "closingKicker": "Votre Maroc, à votre rythme",
+      "closingTitle": "Découvrez le Maroc à votre façon.",
+      "closingDescription": "Indiquez vos dates, votre style de cyclisme et vos destinations. Parlons de votre séjour privé à vélo.",
+      "imlilGuide": "Guide de la vallée d’Imlil",
+      "related": [
+        [
+          "Sentiers VTT de l’Atlas",
+          "Parcourez les sentiers de l’Atlas au Maroc avec des guides locaux, entre hauts cols, villages berbères, singletracks techniques et descentes de terre rouge.",
+          "VTT"
+        ],
+        [
+          "Circuits VTT dans l’Atlas",
+          "Explorez les montagnes de l’Atlas à VTT.",
+          "VTT"
+        ],
+        [
+          "Circuits de vélo de route dans l’Atlas marocain",
+          "Découvrez les circuits guidés sur route dans l’Atlas marocain, les routes panoramiques du Haut Atlas, ses ascensions et les itinéraires autour de Marrakech.",
+          "Vélo de route"
+        ]
+      ]
+    },
+    "guides": {
+      "/destinations/imlil": {
+        "path": "/destinations/imlil",
+        "slug": "imlil",
+        "kind": "guide",
+        "title": "Circuits à vélo dans la vallée d’Imlil au Maroc",
+        "description": "Explorez Imlil et la région du Toubkal en VTT, VTTAE, gravel ou vélo de route.",
+        "image": {
+          "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+          "alt": "Paysage de cyclisme en montagne autour d’Imlil dans le Haut Atlas marocain"
+        },
+        "sections": [
+          {
+            "id": "one-mountain-region-different-ways-to-experience-it-by-bike",
+            "title": "Une région de montagne, plusieurs façons de la découvrir à vélo.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PÉDALEZ DANS LA VALLÉE D’IMLIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil se trouve au cœur d’un paysage montagneux spectaculaire, entre cultures en terrasses, villages traditionnels et versants accidentés du Haut Atlas. La région constitue un point de départ pour diverses expériences cyclistes : sentiers VTT techniques, ascensions avec assistance électrique, sorties gravel et parcours routiers sur des chaussées adaptées. Le meilleur choix dépend de l’itinéraire, de la saison et de votre style de pratique."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Un bon itinéraire commence par un échange franc sur votre condition physique, votre maîtrise du vélo, le type de monture, les distances quotidiennes et le temps disponible. Les parcours VTT et enduro peuvent comporter des surfaces accidentées ou techniques ; les circuits VTTAE doivent tenir compte de l’autonomie ; le gravel dépend de l’état des pistes ; les étapes sur route doivent intégrer le dénivelé, la circulation et l’état de la chaussée. Ces vérifications permettent d’adapter le projet à votre groupe."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Vous pouvez commencer par une courte sortie locale ou envisager un séjour plus long reliant différentes vallées et zones de pratique. Les transferts, la récupération, les haltes dans les villages et l’évolution des conditions en montagne doivent être prévus dès le départ."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/destinations/atlas-mountains",
+                "text": "Explorez les montagnes de l’Atlas"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-tours",
+            "title": "Circuits VTT, VTTAE, gravel et route autour d’Imlil",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "CHOISISSEZ VOTRE STYLE DE CYCLISME"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Découvrez diverses idées de séjours à vélo dans la vallée d’Imlil et sur les itinéraires voisins de l’Atlas. Les durées sont indicatives ; le parcours définitif, les prestations, la disponibilité et les étapes quotidiennes doivent être confirmés pour vos dates et votre groupe."
+                ]
+              },
+              {
+                "kind": "tour",
+                "id": "mtb-tour-atlas-mountains-2-day"
+              },
+              {
+                "kind": "card",
+                "title": "Aventure VTT au pied du Toubkal",
+                "description": "Passez trois jours à explorer des itinéraires VTT sélectionnés au pied du Toubkal. Un séjour de plusieurs jours permet de combiner sentiers, paysages montagneux et haltes dans les villages, en adaptant les distances et la difficulté technique au groupe. L’accès aux sentiers et leur état doivent être vérifiés avant validation du parcours, surtout sur les passages raides ou rocheux.",
+                "image": {
+                  "src": "/assets/images/singletrack-mtb-atlas-mountains.webp",
+                  "alt": "Aventure VTT au pied du Toubkal"
+                },
+                "href": "/contact?tour=Toubkal+Foothills+MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Circuit enduro dans la vallée d’Imlil",
+                "description": "Pour les cyclistes recherchant une expérience plus technique, ce projet enduro de deux jours privilégie des descentes choisies et les sentiers accidentés d’Imlil. Le choix du parcours dépend de l’expérience, de l’équipement, de la condition physique et de l’aisance sur les terrains meubles ou exposés. Échangez sur la difficulté des sentiers, les transferts ou l’assistance véhicule lorsqu’ils sont disponibles, et les étapes alternatives avant d’arrêter l’itinéraire.",
+                "image": {
+                  "src": "/assets/images/enduro-morrocco-cycling-tour.webp",
+                  "alt": "Circuit enduro dans la vallée d’Imlil"
+                },
+                "href": "/contact?tour=Imlil+Valley+Enduro+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Circuit VTTAE d’Imlil à Ouirgane",
+                "description": "Explorez l’Atlas en VTT électrique au fil d’un parcours reliant certaines vallées autour d’Imlil et d’Ouirgane. L’assistance électrique facilite les ascensions, mais le programme doit tenir compte du revêtement, du dénivelé, de l’autonomie, de la recharge et des capacités de chaque participant. Les étapes seront choisies après vérification des options de parcours et des conditions.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Circuit VTTAE d’Imlil à Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+E-MTB+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Aventure VTTAE dans le Haut Atlas",
+                "description": "Consacrez quatre jours aux paysages de montagne et aux pistes rurales du Haut Atlas avec assistance électrique. Le programme peut inclure des montées, des traversées de villages et des paysages variés, avec des distances adaptées à la capacité des batteries, au dénivelé, aux possibilités de recharge et à l’aisance du groupe sur les terrains techniques. Confirmez les vélos et l’assistance avant le voyage.",
+                "image": {
+                  "src": "/assets/images/ebike-tour-atlas-mountains-morocco.webp",
+                  "alt": "Aventure VTTAE dans le Haut Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+E-MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Escapade à vélo électrique dans les villages d’Imlil",
+                "description": "Profitez d’un court séjour à vélo électrique autour d’Imlil, entre étapes accessibles, vues sur les montagnes et découverte de la vie villageoise. Le parcours dépend du vélo, de l’expérience, des pentes et de l’état des pistes. Discutez en amont de l’autonomie et de la recharge pour garantir un programme réaliste et confortable.",
+                "image": {
+                  "src": "/assets/images/group-ebike-tour-morocco.webp",
+                  "alt": "Escapade à vélo électrique dans les villages d’Imlil"
+                },
+                "href": "/contact?tour=Imlil+Village+E-Bike+Escape"
+              },
+              {
+                "kind": "card",
+                "title": "Escapade gravel d’Imlil à Ouirgane",
+                "description": "Parcourez des routes rurales et des pistes gravel adaptées au pied de l’Atlas lors d’un séjour de trois jours reliant différentes vallées. Les surfaces et les pentes varient ; la planification doit prendre en compte les pneus, la maîtrise du freinage, les montées, les points d’eau et les distances entre services. Le parcours définitif doit refléter votre expérience et l’état actuel des pistes.",
+                "image": {
+                  "src": "/assets/images/gravel-bike-atlas-mountains.webp",
+                  "alt": "Escapade gravel d’Imlil à Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+Gravel+Escape"
+              },
+              {
+                "kind": "tour",
+                "id": "atlas-mountains-gravel-ride-4-day"
+              },
+              {
+                "kind": "card",
+                "title": "Voyage gravel de Marrakech à Imlil",
+                "description": "Partez de Marrakech pour un court séjour gravel en direction de l’Atlas, sur des routes et pistes sélectionnées pour votre groupe. L’itinéraire doit intégrer la circulation à proximité de la ville, les changements de revêtement, le dénivelé et l’entrée dans le relief montagneux. Confirmez les points de rendez-vous, les transferts et les portions adaptées avant le départ.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Voyage gravel de Marrakech à Imlil"
+                },
+                "href": "/contact?tour=Marrakech+to+Imlil+Gravel+Journey"
+              },
+              {
+                "kind": "card",
+                "title": "Circuit sur route à Imlil et dans l’Atlas",
+                "description": "Découvrez les routes de montagne goudronnées et la campagne autour d’Imlil lors d’un séjour adapté à votre rythme et à votre expérience des ascensions. Le dénivelé quotidien, l’état des routes, la circulation, la météo et la récupération influencent le parcours. Le programme doit identifier les tronçons appropriés et prévoir suffisamment de temps pour les transferts et les haltes entre les étapes.",
+                "image": {
+                  "src": "/assets/images/road-cycling-tour-morocco.webp",
+                  "alt": "Circuit sur route à Imlil et dans l’Atlas"
+                },
+                "href": "/contact?tour=Imlil+and+Atlas+Road+Cycling+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Circuit des cols du Haut Atlas",
+                "description": "Préparez quatre jours de vélo de route sur des cols et des routes de montagne choisis dans l’Atlas. Le circuit peut être adapté à votre condition physique, à vos distances préférées et à votre goût pour le dénivelé, avec des étapes réalistes et du temps pour récupérer. État des routes, circulation, météo saisonnière et distances de transfert doivent être examinés avant validation.",
+                "image": {
+                  "src": "/assets/images/road-cycling-morocco.webp",
+                  "alt": "Circuit des cols du Haut Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+Mountain+Passes+Ride"
+              },
+              {
+                "kind": "tour",
+                "id": "private-road-cycling-tour-4-to-7-days"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "choose-a-cycling-experience-that-fits-the-mountain-terrain",
+            "title": "Choisissez une expérience cycliste adaptée au relief montagneux.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "VOTRE VÉLO. VOTRE ITINÉRAIRE. VOTRE RYTHME."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Le choix du circuit ne dépend pas seulement de la distance. Les sentiers techniques exigent une maîtrise appropriée ; les vélos électriques nécessitent un plan réaliste d’autonomie ; le gravel demande des pneus adaptés ; les étapes sur route dépendent des ascensions, de la circulation et des conditions. Communiquez-nous vos préférences afin d’étudier les options adaptées à votre groupe avant de confirmer le programme."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Parlons de votre projet cycliste"
+              }
+            ],
+            "tone": "dark"
+          },
+          {
+            "id": "discover-more-of-the-high-atlas",
+            "title": "Découvrez davantage le Haut Atlas",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "EXPLOREZ LES RÉGIONS VOISINES"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil peut constituer une étape d’un séjour à vélo plus vaste. Selon le vélo choisi et l’état des parcours, explorez les vallées voisines ou reliez la région à un circuit au départ de Marrakech."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Imlil et Toubkal",
+                "description": "Découvrez les villages de montagne, les cultures en terrasses et les vues spectaculaires d’Imlil et du Toubkal. Choisissez des sentiers, des parcours avec assistance électrique ou des routes adaptées, selon votre expérience et les conditions sur le terrain.",
+                "image": {
+                  "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+                  "alt": "Imlil et Toubkal"
+                },
+                "href": "/destinations/toubkal"
+              },
+              {
+                "kind": "card",
+                "title": "Vallée d’Ouirgane",
+                "description": "Un paysage plus paisible de l’Atlas, entre vallées cultivées, villages et pistes rurales. Selon les conditions, il peut convenir aux sorties VTT, VTTAE et gravel, ou s’intégrer dans un séjour de plusieurs jours.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Vallée d’Ouirgane"
+                }
+              },
+              {
+                "kind": "card",
+                "title": "Contreforts du Haut Atlas",
+                "description": "Explorez des pistes et routes goudronnées choisies, avec des dénivelés variés et de vastes panoramas. La difficulté varie : planifiez selon le type de vélo, l’expérience du groupe et la saison.",
+                "image": {
+                  "src": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+                  "alt": "Contreforts du Haut Atlas"
+                },
+                "href": "/destinations/atlas-mountains"
+              },
+              {
+                "kind": "card",
+                "title": "Marrakech et sa campagne",
+                "description": "Faites de Marrakech le point de départ de courtes sorties ou d’un voyage plus long vers l’Atlas. Confirmez le lieu de départ, les transferts, la circulation et le revêtement en fonction de la discipline choisie.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Marrakech et sa campagne"
+                },
+                "href": "/destinations/marrakech"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "make-time-for-the-villages-valleys-and-mountain-views",
+            "title": "Prenez le temps d’apprécier les villages, les vallées et les panoramas.",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/group-cycling-atlas-mountains.webp",
+                "alt": "Cyclistes explorant le Haut Atlas au Maroc"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "L’expérience d’une sortie à vélo autour d’Imlil ne se mesure pas uniquement en kilomètres. Un parcours peut traverser des vallées cultivées, des villages de montagne et des paysages qui changent à chaque virage. Prévoir des pauses et des rencontres locales peut rendre le voyage plus enrichissant que d’enchaîner les étapes à toute vitesse."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Une bonne préparation favorise ces moments. Tenez compte de la discipline, de l’effort quotidien, des transferts, des hébergements, de l’équipement, des conditions saisonnières et des préférences de chacun. En VTT, VTTAE, gravel ou sur route, le programme doit reposer sur des itinéraires adaptés et des temps de déplacement réalistes."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/about",
+                "text": "Découvrez notre approche"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "a-practical-plan-for-your-preferred-style-of-cycling",
+            "title": "Un programme concret pour votre pratique préférée.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PLANIFIEZ AVEC UNE EXPERTISE LOCALE"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Les parcours diffèrent d’un secteur de montagne à l’autre. L’itinéraire doit donc tenir compte de votre discipline, de vos capacités et des conditions à vos dates de voyage. Échangez sur les détails pratiques avant de finaliser les arrangements."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Choix des disciplines",
+                "description": "Comparez VTT, VTTAE, gravel et route selon les surfaces et l’expérience recherchées."
+              },
+              {
+                "kind": "card",
+                "title": "Des parcours à votre mesure",
+                "description": "Parlons condition physique, maîtrise du vélo, distance quotidienne et dénivelé adapté à votre groupe."
+              },
+              {
+                "kind": "card",
+                "title": "Une logistique réaliste",
+                "description": "Prévoyez transferts, équipement du vélo, hébergements, bagages et besoins de recharge, le cas échéant."
+              },
+              {
+                "kind": "card",
+                "title": "Du temps pour explorer",
+                "description": "Gardez du temps pour les paysages de montagne, les haltes dans les villages, le repos et l’évolution des conditions."
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-valley-cycling-frequently-asked-questions",
+            "title": "Cyclisme dans la vallée d’Imlil : questions fréquentes",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "Trouvez des réponses aux questions courantes sur les disciplines, les parcours et la préparation d’une sortie autour d’Imlil. Contactez-nous avec vos dates et préférences pour discuter d’un programme plus précis."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=details",
+                "text": "Posez-nous vos questions sur le séjour"
+              },
+              {
+                "kind": "faq",
+                "question": "Quels styles de cyclisme puis-je pratiquer autour d’Imlil ?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Selon le parcours précis, les conditions et votre expérience, vous pouvez envisager le VTT, le VTTAE, le gravel ou le vélo de route. Accès aux sentiers, revêtement, pentes et circulation varient dans la région : adaptez donc l’itinéraire au vélo et à la discipline choisis."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Imlil convient-elle aux cyclistes débutants ?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Certaines routes faciles ou pistes sélectionnées peuvent convenir aux cyclistes occasionnels, tandis que les sentiers techniques, montées raides et surfaces accidentées exigent davantage d’expérience. Indiquez vos distances habituelles, votre condition physique et votre aisance à vélo afin d’envisager un parcours adapté. Tous les sentiers de montagne ne conviennent pas à tous les cyclistes ou vélos."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Quelle est la meilleure période pour pédaler autour d’Imlil ?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Le printemps et l’automne sont souvent agréables sur de nombreux itinéraires de basse et moyenne altitude, mais les conditions dépendent de l’altitude et du parcours. En altitude, le froid ou la neige peuvent survenir ; en été, les basses vallées peuvent être chaudes. Vérifiez les conditions pour vos dates et votre parcours avant de confirmer le séjour."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Puis-je combiner VTT, VTTAE, gravel et route pendant un même séjour ?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Un séjour mixte peut être possible si les lieux de pratique, la disponibilité des vélos, les transferts et les préférences du groupe sont compatibles. Les disciplines exigent des surfaces et des équipements distincts : discutez de l’ordre des activités, de la logistique des vélos et des distances quotidiennes avant d’arrêter le programme."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "À quoi faut-il penser pour une sortie VTTAE ?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "La capacité de la batterie, le dénivelé, le réglage de l’assistance, le poids du cycliste, la température, le terrain et les possibilités de recharge influencent l’autonomie. Le programme doit prévoir une réserve suffisante et des étapes réalistes. Confirmez le vélo et les modalités d’assistance avant de partir sur des itinéraires plus longs ou isolés."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Puis-je organiser un séjour privé à vélo ?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Vous pouvez demander un séjour privé pour des amis, un couple ou un groupe voyageant ensemble. Communiquez vos dates, le nombre de participants, la discipline, l’expérience et les préférences d’hébergement. Ces informations permettent de déterminer les parcours adaptés et les arrangements pratiques à confirmer."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "ready-to-explore-the-high-atlas-by-bike",
+            "title": "Prêt à explorer le Haut Atlas à vélo ?",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/atlas-mountains-bike-trip-from-marrakech.webp",
+                "alt": "Cyclisme dans les paysages montagneux de l’Atlas marocain"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "VOTRE PROCHAINE AVENTURE À IMLIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Dites-nous quand vous souhaitez voyager, quelle pratique vous préférez et de combien de temps vous disposez. Nous pourrons étudier les parcours adaptés autour d’Imlil, dans les vallées voisines et dans l’ensemble de l’Atlas."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Préparez votre séjour à Imlil"
+              },
+              {
+                "kind": "link",
+                "href": "/destinations",
+                "text": "Explorez toutes les destinations"
+              }
+            ],
+            "tone": "dark"
+          }
+        ],
+        "topic": "Destinations"
+      }
+    }
+  },
+  "es": {
+    "ui": {
+      "seoTitle": "Rutas ciclistas por el valle de Imlil | Guía local",
+      "seoDescription": "Descubre rutas por el valle de Imlil, Marruecos: senderos MTB, pistas de pueblos y viajes en bici eléctrica. Compara salidas con guías locales.",
+      "focus": "Enfoque",
+      "inGuide": "En esta guía",
+      "planning": "Planificación",
+      "privateRides": "Rutas privadas bajo petición",
+      "expertise": "Experiencia local",
+      "explore": "Explorar la experiencia",
+      "plan": "Planificar una ruta privada",
+      "enquire": "Consultar esta ruta",
+      "more": "Descubrir más",
+      "table": "Tabla",
+      "moreKnowledge": "Más conocimiento local",
+      "moreWays": "Descubre más formas de pedalear.",
+      "allGuides": "Todas las guías ciclistas",
+      "readGuide": "Leer la guía",
+      "closingKicker": "Tu Marruecos, a tu ritmo",
+      "closingTitle": "Descubre Marruecos a tu manera.",
+      "closingDescription": "Cuéntanos tus fechas, estilo de ciclismo y destinos. Hablemos de un viaje ciclista privado.",
+      "imlilGuide": "Guía del valle de Imlil",
+      "related": [
+        [
+          "Senderos MTB del Atlas",
+          "Recorre senderos de montaña del Atlas marroquí con guías locales, desde puertos y pueblos bereberes hasta singletracks técnicos y descensos de tierra roja.",
+          "MTB"
+        ],
+        [
+          "Rutas MTB por las montañas del Atlas",
+          "Explora las montañas del Atlas en bicicleta de montaña.",
+          "MTB"
+        ],
+        [
+          "Rutas de carretera por el Atlas marroquí",
+          "Descubre las rutas guiadas de carretera en el Atlas marroquí, con carreteras panorámicas del Alto Atlas, ascensos de montaña y recorridos cerca de Marrakech.",
+          "Carretera"
+        ]
+      ]
+    },
+    "guides": {
+      "/destinations/imlil": {
+        "path": "/destinations/imlil",
+        "slug": "imlil",
+        "kind": "guide",
+        "title": "Rutas ciclistas por el valle de Imlil, Marruecos",
+        "description": "Explora Imlil y la región del Toubkal en MTB, e-MTB, gravel o bicicleta de carretera.",
+        "image": {
+          "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+          "alt": "Paisaje de ciclismo de montaña alrededor de Imlil en el Alto Atlas marroquí"
+        },
+        "sections": [
+          {
+            "id": "one-mountain-region-different-ways-to-experience-it-by-bike",
+            "title": "Una región montañosa, distintas maneras de recorrerla en bicicleta.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PEDALEA POR EL VALLE DE IMLIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil se encuentra en un impresionante paisaje montañoso, entre cultivos en terrazas, poblaciones tradicionales y laderas escarpadas del Alto Atlas. La zona puede ser el punto de partida de diversas experiencias ciclistas: senderos técnicos de MTB, ascensos con asistencia eléctrica, salidas gravel y recorridos por carreteras asfaltadas adecuadas. La mejor opción depende del itinerario, la temporada y el estilo de ciclismo que disfrutes."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Un buen itinerario comienza con una conversación sincera sobre la forma física, la técnica de conducción, el tipo de bicicleta, las distancias diarias y el tiempo disponible. Las rutas MTB y enduro pueden incluir superficies técnicas o accidentadas; los planes e-MTB deben tener en cuenta la batería; el gravel depende del estado de las pistas; y las etapas por carretera deben considerar el desnivel, el tráfico y el estado del asfalto. Revisar estos detalles permite adaptar el plan al grupo."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Puedes empezar con una salida local corta o plantear un viaje más largo que conecte distintos valles y zonas de ciclismo. El tiempo para los traslados, la recuperación, las paradas en los pueblos y los cambios en las condiciones de montaña debe contemplarse desde el principio."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/destinations/atlas-mountains",
+                "text": "Explora las montañas del Atlas"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-tours",
+            "title": "Rutas de MTB, e-MTB, gravel y carretera cerca de Imlil",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "ELIGE TU ESTILO DE CICLISMO"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Descubre distintas ideas de viajes ciclistas por el valle de Imlil y las rutas cercanas del Atlas. Las duraciones son orientativas; el recorrido definitivo, las prestaciones incluidas, la disponibilidad y las etapas diarias deben confirmarse para tus fechas y tu grupo."
+                ]
+              },
+              {
+                "kind": "tour",
+                "id": "mtb-tour-atlas-mountains-2-day"
+              },
+              {
+                "kind": "card",
+                "title": "Aventura MTB en las estribaciones del Toubkal",
+                "description": "Dedica tres días a explorar rutas seleccionadas de MTB en las estribaciones del Toubkal. Un itinerario de varios días permite combinar senderos, paisajes de montaña y paradas en pueblos, ajustando las distancias y la dificultad técnica al grupo. Es preciso revisar el acceso y el estado de los senderos antes de confirmar el recorrido, especialmente en tramos empinados o rocosos.",
+                "image": {
+                  "src": "/assets/images/singletrack-mtb-atlas-mountains.webp",
+                  "alt": "Aventura MTB en las estribaciones del Toubkal"
+                },
+                "href": "/contact?tour=Toubkal+Foothills+MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Ruta enduro por el valle de Imlil",
+                "description": "Para quienes buscan una experiencia más técnica, esta propuesta de enduro de dos días se centra en descensos seleccionados y senderos escarpados alrededor de Imlil. La elección del recorrido depende de la experiencia, la configuración de la bicicleta, la forma física y la confianza en terrenos sueltos o expuestos. Consulta la dificultad, los traslados o el apoyo de vehículos cuando se ofrezcan, y las etapas alternativas antes de decidir el itinerario.",
+                "image": {
+                  "src": "/assets/images/enduro-morrocco-cycling-tour.webp",
+                  "alt": "Ruta enduro por el valle de Imlil"
+                },
+                "href": "/contact?tour=Imlil+Valley+Enduro+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Ruta e-MTB de Imlil a Ouirgane",
+                "description": "Explora el Atlas en bicicleta de montaña eléctrica a través de un viaje que enlaza rutas seleccionadas de los valles de Imlil y Ouirgane. La asistencia eléctrica facilita las subidas, pero el plan debe considerar el firme, el desnivel, la autonomía, la recarga y las capacidades de todos los ciclistas. Las etapas diarias deben elegirse una vez comprobadas las opciones y las condiciones.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Ruta e-MTB de Imlil a Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+E-MTB+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Aventura e-MTB en el Alto Atlas",
+                "description": "Dedica cuatro días a explorar los paisajes montañosos y las pistas rurales del Alto Atlas con asistencia eléctrica. El itinerario puede incluir ascensos seleccionados, pueblos y paisajes variados, con distancias adaptadas a la capacidad de las baterías, el desnivel, las posibilidades de recarga y la confianza del grupo en terrenos técnicos. Confirma las bicicletas y la asistencia antes del viaje.",
+                "image": {
+                  "src": "/assets/images/ebike-tour-atlas-mountains-morocco.webp",
+                  "alt": "Aventura e-MTB en el Alto Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+E-MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Escapada en bicicleta eléctrica por los pueblos de Imlil",
+                "description": "Disfruta de una escapada corta con asistencia eléctrica alrededor de Imlil, que combina etapas asequibles con tiempo para apreciar las montañas y la vida de los pueblos. El recorrido adecuado depende de la bicicleta, la experiencia, las pendientes y la superficie. Consulta la autonomía y las necesidades de recarga con antelación para que el programa sea cómodo y realista.",
+                "image": {
+                  "src": "/assets/images/group-ebike-tour-morocco.webp",
+                  "alt": "Escapada en bicicleta eléctrica por los pueblos de Imlil"
+                },
+                "href": "/contact?tour=Imlil+Village+E-Bike+Escape"
+              },
+              {
+                "kind": "card",
+                "title": "Escapada gravel de Imlil a Ouirgane",
+                "description": "Explora carreteras rurales y pistas gravel adecuadas en las estribaciones del Atlas durante un viaje de tres días entre zonas de distintos valles. El firme y las pendientes varían; la planificación debe considerar los neumáticos, la confianza al frenar, las subidas, los puntos de agua y la distancia entre servicios. El recorrido definitivo debe reflejar tu experiencia y el estado actual de las pistas.",
+                "image": {
+                  "src": "/assets/images/gravel-bike-atlas-mountains.webp",
+                  "alt": "Escapada gravel de Imlil a Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+Gravel+Escape"
+              },
+              {
+                "kind": "tour",
+                "id": "atlas-mountains-gravel-ride-4-day"
+              },
+              {
+                "kind": "card",
+                "title": "Viaje gravel de Marrakech a Imlil",
+                "description": "Combina una salida desde Marrakech con un breve viaje gravel hacia el Atlas, por carreteras y pistas elegidas para tu grupo. El itinerario debe considerar el tráfico cerca de la ciudad, los cambios de firme, el desnivel y la transición al terreno montañoso. Confirma los puntos de encuentro, los traslados y los tramos adecuados y seguros antes de salir.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Viaje gravel de Marrakech a Imlil"
+                },
+                "href": "/contact?tour=Marrakech+to+Imlil+Gravel+Journey"
+              },
+              {
+                "kind": "card",
+                "title": "Ruta de carretera por Imlil y el Atlas",
+                "description": "Descubre carreteras de montaña asfaltadas y los alrededores rurales de Imlil en una escapada adaptada a tu ritmo y experiencia en ascensos. El desnivel diario, el estado de las carreteras, el tráfico, el clima y la recuperación influyen en el recorrido. El itinerario debe identificar tramos apropiados y reservar tiempo suficiente para traslados y paradas entre etapas.",
+                "image": {
+                  "src": "/assets/images/road-cycling-tour-morocco.webp",
+                  "alt": "Ruta de carretera por Imlil y el Atlas"
+                },
+                "href": "/contact?tour=Imlil+and+Atlas+Road+Cycling+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Ruta por los puertos del Alto Atlas",
+                "description": "Planifica cuatro días de ciclismo de carretera por subidas y carreteras seleccionadas del Atlas. La ruta puede adaptarse a tu forma física, tus distancias diarias preferidas y tus ganas de ascender, con etapas realistas y tiempo para recuperarte. Revisa el estado de las carreteras, el tráfico, el clima estacional y las distancias de traslado antes de confirmar el itinerario.",
+                "image": {
+                  "src": "/assets/images/road-cycling-morocco.webp",
+                  "alt": "Ruta por los puertos del Alto Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+Mountain+Passes+Ride"
+              },
+              {
+                "kind": "tour",
+                "id": "private-road-cycling-tour-4-to-7-days"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "choose-a-cycling-experience-that-fits-the-mountain-terrain",
+            "title": "Elige una experiencia ciclista acorde con el terreno montañoso.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "TU BICICLETA. TU RUTA. TU RITMO."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "La ruta ideal depende de mucho más que la distancia. Los senderos técnicos requieren una técnica adecuada; las bicicletas eléctricas, un plan realista de autonomía; el gravel, neumáticos apropiados; y las etapas de carretera dependen de las subidas, el tráfico y las condiciones. Cuéntanos tus preferencias para estudiar qué opciones encajan con tu grupo antes de confirmar el itinerario."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Hablemos de tus planes ciclistas"
+              }
+            ],
+            "tone": "dark"
+          },
+          {
+            "id": "discover-more-of-the-high-atlas",
+            "title": "Descubre más del Alto Atlas",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "EXPLORA LAS ZONAS CERCANAS"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil puede formar parte de unas vacaciones ciclistas más amplias. Según la bicicleta elegida y el estado de las rutas, explora los valles cercanos o conecta la zona con un viaje que comience en Marrakech."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Imlil y Toubkal",
+                "description": "Descubre pueblos de montaña, cultivos en terrazas y vistas espectaculares alrededor de Imlil y el Toubkal. Elige senderos, rutas con asistencia eléctrica o carreteras adecuadas según tu experiencia y las condiciones sobre el terreno.",
+                "image": {
+                  "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+                  "alt": "Imlil y Toubkal"
+                },
+                "href": "/destinations/toubkal"
+              },
+              {
+                "kind": "card",
+                "title": "Valle de Ouirgane",
+                "description": "Un paisaje más tranquilo del Atlas, entre valles cultivados, pueblos y pistas rurales. Según las condiciones, puede ser apropiado para salidas MTB, e-MTB y gravel, o formar parte de un viaje más amplio de varios días.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Valle de Ouirgane"
+                }
+              },
+              {
+                "kind": "card",
+                "title": "Estribaciones del Alto Atlas",
+                "description": "Explora pistas de montaña y tramos asfaltados seleccionados, con desniveles variables y amplias panorámicas. La dificultad varía: planifica según la bicicleta, la experiencia del grupo y la temporada.",
+                "image": {
+                  "src": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+                  "alt": "Estribaciones del Alto Atlas"
+                },
+                "href": "/destinations/atlas-mountains"
+              },
+              {
+                "kind": "card",
+                "title": "Marrakech y sus alrededores rurales",
+                "description": "Utiliza Marrakech como punto de partida de salidas cortas o de un viaje más largo hacia el Atlas. Confirma el punto de salida, los traslados, el tráfico y la superficie de la ruta para la disciplina elegida.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Marrakech y sus alrededores rurales"
+                },
+                "href": "/destinations/marrakech"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "make-time-for-the-villages-valleys-and-mountain-views",
+            "title": "Reserva tiempo para los pueblos, los valles y las vistas de montaña.",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/group-cycling-atlas-mountains.webp",
+                "alt": "Ciclistas explorando el Alto Atlas de Marruecos"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "La experiencia de pedalear cerca de Imlil no se mide solo en kilómetros. Una salida puede llevarte por valles cultivados, pueblos de montaña y paisajes que cambian en cada curva. Reservar tiempo para las pausas y las experiencias locales puede hacer que el viaje sea más gratificante que recorrer las etapas con prisas."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Una buena planificación hace posibles esos momentos. Considera la disciplina, el esfuerzo diario, los traslados, el alojamiento, el equipamiento, las condiciones de la temporada y las preferencias de todos. Tanto si eliges MTB, e-MTB, gravel o carretera, el itinerario debe basarse en rutas apropiadas y tiempos de viaje realistas."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/about",
+                "text": "Conoce nuestra forma de trabajar"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "a-practical-plan-for-your-preferred-style-of-cycling",
+            "title": "Un plan práctico para tu estilo de ciclismo preferido.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PLANIFICA CON CONOCIMIENTO LOCAL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Las rutas varían en la región montañosa, por lo que el itinerario debe considerar tu estilo de ciclismo, tus capacidades y las condiciones en tus fechas de viaje. Comenta los detalles prácticos antes de finalizar la organización."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Elección de disciplinas",
+                "description": "Compara MTB, e-MTB, gravel y carretera según las superficies y la experiencia que busques."
+              },
+              {
+                "kind": "card",
+                "title": "Rutas adaptadas a ti",
+                "description": "Comenta la forma física, la técnica, la distancia diaria y el desnivel apropiados para tu grupo."
+              },
+              {
+                "kind": "card",
+                "title": "Logística realista",
+                "description": "Considera los traslados, la configuración de la bicicleta, el alojamiento, el equipaje y, cuando proceda, las necesidades de batería."
+              },
+              {
+                "kind": "card",
+                "title": "Tiempo para explorar",
+                "description": "Reserva tiempo para los paisajes, las paradas en pueblos, el descanso y los cambios de condiciones."
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-valley-cycling-frequently-asked-questions",
+            "title": "Ciclismo en el valle de Imlil: preguntas frecuentes",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "Encuentra respuestas a preguntas habituales sobre disciplinas, rutas y planificación de una salida cerca de Imlil. Contáctanos con tus fechas y preferencias para comentar un itinerario más específico."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=details",
+                "text": "Pregúntanos sobre tu viaje"
+              },
+              {
+                "kind": "faq",
+                "question": "¿Qué estilos de ciclismo puedo practicar cerca de Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Según el recorrido, las condiciones y tu experiencia, puedes plantear opciones de MTB, e-MTB, gravel y carretera. El acceso a los senderos, las superficies, las pendientes y el tráfico varían en la zona, por lo que el itinerario debe ajustarse a la bicicleta y a la modalidad elegida."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "¿Es Imlil adecuado para ciclistas principiantes?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Algunas carreteras fáciles o pistas seleccionadas pueden ser adecuadas para ciclistas recreativos, mientras que los senderos técnicos, las subidas pronunciadas y las superficies accidentadas requieren más experiencia. Comparte tu distancia habitual, forma física y confianza al manejar la bicicleta para estudiar un recorrido apropiado. No todos los senderos de montaña son adecuados para todos los ciclistas o bicicletas."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "¿Cuál es la mejor época para pedalear cerca de Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "La primavera y el otoño suelen ser épocas agradables en muchas rutas de baja y media altitud, pero las condiciones dependen de la altitud y del itinerario. En zonas elevadas puede hacer frío o nevar y en verano pueden subir las temperaturas de los valles bajos. Comprueba las condiciones de tus fechas y de la ruta prevista antes de confirmar el viaje."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "¿Puedo combinar MTB, e-MTB, gravel y carretera en unas vacaciones?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Es posible plantear unas vacaciones mixtas si las zonas de práctica, las bicicletas disponibles, los traslados y las preferencias del grupo son compatibles. Las distintas disciplinas requieren firmes y equipamiento diferentes; consulta el orden de las actividades, la logística de las bicicletas y las distancias diarias antes de fijar el itinerario."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "¿Qué debo tener en cuenta para una ruta e-MTB?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "La capacidad de la batería, el desnivel, el nivel de asistencia, el peso del ciclista, la temperatura, el terreno y las posibilidades de recarga influyen en la autonomía. El plan debe incluir un margen suficiente de batería y etapas realistas. Confirma la bicicleta y los servicios de apoyo antes de emprender rutas más largas o remotas."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "¿Puedo organizar unas vacaciones ciclistas privadas?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Puedes solicitar un viaje privado para amigos, parejas o grupos que viajan juntos. Comparte las fechas, el tamaño del grupo, la disciplina, la experiencia y las preferencias de alojamiento. Estos datos permiten identificar rutas adecuadas y los detalles prácticos que hay que confirmar."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "ready-to-explore-the-high-atlas-by-bike",
+            "title": "¿Listo para explorar el Alto Atlas en bicicleta?",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/atlas-mountains-bike-trip-from-marrakech.webp",
+                "alt": "Ciclismo entre paisajes montañosos del Atlas marroquí"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "TU PRÓXIMA AVENTURA EN IMLIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Cuéntanos cuándo te gustaría viajar, qué modalidad prefieres y de cuánto tiempo dispones. Podemos empezar a estudiar las rutas apropiadas alrededor de Imlil, los valles cercanos y la región del Atlas."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Planifica tus vacaciones en Imlil"
+              },
+              {
+                "kind": "link",
+                "href": "/destinations",
+                "text": "Explora todos los destinos"
+              }
+            ],
+            "tone": "dark"
+          }
+        ],
+        "topic": "Destinos"
+      }
+    }
+  },
+  "it": {
+    "ui": {
+      "seoTitle": "Tour in bici nella valle di Imlil | Guida locale",
+      "seoDescription": "Scopri gli itinerari della valle di Imlil in Marocco, dai sentieri MTB alle piste dei villaggi e ai viaggi in e-bike. Confronta i tour con guide locali.",
+      "focus": "Tema",
+      "inGuide": "In questa guida",
+      "planning": "Pianificazione",
+      "privateRides": "Tour privati su richiesta",
+      "expertise": "Esperienza locale",
+      "explore": "Scopri l’esperienza",
+      "plan": "Pianifica un tour privato",
+      "enquire": "Richiedi informazioni sul tour",
+      "more": "Scopri di più",
+      "table": "Tabella",
+      "moreKnowledge": "Altra esperienza locale",
+      "moreWays": "Scopri altri modi di pedalare.",
+      "allGuides": "Tutte le guide ciclistiche",
+      "readGuide": "Leggi la guida",
+      "closingKicker": "Il tuo Marocco, a modo tuo",
+      "closingTitle": "Scopri il Marocco a modo tuo.",
+      "closingDescription": "Comunicaci date, stile di ciclismo e destinazioni preferite. Parliamo di un viaggio privato in bicicletta.",
+      "imlilGuide": "Guida della valle di Imlil",
+      "related": [
+        [
+          "Sentieri MTB dell’Atlante",
+          "Pedala sui sentieri MTB dell’Atlante in Marocco con guide locali, tra passi, villaggi berberi, singletrack tecnici e discese di terra rossa.",
+          "MTB"
+        ],
+        [
+          "Tour MTB sulle montagne dell’Atlante",
+          "Esplora le montagne dell’Atlante in mountain bike.",
+          "MTB"
+        ],
+        [
+          "Tour su strada nell’Atlante marocchino",
+          "Scopri il ciclismo guidato su strada nell’Atlante marocchino, tra strade panoramiche dell’Alto Atlante, salite montane e percorsi attorno a Marrakech.",
+          "Bici da strada"
+        ]
+      ]
+    },
+    "guides": {
+      "/destinations/imlil": {
+        "path": "/destinations/imlil",
+        "slug": "imlil",
+        "kind": "guide",
+        "title": "Tour in bicicletta nella valle di Imlil, Marocco",
+        "description": "Esplora Imlil e la regione del Toubkal in MTB, e-MTB, gravel o bici da strada.",
+        "image": {
+          "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+          "alt": "Paesaggio ciclistico montano nei dintorni di Imlil, nell’Alto Atlante marocchino"
+        },
+        "sections": [
+          {
+            "id": "one-mountain-region-different-ways-to-experience-it-by-bike",
+            "title": "Una regione montuosa, tanti modi per scoprirla in bicicletta.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PEDALA NELLA VALLE DI IMLIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil sorge in uno straordinario paesaggio montuoso, tra coltivazioni terrazzate, villaggi tradizionali e pendii accidentati dell’Alto Atlante. La zona può essere il punto di partenza per diverse esperienze ciclistiche, dai sentieri tecnici in MTB alle salite con assistenza elettrica, dalle uscite gravel ai percorsi su strade asfaltate adatte. La scelta migliore dipende dall’itinerario, dalla stagione e dal tipo di ciclismo che preferisci."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Un buon itinerario nasce da un confronto sincero su forma fisica, abilità di guida, tipo di bici, distanze giornaliere e tempo disponibile. I percorsi MTB ed enduro possono includere fondi accidentati o tecnici; i programmi e-MTB devono tenere conto della batteria; il gravel dipende dalle condizioni delle piste; le tappe su strada devono considerare dislivello, traffico e condizioni dell’asfalto. Questi dettagli aiutano a rendere il programma adatto al gruppo."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Puoi iniziare con una breve uscita locale oppure valutare un viaggio più lungo che colleghi diverse valli e aree ciclistiche. Il tempo per trasferimenti, recupero, soste nei villaggi e cambiamenti delle condizioni in montagna va previsto fin dall’inizio."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/destinations/atlas-mountains",
+                "text": "Esplora le montagne dell’Atlante"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-tours",
+            "title": "Tour MTB, e-MTB, gravel e su strada nei dintorni di Imlil",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "SCEGLI IL TUO STILE DI CICLISMO"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Scopri diverse idee di viaggio in bicicletta nella valle di Imlil e sui vicini percorsi dell’Atlante. Le durate sono indicative; itinerario definitivo, servizi inclusi, disponibilità e tappe giornaliere devono essere confermati per le tue date e il tuo gruppo."
+                ]
+              },
+              {
+                "kind": "tour",
+                "id": "mtb-tour-atlas-mountains-2-day"
+              },
+              {
+                "kind": "card",
+                "title": "Avventura MTB ai piedi del Toubkal",
+                "description": "Dedica tre giorni alla scoperta di itinerari MTB selezionati ai piedi del Toubkal. Un viaggio di più giorni può coniugare sentieri, paesaggi montani e soste nei villaggi, adattando distanze e difficoltà tecnica al gruppo. L’accessibilità e le condizioni dei sentieri vanno verificate prima della conferma, soprattutto sui tratti ripidi o rocciosi.",
+                "image": {
+                  "src": "/assets/images/singletrack-mtb-atlas-mountains.webp",
+                  "alt": "Avventura MTB ai piedi del Toubkal"
+                },
+                "href": "/contact?tour=Toubkal+Foothills+MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Tour enduro nella valle di Imlil",
+                "description": "Per chi cerca un’esperienza più tecnica, questa proposta enduro di due giorni privilegia discese selezionate e sentieri accidentati nei dintorni di Imlil. La scelta dipende da esperienza, configurazione della bici, forma fisica e sicurezza su terreni friabili o esposti. Prima di decidere, confrontati sulle difficoltà, sui trasferimenti o sull’assistenza con veicolo, se disponibile, e sulle tappe alternative.",
+                "image": {
+                  "src": "/assets/images/enduro-morrocco-cycling-tour.webp",
+                  "alt": "Tour enduro nella valle di Imlil"
+                },
+                "href": "/contact?tour=Imlil+Valley+Enduro+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Tour e-MTB da Imlil a Ouirgane",
+                "description": "Esplora l’Atlante in mountain bike elettrica lungo un viaggio che collega percorsi selezionati nelle valli di Imlil e Ouirgane. L’assistenza elettrica agevola le salite, ma occorre considerare fondo, dislivello, autonomia, ricarica e capacità di tutti i partecipanti. Le tappe giornaliere vanno scelte dopo aver verificato percorsi e condizioni.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Tour e-MTB da Imlil a Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+E-MTB+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Avventura e-MTB nell’Alto Atlante",
+                "description": "Dedica quattro giorni ai paesaggi montani e alle piste rurali dell’Alto Atlante con assistenza elettrica. Il programma può comprendere salite selezionate, passaggi nei villaggi e paesaggi variegati, con distanze adeguate alla capacità delle batterie, al dislivello, alle possibilità di ricarica e alla sicurezza del gruppo sui terreni tecnici. Conferma bici e assistenza prima del viaggio.",
+                "image": {
+                  "src": "/assets/images/ebike-tour-atlas-mountains-morocco.webp",
+                  "alt": "Avventura e-MTB nell’Alto Atlante"
+                },
+                "href": "/contact?tour=High+Atlas+E-MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Fuga in e-bike tra i villaggi di Imlil",
+                "description": "Goditi una breve vacanza con assistenza elettrica nei dintorni di Imlil, tra tappe accessibili, panorami montani e vita dei villaggi. Il percorso adatto dipende dalla bici, dall’esperienza, dalle pendenze e dal fondo. Valuta in anticipo autonomia e necessità di ricarica per un programma confortevole e realistico.",
+                "image": {
+                  "src": "/assets/images/group-ebike-tour-morocco.webp",
+                  "alt": "Fuga in e-bike tra i villaggi di Imlil"
+                },
+                "href": "/contact?tour=Imlil+Village+E-Bike+Escape"
+              },
+              {
+                "kind": "card",
+                "title": "Fuga gravel da Imlil a Ouirgane",
+                "description": "Esplora strade rurali e piste gravel adatte ai piedi dell’Atlante durante un viaggio di tre giorni tra diverse valli. Fondi e pendenze possono variare: pianifica tenendo conto degli pneumatici, della sicurezza in frenata, delle salite, dei punti d’acqua e delle distanze tra i servizi. Il percorso finale deve riflettere la tua esperienza e lo stato attuale delle piste.",
+                "image": {
+                  "src": "/assets/images/gravel-bike-atlas-mountains.webp",
+                  "alt": "Fuga gravel da Imlil a Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+Gravel+Escape"
+              },
+              {
+                "kind": "tour",
+                "id": "atlas-mountains-gravel-ride-4-day"
+              },
+              {
+                "kind": "card",
+                "title": "Viaggio gravel da Marrakech a Imlil",
+                "description": "Parti da Marrakech per un breve viaggio gravel verso l’Atlante, su strade e piste selezionate per il tuo gruppo. Il percorso deve considerare il traffico vicino alla città, le variazioni del fondo, il dislivello e il passaggio al terreno montuoso. Conferma i punti d’incontro, i trasferimenti e i tratti sicuri e adatti prima della partenza.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Viaggio gravel da Marrakech a Imlil"
+                },
+                "href": "/contact?tour=Marrakech+to+Imlil+Gravel+Journey"
+              },
+              {
+                "kind": "card",
+                "title": "Tour su strada a Imlil e nell’Atlante",
+                "description": "Scopri le strade asfaltate di montagna e la campagna attorno a Imlil in una vacanza su strada pensata per il tuo ritmo e la tua esperienza in salita. Dislivello giornaliero, stato delle strade, traffico, meteo e recupero influiscono sul percorso. L’itinerario deve individuare tratti appropriati e prevedere tempo per trasferimenti e soste tra le tappe.",
+                "image": {
+                  "src": "/assets/images/road-cycling-tour-morocco.webp",
+                  "alt": "Tour su strada a Imlil e nell’Atlante"
+                },
+                "href": "/contact?tour=Imlil+and+Atlas+Road+Cycling+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Sui passi dell’Alto Atlante in bici",
+                "description": "Organizza quattro giorni di ciclismo su strada dedicati a strade montane e salite selezionate nell’Atlante. Il percorso può essere adattato alla forma fisica, alle distanze preferite e alla voglia di affrontare dislivelli, con tappe realistiche e tempo per recuperare. Verifica stato delle strade, traffico, meteo stagionale e distanze di trasferimento prima della conferma.",
+                "image": {
+                  "src": "/assets/images/road-cycling-morocco.webp",
+                  "alt": "Sui passi dell’Alto Atlante in bici"
+                },
+                "href": "/contact?tour=High+Atlas+Mountain+Passes+Ride"
+              },
+              {
+                "kind": "tour",
+                "id": "private-road-cycling-tour-4-to-7-days"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "choose-a-cycling-experience-that-fits-the-mountain-terrain",
+            "title": "Scegli un’esperienza ciclistica adatta al terreno montuoso.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "LA TUA BICI. IL TUO PERCORSO. IL TUO RITMO."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "L’uscita giusta dipende da molto più della distanza. I sentieri tecnici richiedono capacità di guida adeguate, le bici elettriche un piano realistico per la batteria, il gravel pneumatici appropriati e le tappe su strada dipendono da salite, traffico e condizioni. Comunica le tue preferenze per valutare le opzioni adatte al gruppo prima di confermare l’itinerario."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Parliamo dei tuoi progetti in bicicletta"
+              }
+            ],
+            "tone": "dark"
+          },
+          {
+            "id": "discover-more-of-the-high-atlas",
+            "title": "Scopri di più dell’Alto Atlante",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "ESPLORA LE AREE VICINE"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil può essere una delle tappe di una vacanza ciclistica più ampia. A seconda della bici e delle condizioni dei percorsi, esplora le valli vicine oppure collega la zona a un viaggio con partenza da Marrakech."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Imlil e Toubkal",
+                "description": "Scopri villaggi montani, campi terrazzati e panorami spettacolari attorno a Imlil e nella regione del Toubkal. Scegli sentieri, percorsi assistiti o strade adatte secondo la tua esperienza e le condizioni sul terreno.",
+                "image": {
+                  "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+                  "alt": "Imlil e Toubkal"
+                },
+                "href": "/destinations/toubkal"
+              },
+              {
+                "kind": "card",
+                "title": "Valle di Ouirgane",
+                "description": "Un paesaggio più tranquillo dell’Atlante, con valli coltivate, villaggi e piste rurali. Secondo le condizioni dei percorsi, può prestarsi a uscite MTB, e-MTB e gravel oppure a un viaggio più lungo di più giorni.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Valle di Ouirgane"
+                }
+              },
+              {
+                "kind": "card",
+                "title": "Pendici dell’Alto Atlante",
+                "description": "Esplora piste montane e strade asfaltate selezionate, con dislivelli variabili e ampi panorami. La difficoltà varia: pianifica in base al tipo di bici, all’esperienza del gruppo e alla stagione.",
+                "image": {
+                  "src": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+                  "alt": "Pendici dell’Alto Atlante"
+                },
+                "href": "/destinations/atlas-mountains"
+              },
+              {
+                "kind": "card",
+                "title": "Marrakech e la campagna circostante",
+                "description": "Usa Marrakech come punto di partenza per brevi uscite o un viaggio più lungo verso l’Atlante. Conferma il luogo di partenza, i trasferimenti, il traffico e il fondo in base alla disciplina scelta.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Marrakech e la campagna circostante"
+                },
+                "href": "/destinations/marrakech"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "make-time-for-the-villages-valleys-and-mountain-views",
+            "title": "Concediti il tempo per villaggi, valli e panorami di montagna.",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/group-cycling-atlas-mountains.webp",
+                "alt": "Ciclisti alla scoperta dell’Alto Atlante in Marocco"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "L’esperienza di pedalare attorno a Imlil non si misura soltanto in chilometri. Un’uscita può attraversare valli coltivate, insediamenti montani e paesaggi che cambiano ad ogni curva. Lasciare spazio a pause ed esperienze locali può rendere il viaggio più gratificante che percorrere in fretta una serie di tappe."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Una buona pianificazione rende possibili questi momenti. Considera disciplina, sforzo quotidiano, trasferimenti, pernottamenti, attrezzatura, condizioni stagionali e preferenze di tutti. Che tu scelga MTB, e-MTB, gravel o strada, l’itinerario deve basarsi su percorsi adatti e tempi di viaggio realistici."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/about",
+                "text": "Scopri il nostro approccio"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "a-practical-plan-for-your-preferred-style-of-cycling",
+            "title": "Un piano concreto per il tuo stile di ciclismo preferito.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PIANIFICA CON L’ESPERIENZA LOCALE"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "I percorsi variano nella regione montuosa: l’itinerario deve quindi considerare il tuo stile, le capacità e le condizioni nelle date del viaggio. Discuti gli aspetti pratici prima di finalizzare l’organizzazione."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Scelta delle discipline",
+                "description": "Confronta MTB, e-MTB, gravel e strada secondo i fondi e l’esperienza che desideri."
+              },
+              {
+                "kind": "card",
+                "title": "Percorsi su misura",
+                "description": "Valuta forma fisica, abilità di guida, distanza giornaliera e dislivello adatti al gruppo."
+              },
+              {
+                "kind": "card",
+                "title": "Logistica realistica",
+                "description": "Considera trasferimenti, configurazione della bici, alloggi, bagagli ed eventuali esigenze della batteria."
+              },
+              {
+                "kind": "card",
+                "title": "Tempo per esplorare",
+                "description": "Prevedi tempo per panorami montani, soste nei villaggi, riposo e cambiamenti delle condizioni."
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-valley-cycling-frequently-asked-questions",
+            "title": "Ciclismo nella valle di Imlil: domande frequenti",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "Trova risposte alle domande più comuni su discipline, percorsi e pianificazione di un’uscita nei dintorni di Imlil. Contattaci con date e preferenze per discutere un itinerario più specifico."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=details",
+                "text": "Chiedici del tuo viaggio"
+              },
+              {
+                "kind": "faq",
+                "question": "Quali stili di ciclismo posso praticare attorno a Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "A seconda del percorso, delle condizioni attuali e della tua esperienza, puoi valutare mountain bike, e-MTB, gravel e bici da strada. Accesso ai sentieri, fondi, pendenze e traffico differiscono nella zona: l’itinerario va adattato alla bici e allo stile scelti."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Imlil è adatta ai ciclisti principianti?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Alcune strade più facili o piste selezionate possono essere adatte ai ciclisti amatoriali, mentre sentieri tecnici, salite ripide e fondi accidentati richiedono più esperienza. Comunica le tue distanze abituali, la forma fisica e la sicurezza nella guida per individuare un percorso appropriato. Non tutti i sentieri montani sono adatti a tutti i ciclisti o tutte le bici."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Qual è il periodo migliore per pedalare attorno a Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Primavera e autunno sono spesso piacevoli su molti percorsi a bassa e media quota, ma le condizioni dipendono da altitudine e itinerario. In quota può fare freddo o nevicare e in estate le temperature possono salire nelle valli più basse. Verifica le condizioni delle date di viaggio e del percorso previsto prima di confermarlo."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Posso combinare MTB, e-MTB, gravel e strada in un’unica vacanza?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Una vacanza ciclistica mista può essere possibile se le zone, le bici disponibili, i trasferimenti e le preferenze del gruppo sono compatibili. Le discipline richiedono fondi e attrezzature differenti: discuti l’ordine delle attività, la logistica delle bici e le distanze giornaliere prima di definire l’itinerario."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Cosa devo considerare per un’uscita e-MTB?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Capacità della batteria, dislivello, livello di assistenza, peso del ciclista, temperatura, terreno e possibilità di ricarica incidono sull’autonomia. Il programma deve includere un’adeguata riserva di batteria e tappe realistiche. Conferma la bici e i servizi di assistenza prima di affrontare percorsi più lunghi o remoti."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Posso organizzare una vacanza ciclistica privata?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Puoi richiedere un viaggio privato per amici, coppie o gruppi. Comunica date, numero di persone, disciplina, esperienza e preferenze di alloggio. Questi dettagli aiutano a individuare i percorsi adatti e gli aspetti pratici da confermare."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "ready-to-explore-the-high-atlas-by-bike",
+            "title": "Pronto a esplorare l’Alto Atlante in bicicletta?",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/atlas-mountains-bike-trip-from-marrakech.webp",
+                "alt": "Ciclismo tra i paesaggi montani dell’Atlante marocchino"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "LA TUA PROSSIMA AVVENTURA A IMLIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Dicci quando vorresti viaggiare, quale disciplina preferisci e quanto tempo hai a disposizione. Potremo valutare percorsi adatti attorno a Imlil, nelle valli vicine e nel resto dell’Atlante."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Organizza la tua vacanza a Imlil"
+              },
+              {
+                "kind": "link",
+                "href": "/destinations",
+                "text": "Esplora tutte le destinazioni"
+              }
+            ],
+            "tone": "dark"
+          }
+        ],
+        "topic": "Destinazioni"
+      }
+    }
+  },
+  "de": {
+    "ui": {
+      "seoTitle": "Radtouren im Imlil-Tal | Lokaler Radguide",
+      "seoDescription": "Entdecke Routen im Imlil-Tal in Marokko, von MTB-Trails über Dorfpisten bis zu E-Bike-Reisen. Vergleiche Touren mit lokalen Guides.",
+      "focus": "Thema",
+      "inGuide": "In diesem Guide",
+      "planning": "Planung",
+      "privateRides": "Private Radtouren auf Anfrage",
+      "expertise": "Lokales Wissen",
+      "explore": "Erlebnis entdecken",
+      "plan": "Private Radtour planen",
+      "enquire": "Diese Tour anfragen",
+      "more": "Mehr entdecken",
+      "table": "Tabelle",
+      "moreKnowledge": "Mehr lokales Wissen",
+      "moreWays": "Entdecke weitere Möglichkeiten zum Radfahren.",
+      "allGuides": "Alle Radführer",
+      "readGuide": "Guide lesen",
+      "closingKicker": "Dein Marokko, dein Tempo",
+      "closingTitle": "Entdecke Marokko auf deine Art.",
+      "closingDescription": "Teile uns deine Reisedaten, deinen Fahrstil und deine Reiseziele mit. Lass uns eine private Radreise besprechen.",
+      "imlilGuide": "Radguide Imlil-Tal",
+      "related": [
+        [
+          "Mountainbike-Trails im Atlas",
+          "Entdecke mit lokalen Guides die MTB-Trails im marokkanischen Atlas, von hohen Pässen und Berberdörfern bis zu technischen Singletrails und Abfahrten auf roter Erde.",
+          "Mountainbike"
+        ],
+        [
+          "MTB-Touren im Atlasgebirge",
+          "Erkunde das Atlasgebirge mit dem Mountainbike.",
+          "Mountainbike"
+        ],
+        [
+          "Rennradtouren im marokkanischen Atlas",
+          "Entdecke geführte Rennradtouren im marokkanischen Atlas, Panoramastraßen im Hohen Atlas, Berganstiege und Strecken rund um Marrakesch.",
+          "Rennrad"
+        ]
+      ]
+    },
+    "guides": {
+      "/destinations/imlil": {
+        "path": "/destinations/imlil",
+        "slug": "imlil",
+        "kind": "guide",
+        "title": "Radtouren im Imlil-Tal in Marokko",
+        "description": "Entdecke Imlil und die Toubkal-Region mit MTB, E-MTB, Gravelbike oder Rennrad.",
+        "image": {
+          "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+          "alt": "Mountainbike-Landschaft rund um Imlil im marokkanischen Hohen Atlas"
+        },
+        "sections": [
+          {
+            "id": "one-mountain-region-different-ways-to-experience-it-by-bike",
+            "title": "Eine Bergregion. Viele Möglichkeiten, sie mit dem Rad zu erleben.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "MIT DEM RAD DURCH DAS IMLIL-TAL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil liegt in einer eindrucksvollen Berglandschaft mit Terrassenfeldern, traditionellen Siedlungen und schroffen Hängen im Hohen Atlas. Die Region ist ein Ausgangspunkt für verschiedene Raderlebnisse: technische Mountainbike-Trails, elektrisch unterstützte Anstiege, Gravel-Ausflüge und Rennradtouren auf geeigneten asphaltierten Strecken. Die beste Wahl hängt von der Route, der Jahreszeit und deinem bevorzugten Fahrstil ab."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Eine gute Route beginnt mit einem offenen Gespräch über Kondition, Fahrtechnik, Fahrradtyp, Tagesdistanzen und verfügbare Zeit. MTB- und Enduro-Strecken können uneben oder technisch sein; bei E-MTB-Touren ist die Akkunutzung einzuplanen; Gravel-Fahrten hängen vom Zustand der Pisten ab; beim Rennrad sind Höhenunterschiede, Verkehr und Straßenbelag zu berücksichtigen. Diese Details helfen, die Planung praktikabel auf deine Gruppe abzustimmen."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Du kannst mit einer kurzen Tour vor Ort beginnen oder eine längere Reise durch ausgewählte Täler und Radregionen planen. Zeit für Transfers, Erholung, Dorfbesuche und wechselnde Bergbedingungen sollte von Anfang an eingeplant werden."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/destinations/atlas-mountains",
+                "text": "Entdecke das Atlasgebirge"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-tours",
+            "title": "MTB-, E-MTB-, Gravel- und Rennradtouren rund um Imlil",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "WÄHLE DEINEN FAHRSTIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Entdecke vielfältige Ideen für Radreisen im Imlil-Tal und auf benachbarten Atlasrouten. Die Reisedauer dient als Ausgangspunkt; die endgültige Route, Leistungen, Verfügbarkeit und Tagesetappen müssen für deinen Reisetermin und deine Gruppe bestätigt werden."
+                ]
+              },
+              {
+                "kind": "tour",
+                "id": "mtb-tour-atlas-mountains-2-day"
+              },
+              {
+                "kind": "card",
+                "title": "MTB-Abenteuer am Fuße des Toubkal",
+                "description": "Erkunde drei Tage lang ausgewählte Mountainbike-Strecken am Fuße des Toubkal. Eine mehrtägige Tour verbindet Trailfahren, Berglandschaften und Dorfbesuche, wobei Distanzen und technische Schwierigkeit an die Gruppe angepasst werden können. Vor Bestätigung der Route sollten die Zugänglichkeit und der Zustand der Trails geprüft werden, besonders bei steilen oder felsigen Passagen.",
+                "image": {
+                  "src": "/assets/images/singletrack-mtb-atlas-mountains.webp",
+                  "alt": "MTB-Abenteuer am Fuße des Toubkal"
+                },
+                "href": "/contact?tour=Toubkal+Foothills+MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Enduro-Tour im Imlil-Tal",
+                "description": "Für Fahrer, die ein technisch anspruchsvolleres Erlebnis suchen, konzentriert sich dieses zweitägige Enduro-Konzept auf ausgewählte Abfahrten und raue Bergtrails rund um Imlil. Die Streckenwahl hängt von Erfahrung, Bike-Setup, Kondition und Sicherheit auf losem oder ausgesetztem Gelände ab. Besprich die Schwierigkeit der Trails, verfügbare Transfers oder Fahrzeugunterstützung sowie Alternativetappen, bevor die Route festgelegt wird.",
+                "image": {
+                  "src": "/assets/images/enduro-morrocco-cycling-tour.webp",
+                  "alt": "Enduro-Tour im Imlil-Tal"
+                },
+                "href": "/contact?tour=Imlil+Valley+Enduro+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "E-MTB-Tour von Imlil nach Ouirgane",
+                "description": "Erkunde den Atlas mit dem E-Mountainbike auf einer Reise, die ausgewählte Talrouten rund um Imlil und Ouirgane verbindet. Elektrische Unterstützung erleichtert das Bergauffahren, dennoch müssen Untergrund, Höhenmeter, Akkureichweite, Lademöglichkeiten und die Fähigkeiten aller Teilnehmer berücksichtigt werden. Wähle die Tagesetappen nach Prüfung möglicher Strecken und Bedingungen.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "E-MTB-Tour von Imlil nach Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+E-MTB+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "E-MTB-Abenteuer im Hohen Atlas",
+                "description": "Erkunde vier Tage lang die Berglandschaften und ländlichen Pisten des Hohen Atlas mit elektrischer Unterstützung. Die Tour kann ausgewählte Anstiege, Dorfrouten und abwechslungsreiche Landschaften umfassen. Die Tagesdistanzen werden an Akkukapazität, Höhenmeter, Lademöglichkeiten und die Sicherheit der Gruppe im technischen Gelände angepasst. Kläre die Fahrrad- und Unterstützungsleistungen vor der Reise.",
+                "image": {
+                  "src": "/assets/images/ebike-tour-atlas-mountains-morocco.webp",
+                  "alt": "E-MTB-Abenteuer im Hohen Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+E-MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "E-Bike-Auszeit in den Dörfern von Imlil",
+                "description": "Genieße einen kürzeren Radurlaub mit elektrischer Unterstützung rund um Imlil, zwischen überschaubaren Etappen, Bergblicken und Dorfleben. Eine geeignete Route hängt vom Rad, Fahrerfahrung, Steigungen und Untergrund ab. Besprich Akkureichweite und Ladebedarf im Voraus, damit die Tour angenehm und realistisch bleibt.",
+                "image": {
+                  "src": "/assets/images/group-ebike-tour-morocco.webp",
+                  "alt": "E-Bike-Auszeit in den Dörfern von Imlil"
+                },
+                "href": "/contact?tour=Imlil+Village+E-Bike+Escape"
+              },
+              {
+                "kind": "card",
+                "title": "Gravel-Auszeit von Imlil nach Ouirgane",
+                "description": "Erkunde auf einer dreitägigen Reise durch ausgewählte Talgebiete ländliche Straßen und geeignete Gravelpisten am Fuße des Atlas. Untergrund und Steigungen variieren; bei der Planung zählen Reifenwahl, Bremssicherheit, Anstiege, Wasserstopps und Entfernungen zwischen Versorgungsmöglichkeiten. Die endgültige Route sollte deiner Erfahrung und dem aktuellen Zustand der Pisten entsprechen.",
+                "image": {
+                  "src": "/assets/images/gravel-bike-atlas-mountains.webp",
+                  "alt": "Gravel-Auszeit von Imlil nach Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+Gravel+Escape"
+              },
+              {
+                "kind": "tour",
+                "id": "atlas-mountains-gravel-ride-4-day"
+              },
+              {
+                "kind": "card",
+                "title": "Gravelreise von Marrakesch nach Imlil",
+                "description": "Starte in Marrakesch zu einer kurzen Gravelreise in Richtung Atlas auf Straßen und Pisten, die für deine Gruppe ausgewählt werden. Berücksichtige den Verkehr nahe der Stadt, wechselnde Untergründe, Höhenmeter und den Übergang ins Gebirge. Bestätige vor der Abfahrt Treffpunkte, Transfers und sichere, geeignete Fahrabschnitte.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Gravelreise von Marrakesch nach Imlil"
+                },
+                "href": "/contact?tour=Marrakech+to+Imlil+Gravel+Journey"
+              },
+              {
+                "kind": "card",
+                "title": "Rennradtour durch Imlil und den Atlas",
+                "description": "Entdecke asphaltierte Bergstraßen und das Umland von Imlil auf einem Rennradurlaub, der deinem Tempo und deiner Bergerfahrung entspricht. Tägliche Höhenmeter, Straßenzustand, Verkehr, Wetter und Regeneration beeinflussen die Strecke. Die Tour sollte geeignete Straßenabschnitte und genügend Zeit für Transfers und Pausen zwischen Etappen vorsehen.",
+                "image": {
+                  "src": "/assets/images/road-cycling-tour-morocco.webp",
+                  "alt": "Rennradtour durch Imlil und den Atlas"
+                },
+                "href": "/contact?tour=Imlil+and+Atlas+Road+Cycling+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Rennradtour über die Pässe des Hohen Atlas",
+                "description": "Plane eine viertägige Rennradreise auf ausgewählten Bergstraßen und Anstiegen im Atlas. Die Strecke lässt sich an deine Kondition, bevorzugten Tagesdistanzen und Lust auf Höhenmeter anpassen, mit realistischen Etappen und Erholungszeit. Prüfe Straßenzustand, Verkehr, saisonales Wetter und Transferdistanzen, bevor die Route bestätigt wird.",
+                "image": {
+                  "src": "/assets/images/road-cycling-morocco.webp",
+                  "alt": "Rennradtour über die Pässe des Hohen Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+Mountain+Passes+Ride"
+              },
+              {
+                "kind": "tour",
+                "id": "private-road-cycling-tour-4-to-7-days"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "choose-a-cycling-experience-that-fits-the-mountain-terrain",
+            "title": "Wähle ein Raderlebnis, das zum Berggelände passt.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "DEIN RAD. DEINE ROUTE. DEIN TEMPO."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Die passende Tour hängt von mehr als der Distanz ab. Technische Trails erfordern geeignete Fahrtechnik, E-Bikes einen realistischen Akkuplan, Gravel-Strecken die passenden Reifen und Rennradetappen hängen von Anstiegen, Verkehr und Bedingungen ab. Teile uns deine Vorstellungen mit, damit wir vor der Routenbestätigung die passenden Möglichkeiten für deine Gruppe besprechen können."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Besprich deine Radreisepläne"
+              }
+            ],
+            "tone": "dark"
+          },
+          {
+            "id": "discover-more-of-the-high-atlas",
+            "title": "Entdecke mehr vom Hohen Atlas",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "ERKUNDE DIE UMLIEGENDEN REGIONEN"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil kann Teil eines größeren Radurlaubs sein. Je nach gewähltem Rad und Streckenbedingungen kannst du nahe gelegene Täler erkunden oder die Region mit einer Reise ab Marrakesch verbinden."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Imlil und Toubkal",
+                "description": "Entdecke die Bergdörfer, Terrassenfelder und spektakulären Ausblicke rund um Imlil und den Toubkal. Wähle Trails, elektrisch unterstützte Routen oder geeignete Straßen entsprechend deiner Erfahrung und den örtlichen Bedingungen.",
+                "image": {
+                  "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+                  "alt": "Imlil und Toubkal"
+                },
+                "href": "/destinations/toubkal"
+              },
+              {
+                "kind": "card",
+                "title": "Ouirgane-Tal",
+                "description": "Eine ruhigere Atlaslandschaft mit bewirtschafteten Tälern, Dörfern und ländlichen Pisten. Je nach Streckenzustand eignet sie sich für MTB-, E-MTB- und Gravel-Ausflüge oder als Teil einer längeren mehrtägigen Reise.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Ouirgane-Tal"
+                }
+              },
+              {
+                "kind": "card",
+                "title": "Ausläufer des Hohen Atlas",
+                "description": "Erkunde ausgewählte Bergpisten und asphaltierte Straßen mit wechselnden Höhenprofilen und weiten Ausblicken. Die Schwierigkeit variiert; plane entsprechend dem Fahrradtyp, der Erfahrung der Gruppe und der Jahreszeit.",
+                "image": {
+                  "src": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+                  "alt": "Ausläufer des Hohen Atlas"
+                },
+                "href": "/destinations/atlas-mountains"
+              },
+              {
+                "kind": "card",
+                "title": "Marrakesch und das Umland",
+                "description": "Nutze Marrakesch als Ausgangspunkt für kürzere Touren oder eine längere Reise in den Atlas. Kläre Startpunkt, Transfers, Verkehr und Untergrund für die gewählte Radsportdisziplin.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Marrakesch und das Umland"
+                },
+                "href": "/destinations/marrakech"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "make-time-for-the-villages-valleys-and-mountain-views",
+            "title": "Nimm dir Zeit für Dörfer, Täler und Bergpanoramen.",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/group-cycling-atlas-mountains.webp",
+                "alt": "Radfahrer erkunden den Hohen Atlas in Marokko"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Das Raderlebnis rund um Imlil bemisst sich nicht allein in Kilometern. Eine Tour kann durch bewirtschaftete Täler, Bergsiedlungen und Landschaften führen, die sich mit jeder Kurve verändern. Raum für Pausen und lokale Begegnungen macht die Reise oft erfüllender als ein hastiges Abarbeiten der Etappen."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Gute Planung ermöglicht solche Momente. Berücksichtige Radsportdisziplin, tägliche Belastung, Transfers, Unterkünfte, Ausrüstung, saisonale Bedingungen und die Wünsche aller Teilnehmer. Ob MTB, E-MTB, Gravel oder Rennrad: Die Route sollte auf geeigneten Strecken und realistischen Reisezeiten basieren."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/about",
+                "text": "Erfahre mehr über unsere Arbeitsweise"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "a-practical-plan-for-your-preferred-style-of-cycling",
+            "title": "Eine praktikable Planung für deinen bevorzugten Fahrstil.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PLANE MIT LOKALEM WISSEN"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Die Strecken unterscheiden sich in der Bergregion. Die Tour sollte daher deinen Fahrstil, deine Fähigkeiten und die Bedingungen zum Reisetermin berücksichtigen. Besprich praktische Details vor der endgültigen Organisation."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Wahl der Disziplin",
+                "description": "Vergleiche MTB, E-MTB, Gravel- und Rennradoptionen nach gewünschtem Untergrund und Erlebnis."
+              },
+              {
+                "kind": "card",
+                "title": "Strecken, die zu dir passen",
+                "description": "Besprich Kondition, Fahrtechnik, Tagesdistanz und passende Höhenmeter für deine Gruppe."
+              },
+              {
+                "kind": "card",
+                "title": "Realistische Logistik",
+                "description": "Berücksichtige Transfers, Bike-Setup, Unterkünfte, Gepäck und gegebenenfalls Akkubedarf."
+              },
+              {
+                "kind": "card",
+                "title": "Zeit zum Entdecken",
+                "description": "Plane Raum für Berglandschaften, Dorfbesuche, Erholung und wechselnde Bedingungen ein."
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-valley-cycling-frequently-asked-questions",
+            "title": "Radfahren im Imlil-Tal: häufig gestellte Fragen",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "Hier findest du Antworten auf häufige Fragen zu Radsportdisziplinen, Strecken und Tourenplanung rund um Imlil. Kontaktiere uns mit deinen Reisedaten und Wünschen, um eine genauere Route zu besprechen."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=details",
+                "text": "Frag uns zu deiner Reise"
+              },
+              {
+                "kind": "faq",
+                "question": "Welche Radsportarten kann ich rund um Imlil ausüben?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Je nach Route, aktuellen Bedingungen und Erfahrung kommen Mountainbike, E-MTB, Gravel und Rennrad infrage. Zugang zu Trails, Untergrund, Steigungen und Verkehr unterscheiden sich in der Region; die Route sollte deshalb zum gewählten Rad und Fahrstil passen."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Ist Imlil für Anfänger geeignet?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Einfachere Straßen oder ausgewählte Pisten können für Freizeitradler geeignet sein, während technische Trails, steile Anstiege und unebene Oberflächen mehr Erfahrung erfordern. Teile uns deine üblichen Fahrdistanzen, Kondition und Sicherheit auf dem Rad mit, damit wir eine passende Route besprechen können. Nicht jeder Bergtrail eignet sich für alle Fahrer oder Fahrräder."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Wann ist die beste Zeit zum Radfahren rund um Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Frühling und Herbst sind auf vielen Strecken in niedrigen und mittleren Höhenlagen angenehm, doch die Bedingungen hängen von Höhe und Route ab. In höheren Lagen kann es kalt sein oder schneien, während die Temperaturen in tieferen Tälern im Sommer steigen können. Prüfe die Bedingungen für Reisedaten und Strecke, bevor du eine Reise bestätigst."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Kann ich MTB, E-MTB, Gravel und Rennrad in einem Urlaub kombinieren?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Ein gemischter Radurlaub kann möglich sein, wenn Streckenorte, Fahrradverfügbarkeit, Transfers und Gruppenwünsche zusammenpassen. Die Disziplinen erfordern unterschiedliche Untergründe und Ausrüstung; besprich daher die Reihenfolge der Aktivitäten, Fahrradlogistik und Tagesdistanzen vor der Festlegung der Route."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Was sollte ich bei einer E-MTB-Tour beachten?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Akkukapazität, Höhenmeter, Unterstützungsstufe, Fahrergewicht, Temperatur, Gelände und Lademöglichkeiten beeinflussen die Reichweite. Die Planung sollte eine angemessene Akkureserve und realistische Etappen vorsehen. Kläre Fahrrad und Unterstützung, bevor du längere oder abgelegenere Routen in Angriff nimmst."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Kann ich einen privaten Radurlaub organisieren?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Du kannst eine private Reise für Freunde, Paare oder gemeinsam reisende Gruppen anfragen. Teile uns Reisedaten, Gruppengröße, Radsportdisziplin, Fahrerfahrung und Unterkunftswünsche mit. Diese Angaben helfen, passende Strecken und die noch zu bestätigenden organisatorischen Details zu bestimmen."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "ready-to-explore-the-high-atlas-by-bike",
+            "title": "Bereit, den Hohen Atlas mit dem Rad zu erkunden?",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/atlas-mountains-bike-trip-from-marrakech.webp",
+                "alt": "Radfahren durch die Berglandschaft des marokkanischen Atlas"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "DEIN NÄCHSTES IMLIL-ABENTEUER"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Sag uns, wann du reisen möchtest, welchen Fahrstil du bevorzugst und wie viel Zeit du hast. Gemeinsam können wir geeignete Strecken rund um Imlil, in benachbarten Tälern und im weiteren Atlasgebiet besprechen."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Plane deinen Imlil-Urlaub"
+              },
+              {
+                "kind": "link",
+                "href": "/destinations",
+                "text": "Entdecke alle Reiseziele"
+              }
+            ],
+            "tone": "dark"
+          }
+        ],
+        "topic": "Reiseziele"
+      }
+    }
+  },
+  "nl": {
+    "ui": {
+      "seoTitle": "Fietstochten in de Imlilvallei | Lokale fietsgids",
+      "seoDescription": "Ontdek routes in de Imlilvallei in Marokko, van MTB-trails en dorpspaden tot e-biketochten. Vergelijk fietsreizen met lokale gidsen.",
+      "focus": "Thema",
+      "inGuide": "In deze gids",
+      "planning": "Planning",
+      "privateRides": "Privéfietstochten op aanvraag",
+      "expertise": "Lokale expertise",
+      "explore": "Ontdek de ervaring",
+      "plan": "Plan een privérit",
+      "enquire": "Vraag informatie over deze rit",
+      "more": "Ontdek meer",
+      "table": "Tabel",
+      "moreKnowledge": "Meer lokale kennis",
+      "moreWays": "Ontdek meer manieren om te fietsen.",
+      "allGuides": "Alle fietsgidsen",
+      "readGuide": "Lees de gids",
+      "closingKicker": "Jouw Marokko, jouw tempo",
+      "closingTitle": "Ontdek Marokko op jouw manier.",
+      "closingDescription": "Deel je reisdata, fietsdiscipline en bestemmingen. Laten we een privéfietsreis bespreken.",
+      "imlilGuide": "Gids voor de Imlilvallei",
+      "related": [
+        [
+          "Mountainbiketrails in de Atlas",
+          "Rijd met lokale gidsen over MTB-trails in de Marokkaanse Atlas, van hoge passen en Berberdorpen tot technische singletracks en afdalingen over rode aarde.",
+          "Mountainbike"
+        ],
+        [
+          "MTB-tochten door de Atlas",
+          "Verken het Atlasgebergte op de mountainbike.",
+          "Mountainbike"
+        ],
+        [
+          "Racefietstochten door de Marokkaanse Atlas",
+          "Ontdek begeleide racefietstochten in de Marokkaanse Atlas, met panoramische wegen in de Hoge Atlas, beklimmingen en routes rond Marrakech.",
+          "Racefiets"
+        ]
+      ]
+    },
+    "guides": {
+      "/destinations/imlil": {
+        "path": "/destinations/imlil",
+        "slug": "imlil",
+        "kind": "guide",
+        "title": "Fietstochten in de Imlilvallei in Marokko",
+        "description": "Ontdek Imlil en de Toubkalregio op de mountainbike, e-MTB, gravelbike of racefiets.",
+        "image": {
+          "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+          "alt": "Berglandschap voor fietsers rond Imlil in de Marokkaanse Hoge Atlas"
+        },
+        "sections": [
+          {
+            "id": "one-mountain-region-different-ways-to-experience-it-by-bike",
+            "title": "Eén berggebied, verschillende manieren om het op de fiets te beleven.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "FIETS DOOR DE IMLILVALLEI"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil ligt in een indrukwekkend berglandschap met terrasvelden, traditionele nederzettingen en ruige hellingen in de Hoge Atlas. Het gebied kan het vertrekpunt zijn voor uiteenlopende fietsavonturen, van technische mountainbiketrails en elektrisch ondersteunde beklimmingen tot gravelritten en tochten over geschikte verharde wegen. De beste keuze hangt af van de route, het seizoen en het soort fietsen waarvan je houdt."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Een goede route begint met een eerlijk gesprek over conditie, stuurvaardigheid, type fiets, dagafstanden en beschikbare tijd. MTB- en enduroroutes kunnen ruwe of technische ondergronden hebben; e-MTB-plannen moeten rekening houden met het accuverbruik; gravelritten hangen af van de staat van de paden; racefietsetappes moeten rekening houden met hoogteverschillen, verkeer en wegdek. Deze details helpen het plan praktisch af te stemmen op de groep."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Je kunt beginnen met een korte lokale rit of een langere reis bespreken die verschillende valleien en fietsgebieden verbindt. Tijd voor transfers, herstel, dorpsbezoeken en veranderende omstandigheden in de bergen moet vooraf in het plan worden opgenomen."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/destinations/atlas-mountains",
+                "text": "Ontdek het Atlasgebergte"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-tours",
+            "title": "MTB-, e-MTB-, gravel- en racefietstochten rond Imlil",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "KIES JOUW FIETSSTIJL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Ontdek uiteenlopende ideeën voor fietsreizen in de Imlilvallei en op routes in de nabijgelegen Atlas. De reisduur is indicatief; de definitieve route, inbegrepen diensten, beschikbaarheid en dagetappes moeten worden bevestigd voor jouw reisdata en groep."
+                ]
+              },
+              {
+                "kind": "tour",
+                "id": "mtb-tour-atlas-mountains-2-day"
+              },
+              {
+                "kind": "card",
+                "title": "MTB-avontuur aan de voet van de Toubkal",
+                "description": "Verken drie dagen lang geselecteerde mountainbikeroutes aan de voet van de Toubkal. Een meerdaagse tocht kan trailrijden combineren met berglandschappen en dorpsbezoeken, met afstanden en technische moeilijkheid afgestemd op de groep. De toegankelijkheid en de actuele staat van de trails moeten vóór bevestiging worden gecontroleerd, vooral op steile of rotsachtige stukken.",
+                "image": {
+                  "src": "/assets/images/singletrack-mtb-atlas-mountains.webp",
+                  "alt": "MTB-avontuur aan de voet van de Toubkal"
+                },
+                "href": "/contact?tour=Toubkal+Foothills+MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Endurotocht in de Imlilvallei",
+                "description": "Voor fietsers die een technisch uitdagendere ervaring zoeken, richt dit tweedaagse enduroconcept zich op geselecteerde afdalingen en ruige bergtrails rond Imlil. De routekeuze hangt af van ervaring, fietsafstelling, conditie en vertrouwen op losse of blootliggende ondergrond. Bespreek de moeilijkheid van de trails, beschikbare transfers of voertuigondersteuning en alternatieve etappes voordat je de route bepaalt.",
+                "image": {
+                  "src": "/assets/images/enduro-morrocco-cycling-tour.webp",
+                  "alt": "Endurotocht in de Imlilvallei"
+                },
+                "href": "/contact?tour=Imlil+Valley+Enduro+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "E-MTB-tocht van Imlil naar Ouirgane",
+                "description": "Ontdek de Atlas op een elektrische mountainbike tijdens een reis die geselecteerde routes rond de valleien van Imlil en Ouirgane verbindt. Elektrische ondersteuning maakt klimmen makkelijker, maar de planning moet rekening houden met ondergrond, hoogtemeters, accubereik, opladen en de vaardigheden van alle deelnemers. Kies de dagetappes na controle van de routeopties en omstandigheden.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "E-MTB-tocht van Imlil naar Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+E-MTB+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "E-MTB-avontuur in de Hoge Atlas",
+                "description": "Verken vier dagen lang de berglandschappen en landelijke paden van de Hoge Atlas met elektrische ondersteuning. Het programma kan geselecteerde beklimmingen, dorpsroutes en afwisselende landschappen omvatten, met dagafstanden afgestemd op accucapaciteit, hoogtemeters, laadmogelijkheden en het vertrouwen van de groep op technisch terrein. Bevestig de fiets- en ondersteuningsafspraken vóór vertrek.",
+                "image": {
+                  "src": "/assets/images/ebike-tour-atlas-mountains-morocco.webp",
+                  "alt": "E-MTB-avontuur in de Hoge Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+E-MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "E-bike-uitstapje langs de dorpen van Imlil",
+                "description": "Geniet van een korte fietsvakantie met elektrische ondersteuning rond Imlil, met haalbare etappes, berguitzichten en tijd voor het dorpsleven. Een geschikte route hangt af van de fiets, ervaring, hellingen en ondergrond. Bespreek accubereik en laadbehoefte vooraf, zodat het programma comfortabel en realistisch blijft.",
+                "image": {
+                  "src": "/assets/images/group-ebike-tour-morocco.webp",
+                  "alt": "E-bike-uitstapje langs de dorpen van Imlil"
+                },
+                "href": "/contact?tour=Imlil+Village+E-Bike+Escape"
+              },
+              {
+                "kind": "card",
+                "title": "Graveluitstapje van Imlil naar Ouirgane",
+                "description": "Ontdek landelijke wegen en geschikte gravelpaden aan de voet van de Atlas tijdens een driedaagse tocht tussen geselecteerde valleigebieden. Ondergrond en hellingen variëren; de planning moet rekening houden met bandenkeuze, remvaardigheid, klimmen, waterstops en afstanden tussen voorzieningen. De definitieve route moet passen bij je ervaring en de actuele staat van de paden.",
+                "image": {
+                  "src": "/assets/images/gravel-bike-atlas-mountains.webp",
+                  "alt": "Graveluitstapje van Imlil naar Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+Gravel+Escape"
+              },
+              {
+                "kind": "tour",
+                "id": "atlas-mountains-gravel-ride-4-day"
+              },
+              {
+                "kind": "card",
+                "title": "Gravelreis van Marrakech naar Imlil",
+                "description": "Combineer een vertrek uit Marrakech met een korte gravelreis richting de Atlas, over wegen en paden die voor je groep zijn geselecteerd. Houd rekening met verkeer bij de stad, wisselende ondergronden, hoogtemeters en de overgang naar bergterrein. Bevestig ontmoetingspunten, transfers en veilige, geschikte fietssecties vóór vertrek.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Gravelreis van Marrakech naar Imlil"
+                },
+                "href": "/contact?tour=Marrakech+to+Imlil+Gravel+Journey"
+              },
+              {
+                "kind": "card",
+                "title": "Racefietstocht door Imlil en de Atlas",
+                "description": "Verken verharde bergwegen en het platteland rond Imlil tijdens een racefietsvakantie die is afgestemd op je tempo en klimervaring. Dagelijkse hoogtemeters, wegcondities, verkeer, weersomstandigheden en hersteltijd beïnvloeden de route. Het programma moet geschikte weggedeelten aanwijzen en voldoende tijd bieden voor transfers en stops tussen etappes.",
+                "image": {
+                  "src": "/assets/images/road-cycling-tour-morocco.webp",
+                  "alt": "Racefietstocht door Imlil en de Atlas"
+                },
+                "href": "/contact?tour=Imlil+and+Atlas+Road+Cycling+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Racefietstocht over de passen van de Hoge Atlas",
+                "description": "Plan een vierdaagse racefietsreis over geselecteerde bergwegen en beklimmingen in de Atlas. De route kan worden afgestemd op je conditie, gewenste dagafstand en voorkeur voor hoogtemeters, met realistische etappes en tijd voor herstel. Controleer wegcondities, verkeer, seizoensweer en transferafstanden voordat de route wordt bevestigd.",
+                "image": {
+                  "src": "/assets/images/road-cycling-morocco.webp",
+                  "alt": "Racefietstocht over de passen van de Hoge Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+Mountain+Passes+Ride"
+              },
+              {
+                "kind": "tour",
+                "id": "private-road-cycling-tour-4-to-7-days"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "choose-a-cycling-experience-that-fits-the-mountain-terrain",
+            "title": "Kies een fietservaring die bij het bergterrein past.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "JOUW FIETS. JOUW ROUTE. JOUW TEMPO."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "De juiste rit hangt van meer af dan afstand. Technische trails vereisen geschikte stuurvaardigheid, elektrische fietsen een realistisch accuplan, gravelroutes de juiste banden en racefietsetappes hangen af van beklimmingen, verkeer en omstandigheden. Deel je voorkeuren, zodat we kunnen bespreken welke opties bij de groep passen voordat een route wordt bevestigd."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Bespreek jouw fietsplannen"
+              }
+            ],
+            "tone": "dark"
+          },
+          {
+            "id": "discover-more-of-the-high-atlas",
+            "title": "Ontdek meer van de Hoge Atlas",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "VERKEN DE OMGEVING"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil kan onderdeel zijn van een uitgebreidere fietsvakantie. Afhankelijk van je gekozen fiets en routeomstandigheden kun je nabijgelegen valleien verkennen of het gebied verbinden met een reis vanuit Marrakech."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Imlil en Toubkal",
+                "description": "Ontdek de bergdorpen, terrasvelden en indrukwekkende uitzichten rond Imlil en de Toubkalregio. Kies trails, elektrisch ondersteunde routes of geschikte wegen op basis van je ervaring en de plaatselijke omstandigheden.",
+                "image": {
+                  "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+                  "alt": "Imlil en Toubkal"
+                },
+                "href": "/destinations/toubkal"
+              },
+              {
+                "kind": "card",
+                "title": "Ouirganevallei",
+                "description": "Een rustiger Atlaslandschap met bebouwde valleien, dorpen en landelijke paden. Afhankelijk van de routeomstandigheden is het geschikt voor MTB-, e-MTB- en gravelritten of als onderdeel van een langere meerdaagse reis.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Ouirganevallei"
+                }
+              },
+              {
+                "kind": "card",
+                "title": "Uitlopers van de Hoge Atlas",
+                "description": "Verken geselecteerde bergpaden en verharde wegen met wisselende hoogteverschillen en weidse uitzichten. De moeilijkheid varieert; plan op basis van het type fiets, de ervaring van de groep en het seizoen.",
+                "image": {
+                  "src": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+                  "alt": "Uitlopers van de Hoge Atlas"
+                },
+                "href": "/destinations/atlas-mountains"
+              },
+              {
+                "kind": "card",
+                "title": "Marrakech en het omliggende platteland",
+                "description": "Gebruik Marrakech als vertrekpunt voor kortere ritten of een langere reis naar de Atlas. Bevestig het vertrekpunt, transfers, verkeersomstandigheden en ondergrond voor de gekozen fietsdiscipline.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Marrakech en het omliggende platteland"
+                },
+                "href": "/destinations/marrakech"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "make-time-for-the-villages-valleys-and-mountain-views",
+            "title": "Neem de tijd voor dorpen, valleien en berggezichten.",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/group-cycling-atlas-mountains.webp",
+                "alt": "Fietsers verkennen de Hoge Atlas in Marokko"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "De ervaring van fietsen rond Imlil wordt niet alleen in kilometers gemeten. Een rit kan door bebouwde valleien, bergdorpen en landschappen voeren die bij elke bocht veranderen. Ruimte voor pauzes en lokale ervaringen kan de reis waardevoller maken dan gehaast een lijst etappes afwerken."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Goede planning maakt zulke momenten mogelijk. Denk aan de fietsdiscipline, dagelijkse inspanning, transfers, accommodaties, uitrusting, seizoensomstandigheden en de voorkeuren van iedereen. Of je nu kiest voor MTB, e-MTB, gravel of racefiets: het programma moet gebaseerd zijn op geschikte routes en realistische reistijden."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/about",
+                "text": "Ontdek onze aanpak"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "a-practical-plan-for-your-preferred-style-of-cycling",
+            "title": "Een praktisch plan voor jouw favoriete fietsdiscipline.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PLAN MET LOKALE KENNIS"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Routes variëren in het berggebied, dus het programma moet rekening houden met je favoriete fietsdiscipline, vaardigheden en de omstandigheden tijdens je reis. Bespreek de praktische details vóór de definitieve afspraken."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Keuze uit fietsdisciplines",
+                "description": "Vergelijk MTB, e-MTB, gravel en racefiets op basis van de gewenste ondergrond en ervaring."
+              },
+              {
+                "kind": "card",
+                "title": "Routes op jouw maat",
+                "description": "Bespreek conditie, stuurvaardigheid, dagafstand en het aantal hoogtemeters dat bij de groep past."
+              },
+              {
+                "kind": "card",
+                "title": "Realistische logistiek",
+                "description": "Denk aan transfers, fietsafstelling, accommodatie, bagage en eventuele accubehoeften."
+              },
+              {
+                "kind": "card",
+                "title": "Tijd om te ontdekken",
+                "description": "Maak ruimte voor berglandschappen, dorpsbezoeken, rust en veranderende omstandigheden onderweg."
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-valley-cycling-frequently-asked-questions",
+            "title": "Fietsen in de Imlilvallei: veelgestelde vragen",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "Vind antwoorden op veelgestelde vragen over fietsdisciplines, routes en het plannen van een rit rond Imlil. Neem contact op met je reisdata en voorkeuren om een concreter programma te bespreken."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=details",
+                "text": "Stel je vragen over je reis"
+              },
+              {
+                "kind": "faq",
+                "question": "Welke fietsdisciplines kan ik rond Imlil beoefenen?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Afhankelijk van de route, de actuele omstandigheden en je ervaring kun je opties voor mountainbike, e-MTB, gravel en racefiets bespreken. Toegang tot trails, ondergrond, hellingen en verkeer verschillen per locatie, dus het programma moet passen bij de gekozen fiets en stijl."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Is Imlil geschikt voor beginnende fietsers?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Sommige eenvoudigere wegen of geselecteerde paden kunnen geschikt zijn voor recreatieve fietsers, terwijl technische trails, steile beklimmingen en ruwe ondergronden meer ervaring vereisen. Deel je gebruikelijke fietsafstand, conditie en vertrouwen in je stuurvaardigheid om een passende route te bespreken. Niet elk bergpad is voor elke fietser of fiets geschikt."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Wat is de beste periode om rond Imlil te fietsen?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Lente en herfst zijn vaak aangenaam voor veel routes op lage en middelhoge hoogte, maar de omstandigheden hangen af van hoogte en route. Hogere gebieden kunnen koud zijn of met sneeuw te maken hebben, terwijl de temperaturen in lagere valleien in de zomer kunnen stijgen. Controleer de omstandigheden voor je reisdata en geplande route voordat je de reis bevestigt."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Kan ik MTB, e-MTB, gravel en racefiets tijdens één vakantie combineren?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Een gemengde fietsvakantie is mogelijk als routegebieden, fietsbeschikbaarheid, transfers en groepsvoorkeuren op elkaar aansluiten. Verschillende disciplines vereisen verschillende ondergronden en uitrusting; bespreek de volgorde van activiteiten, fietslogistiek en dagafstanden voordat het programma wordt vastgelegd."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Waar moet ik bij een e-MTB-rit rekening mee houden?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Accucapaciteit, hoogtemeters, ondersteuningsstand, gewicht van de fietser, temperatuur, terrein en laadmogelijkheden beïnvloeden het bereik. Het plan moet een passende accureserve en realistische etappes omvatten. Bevestig de fiets en ondersteuning voordat je langere of afgelegen routes gaat rijden."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Kan ik een privéfietsvakantie organiseren?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Je kunt een privéreis aanvragen voor vrienden, stellen of groepen die samen reizen. Deel reisdata, groepsgrootte, fietsdiscipline, ervaring en accommodatievoorkeuren. Deze details helpen geschikte routeopties en praktische afspraken die nog bevestigd moeten worden te bepalen."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "ready-to-explore-the-high-atlas-by-bike",
+            "title": "Klaar om de Hoge Atlas op de fiets te ontdekken?",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/atlas-mountains-bike-trip-from-marrakech.webp",
+                "alt": "Fietsen door het berglandschap van de Marokkaanse Atlas"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "JOUW VOLGENDE AVONTUUR IN IMLIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Vertel ons wanneer je wilt reizen, welke fietsdiscipline je voorkeur heeft en hoeveel tijd je hebt. Samen kunnen we passende routes rond Imlil, nabijgelegen valleien en de bredere Atlasregio bespreken."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Plan jouw vakantie in Imlil"
+              },
+              {
+                "kind": "link",
+                "href": "/destinations",
+                "text": "Ontdek alle bestemmingen"
+              }
+            ],
+            "tone": "dark"
+          }
+        ],
+        "topic": "Bestemmingen"
+      }
+    }
+  },
+  "no": {
+    "ui": {
+      "seoTitle": "Sykkelturer i Imlil-dalen | Lokal sykkelguide",
+      "seoDescription": "Oppdag ruter i Imlil-dalen i Marokko, fra MTB-stier og landsbyveier til el-sykkelreiser. Sammenlign turer med lokale guider.",
+      "focus": "Tema",
+      "inGuide": "I denne guiden",
+      "planning": "Planlegging",
+      "privateRides": "Private sykkelturer på forespørsel",
+      "expertise": "Lokal ekspertise",
+      "explore": "Utforsk opplevelsen",
+      "plan": "Planlegg en privat tur",
+      "enquire": "Spør om denne turen",
+      "more": "Oppdag mer",
+      "table": "Tabell",
+      "moreKnowledge": "Mer lokalkunnskap",
+      "moreWays": "Oppdag flere måter å sykle på.",
+      "allGuides": "Alle sykkelguider",
+      "readGuide": "Les guiden",
+      "closingKicker": "Ditt Marokko, ditt tempo",
+      "closingTitle": "Oppdag Marokko på din måte.",
+      "closingDescription": "Del reisedatoer, sykkelstil og reisemål. La oss diskutere en privat sykkeltur.",
+      "imlilGuide": "Guide til Imlil-dalen",
+      "related": [
+        [
+          "Terrengsykkelstier i Atlasfjellene",
+          "Sykle på MTB-stier i Marokkos Atlasfjell med lokale guider, fra fjellpass og berberlandsbyer til tekniske singletrack-stier og utforkjøringer på rød jord.",
+          "Terrengsykkel"
+        ],
+        [
+          "MTB-turer i Atlasfjellene",
+          "Utforsk Atlasfjellene på terrengsykkel.",
+          "Terrengsykkel"
+        ],
+        [
+          "Landeveisturer i Atlasfjellene i Marokko",
+          "Oppdag guidet landeveissykling i Marokkos Atlasfjell, med panoramiske fjellveier i Høy-Atlas, stigninger og ruter rundt Marrakech.",
+          "Landeveissykling"
+        ]
+      ]
+    },
+    "guides": {
+      "/destinations/imlil": {
+        "path": "/destinations/imlil",
+        "slug": "imlil",
+        "kind": "guide",
+        "title": "Sykkelturer i Imlil-dalen i Marokko",
+        "description": "Utforsk Imlil og Toubkal-regionen på terrengsykkel, el-terrengsykkel, gravelsykkel eller landeveissykkel.",
+        "image": {
+          "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+          "alt": "Fjellandskap for syklister rundt Imlil i Marokkos høye Atlasfjell"
+        },
+        "sections": [
+          {
+            "id": "one-mountain-region-different-ways-to-experience-it-by-bike",
+            "title": "Én fjellregion, flere måter å oppleve den på sykkel.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "SYKLE I IMLIL-DALEN"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil ligger i et storslått fjellandskap med terrasserte åkre, tradisjonelle bosetninger og bratte, ulendte fjellsider i Høy-Atlas. Området kan være utgangspunkt for mange sykkelopplevelser, fra tekniske terrengsykkelstier og elektrisk assisterte stigninger til gravelturer og sykling på egnede asfalterte veier. Det beste valget avhenger av ruten, årstiden og hvilken type sykling du liker."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "En god reiserute begynner med en ærlig samtale om kondisjon, sykkelferdigheter, sykkeltype, daglige distanser og tilgjengelig tid. MTB- og enduroruter kan ha ulendt eller teknisk underlag; e-MTB-turer må ta hensyn til batteriforbruk; gravelturer avhenger av grusveienes tilstand; og landeveisetapper må ta hensyn til høydeforskjeller, trafikk og veidekke. Å sjekke disse detaljene gjør planen praktisk for gruppen."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Du kan begynne med en kort lokal tur eller diskutere en lengre reise som forbinder utvalgte daler og sykkelområder. Tid til transport, restitusjon, landsbybesøk og skiftende fjellforhold bør planlegges fra starten."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/destinations/atlas-mountains",
+                "text": "Utforsk Atlasfjellene"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-tours",
+            "title": "MTB-, e-MTB-, gravel- og landeveisturer rundt Imlil",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "VELG DIN SYKKELSTIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Utforsk ulike ideer til sykkelturer i Imlil-dalen og på nærliggende Atlas-ruter. Turenes varighet er et utgangspunkt for planleggingen. Den endelige ruten, inkluderte tjenester, tilgjengelighet og dagsetapper må bekreftes for dine reisedatoer og din gruppe."
+                ]
+              },
+              {
+                "kind": "tour",
+                "id": "mtb-tour-atlas-mountains-2-day"
+              },
+              {
+                "kind": "card",
+                "title": "MTB-eventyr ved foten av Toubkal",
+                "description": "Bruk tre dager på å utforske utvalgte terrengsykkelruter ved foten av Toubkal. En flerdagerstur kan kombinere stisykling, fjellandskap og landsbybesøk, med distanser og teknisk vanskelighetsgrad tilpasset gruppen. Tilgang til stiene og deres nåværende tilstand må sjekkes før ruten bekreftes, spesielt i bratte eller steinete partier.",
+                "image": {
+                  "src": "/assets/images/singletrack-mtb-atlas-mountains.webp",
+                  "alt": "MTB-eventyr ved foten av Toubkal"
+                },
+                "href": "/contact?tour=Toubkal+Foothills+MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Endurotur i Imlil-dalen",
+                "description": "For syklister som ønsker en mer teknisk opplevelse, fokuserer dette todagers endurokonseptet på utvalgte utforkjøringer og ulendte fjellstier rundt Imlil. Rutevalget avhenger av erfaring, sykkeloppsett, kondisjon og trygghet på løst eller eksponert underlag. Diskuter stienes vanskelighetsgrad, eventuell transport eller følgebil der det tilbys, og alternative etapper før ruten fastsettes.",
+                "image": {
+                  "src": "/assets/images/enduro-morrocco-cycling-tour.webp",
+                  "alt": "Endurotur i Imlil-dalen"
+                },
+                "href": "/contact?tour=Imlil+Valley+Enduro+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "E-MTB-tur fra Imlil til Ouirgane",
+                "description": "Utforsk Atlasfjellene på elektrisk terrengsykkel på en reise som forbinder utvalgte dalruter rundt Imlil og Ouirgane. Elektrisk assistanse gjør stigningene lettere, men planen må fortsatt ta hensyn til underlag, høydemeter, batterirekkevidde, lading og alle deltakernes ferdigheter. Dagsetappene bør velges etter at rutealternativer og forhold er undersøkt.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "E-MTB-tur fra Imlil til Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+E-MTB+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "E-MTB-eventyr i Høy-Atlas",
+                "description": "Bruk fire dager på å utforske fjellandskap og landlige grusveier i Høy-Atlas med elektrisk assistanse. Turen kan omfatte utvalgte stigninger, landsbyruter og variert landskap, med daglige distanser tilpasset batterikapasitet, høydemeter, lademuligheter og gruppens trygghet i teknisk terreng. Bekreft sykkel og støtteordninger før reisen.",
+                "image": {
+                  "src": "/assets/images/ebike-tour-atlas-mountains-morocco.webp",
+                  "alt": "E-MTB-eventyr i Høy-Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+E-MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "El-sykkeltur blant landsbyene i Imlil",
+                "description": "Nyt en kortere sykkelferie med elektrisk assistanse rundt Imlil, med overkommelige etapper og tid til å nyte fjellutsikt og landsbyliv. En egnet rute avhenger av sykkel, erfaring, stigninger og underlag. Diskuter batterirekkevidde og ladebehov på forhånd, slik at planen blir behagelig og realistisk.",
+                "image": {
+                  "src": "/assets/images/group-ebike-tour-morocco.webp",
+                  "alt": "El-sykkeltur blant landsbyene i Imlil"
+                },
+                "href": "/contact?tour=Imlil+Village+E-Bike+Escape"
+              },
+              {
+                "kind": "card",
+                "title": "Graveltur fra Imlil til Ouirgane",
+                "description": "Utforsk landlige veier og egnede grusruter ved foten av Atlasfjellene på en tredagers reise mellom utvalgte dalområder. Underlag og stigninger kan variere. Planleggingen må ta hensyn til dekkvalg, trygg bremsing, klatring, vannstopp og avstand mellom servicetilbud. Den endelige ruten bør gjenspeile erfaringen din og de aktuelle forholdene på grusveiene.",
+                "image": {
+                  "src": "/assets/images/gravel-bike-atlas-mountains.webp",
+                  "alt": "Graveltur fra Imlil til Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+Gravel+Escape"
+              },
+              {
+                "kind": "tour",
+                "id": "atlas-mountains-gravel-ride-4-day"
+              },
+              {
+                "kind": "card",
+                "title": "Gravelreise fra Marrakech til Imlil",
+                "description": "Kombiner avreise fra Marrakech med en kort graveltur mot Atlasfjellene på veier og stier valgt for gruppen din. Ruten må ta hensyn til trafikk nær byen, skiftende underlag, høydemeter og overgangen til fjellterreng. Bekreft møtesteder, transport og trygge, egnede sykkelstrekninger før avreise.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Gravelreise fra Marrakech til Imlil"
+                },
+                "href": "/contact?tour=Marrakech+to+Imlil+Gravel+Journey"
+              },
+              {
+                "kind": "card",
+                "title": "Landeveistur i Imlil og Atlasfjellene",
+                "description": "Utforsk asfalterte fjellveier og landskapet rundt Imlil på en landeveisferie tilpasset tempoet ditt og erfaringen med stigninger. Daglige høydemeter, veienes tilstand, trafikk, vær og restitusjon påvirker ruten. Turen bør omfatte egnede veistrekninger og nok tid til transport og stopp mellom etappene.",
+                "image": {
+                  "src": "/assets/images/road-cycling-tour-morocco.webp",
+                  "alt": "Landeveistur i Imlil og Atlasfjellene"
+                },
+                "href": "/contact?tour=Imlil+and+Atlas+Road+Cycling+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Landeveistur over fjellpassene i Høy-Atlas",
+                "description": "Planlegg en firedagers landeveisreise med utvalgte fjellveier og stigninger i Atlasfjellene. Ruten kan tilpasses kondisjonen din, foretrukket dagsdistanse og ønske om høydemeter, med realistiske etapper og tid til restitusjon. Veiforhold, trafikk, sesongvær og transportavstander bør gjennomgås før ruten bekreftes.",
+                "image": {
+                  "src": "/assets/images/road-cycling-morocco.webp",
+                  "alt": "Landeveistur over fjellpassene i Høy-Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+Mountain+Passes+Ride"
+              },
+              {
+                "kind": "tour",
+                "id": "private-road-cycling-tour-4-to-7-days"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "choose-a-cycling-experience-that-fits-the-mountain-terrain",
+            "title": "Velg en sykkelopplevelse tilpasset fjellterrenget.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "DIN SYKKEL. DIN RUTE. DITT TEMPO."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Den rette turen avhenger av mer enn distanse. Tekniske stier krever gode sykkelferdigheter, el-sykler en realistisk batteriplan, gravelruter passende dekk, og landeveisetapper avhenger av stigninger, trafikk og forholdene. Del ønskene dine, så kan vi diskutere alternativer som passer gruppen før reiseruten bekreftes."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Diskuter sykkelplanene dine"
+              }
+            ],
+            "tone": "dark"
+          },
+          {
+            "id": "discover-more-of-the-high-atlas",
+            "title": "Oppdag mer av Høy-Atlas",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "UTFORSK OMRÅDENE I NÆRHETEN"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil kan være en del av en større sykkelferie. Avhengig av sykkeltype og ruteforhold kan du utforske nærliggende daler eller kombinere området med en reise med start i Marrakech."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Imlil og Toubkal",
+                "description": "Oppdag fjellandsbyene, de terrasserte åkrene og den dramatiske utsikten rundt Imlil og Toubkal-regionen. Velg stier, elektrisk assisterte ruter eller egnede veier ut fra erfaring og forholdene på stedet.",
+                "image": {
+                  "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+                  "alt": "Imlil og Toubkal"
+                },
+                "href": "/destinations/toubkal"
+              },
+              {
+                "kind": "card",
+                "title": "Ouirgane-dalen",
+                "description": "Et roligere Atlas-landskap med dyrkede daler, landsbyer og landlige grusveier. Avhengig av ruteforhold kan området passe for MTB-, e-MTB- og gravelturer eller som del av en lengre flerdagersreise.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Ouirgane-dalen"
+                }
+              },
+              {
+                "kind": "card",
+                "title": "Fjellområdene ved foten av Høy-Atlas",
+                "description": "Utforsk utvalgte fjellstier og asfalterte veier med varierende høydeforskjeller og vid utsikt. Vanskelighetsgraden varierer, så planlegg ut fra sykkeltype, gruppens erfaring og årstid.",
+                "image": {
+                  "src": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+                  "alt": "Fjellområdene ved foten av Høy-Atlas"
+                },
+                "href": "/destinations/atlas-mountains"
+              },
+              {
+                "kind": "card",
+                "title": "Marrakech og landsbygda",
+                "description": "Bruk Marrakech som utgangspunkt for kortere turer eller en lengre reise inn i Atlasfjellene. Bekreft startsted, transport, trafikkforhold og ruteunderlag for den valgte sykkeldisiplinen.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Marrakech og landsbygda"
+                },
+                "href": "/destinations/marrakech"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "make-time-for-the-villages-valleys-and-mountain-views",
+            "title": "Ta deg tid til landsbyene, dalene og fjellutsikten.",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/group-cycling-atlas-mountains.webp",
+                "alt": "Syklister utforsker Høy-Atlas i Marokko"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Sykkelopplevelsen rundt Imlil måles ikke bare i kilometer. En tur kan føre deg gjennom dyrkede daler, fjellandsbyer og landskap som endrer seg for hver sving. Å sette av tid til pauser og lokale opplevelser kan gjøre reisen mer givende enn å skynde seg gjennom en liste med etapper."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "God planlegging gjør slike øyeblikk mulig. Ta hensyn til sykkeldisiplin, daglig belastning, transport, overnatting, utstyr, sesongforhold og alle deltakernes ønsker. Enten du velger MTB, e-MTB, gravel eller landeveissykling, bør turen bygge på egnede ruter og realistiske reisetider."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/about",
+                "text": "Lær mer om måten vi jobber på"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "a-practical-plan-for-your-preferred-style-of-cycling",
+            "title": "En praktisk plan for sykkelstilen du foretrekker.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PLANLEGG MED LOKALKUNNSKAP"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Rutene varierer i fjellregionen, så reiseruten bør ta hensyn til foretrukket sykkelstil, ferdigheter og forholdene på reisedatoene dine. Diskuter praktiske detaljer før de endelige avtalene inngås."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Valg av sykkeldisiplin",
+                "description": "Sammenlign MTB, e-MTB, gravel og landevei ut fra underlaget og opplevelsen du ønsker."
+              },
+              {
+                "kind": "card",
+                "title": "Ruter tilpasset deg",
+                "description": "Diskuter kondisjon, sykkelferdigheter, dagsdistanse og høydemeter som passer gruppen."
+              },
+              {
+                "kind": "card",
+                "title": "Realistisk logistikk",
+                "description": "Vurder transport, sykkeloppsett, overnatting, bagasje og eventuelle batteribehov."
+              },
+              {
+                "kind": "card",
+                "title": "Tid til å utforske",
+                "description": "Sett av tid til fjellandskap, landsbybesøk, hvile og skiftende forhold underveis."
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-valley-cycling-frequently-asked-questions",
+            "title": "Sykling i Imlil-dalen: vanlige spørsmål",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "Finn svar på vanlige spørsmål om sykkeldisipliner, ruter og planlegging av en tur rundt Imlil. Kontakt oss med reisedatoer og ønsker for å diskutere en mer konkret reiserute."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=details",
+                "text": "Spør oss om reisen din"
+              },
+              {
+                "kind": "faq",
+                "question": "Hvilke sykkelstiler kan jeg prøve rundt Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Avhengig av den konkrete ruten, nåværende forhold og erfaringen din kan du diskutere alternativer for terrengsykling, e-MTB, gravel og landeveissykling. Tilgang til stier, underlag, stigninger og trafikk varierer i området, så reiseruten må passe den valgte sykkelen og sykkelstilen."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Passer Imlil for nybegynnere?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Noen enklere veier og utvalgte grusveier kan passe for mosjonister, mens tekniske stier, bratte stigninger og ulendt underlag krever mer erfaring. Fortell oss om vanlig sykkeldistanse, kondisjon og trygghet på sykkelen, slik at vi kan diskutere en passende rute. Ikke alle fjellstier passer for alle syklister eller sykler."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Når er den beste tiden å sykle rundt Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Vår og høst er ofte behagelige perioder på mange ruter i lavere og mellomhøye områder, men forholdene avhenger av høyden og reiseruten. Høyere områder kan være kalde eller påvirket av snø, og om sommeren kan temperaturen stige i lavere daler. Sjekk forholdene på reisedatoene og den planlagte ruten før turen bekreftes."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Kan jeg kombinere MTB, e-MTB, gravel og landeveissykling i én ferie?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "En kombinert sykkelferie kan være mulig dersom rutenes beliggenhet, tilgjengelige sykler, transport og gruppens ønsker passer sammen. Ulike disipliner krever forskjellig underlag og utstyr, så diskuter aktivitetsrekkefølge, sykkellogistikk og daglige distanser før reiseruten fastsettes."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Hva bør jeg tenke på for en e-MTB-tur?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Batterikapasitet, høydemeter, assistansenivå, syklistens vekt, temperatur, terreng og lademuligheter påvirker rekkevidden. Planen må gi god batterimargin og realistiske etapper. Bekreft sykkel og støtteordninger før du legger ut på lengre eller mer avsidesliggende ruter."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Kan jeg arrangere en privat sykkelferie?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Du kan be om en privat tur for venner, par eller en gruppe som reiser sammen. Oppgi reisedatoer, gruppestørrelse, sykkeldisiplin, erfaring og ønsker om overnatting. Disse opplysningene hjelper oss å finne egnede ruter og de praktiske detaljene som må bekreftes."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "ready-to-explore-the-high-atlas-by-bike",
+            "title": "Klar til å utforske Høy-Atlas på sykkel?",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/atlas-mountains-bike-trip-from-marrakech.webp",
+                "alt": "Sykling gjennom fjellandskapet i Atlas-regionen i Marokko"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "DITT NESTE EVENTYR I IMLIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Fortell oss når du ønsker å reise, hvilken sykkelstil du foretrekker og hvor mye tid du har. Vi kan begynne å diskutere aktuelle ruter rundt Imlil, i nærliggende daler og i den større Atlas-regionen."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Planlegg ferien din i Imlil"
+              },
+              {
+                "kind": "link",
+                "href": "/destinations",
+                "text": "Utforsk alle reisemål"
+              }
+            ],
+            "tone": "dark"
+          }
+        ],
+        "topic": "Reisemål"
+      }
+    }
+  },
+  "da": {
+    "ui": {
+      "seoTitle": "Cykelture i Imlil-dalen | Lokal cykelguide",
+      "seoDescription": "Oplev ruter omkring Imlil-dalen i Marokko, fra MTB-spor og landsbyveje til elcykelrejser. Sammenlign ture med lokale guider.",
+      "focus": "Tema",
+      "inGuide": "I denne guide",
+      "planning": "Planlægning",
+      "privateRides": "Private cykelture på forespørgsel",
+      "expertise": "Lokal ekspertise",
+      "explore": "Udforsk oplevelsen",
+      "plan": "Planlæg en privat cykeltur",
+      "enquire": "Spørg til denne tur",
+      "more": "Udforsk mere",
+      "table": "Tabel",
+      "moreKnowledge": "Mere lokal viden",
+      "moreWays": "Oplev flere måder at cykle på.",
+      "allGuides": "Alle cykelguider",
+      "readGuide": "Læs guiden",
+      "closingKicker": "Dit Marokko, dit tempo",
+      "closingTitle": "Oplev Marokko på din måde.",
+      "closingDescription": "Del dine rejsedatoer, cykelstil og rejsemål. Lad os tale om en privat cykelrejse.",
+      "imlilGuide": "Guide til Imlil-dalen",
+      "related": [
+        [
+          "Mountainbikespor i Atlasbjergene",
+          "Kør MTB i Marokkos Atlasbjerge med lokale guider, fra høje pas og berberlandsbyer til tekniske singletracks og nedkørsler på rød jord.",
+          "Mountainbike"
+        ],
+        [
+          "MTB-ture i Atlasbjergene",
+          "Udforsk Atlasbjergene på mountainbike.",
+          "Mountainbike"
+        ],
+        [
+          "Landevejsture i Marokkos Atlasbjerge",
+          "Oplev guidet landevejscykling i Marokkos Atlasbjerge med panoramiske veje i Det Høje Atlas, bjergstigninger og ruter omkring Marrakech.",
+          "Landevejscykling"
+        ]
+      ]
+    },
+    "guides": {
+      "/destinations/imlil": {
+        "path": "/destinations/imlil",
+        "slug": "imlil",
+        "kind": "guide",
+        "title": "Cykelture i Imlil-dalen i Marokko",
+        "description": "Udforsk Imlil og Toubkal-regionen på MTB, e-MTB, gravelcykel eller landevejscykel.",
+        "image": {
+          "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+          "alt": "Bjerglandskab for cyklister omkring Imlil i Marokkos Høje Atlas"
+        },
+        "sections": [
+          {
+            "id": "one-mountain-region-different-ways-to-experience-it-by-bike",
+            "title": "Én bjergregion, mange måder at opleve den på cykel.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "CYKL GENNEM IMLIL-DALEN"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil ligger i et imponerende bjerglandskab med terrassemarker, traditionelle landsbyer og barske skråninger i Det Høje Atlas. Området kan være udgangspunkt for forskellige cykeloplevelser, fra tekniske mountainbikestier og elektrisk assisterede stigninger til gravelture og landevejsruter på egnede asfaltveje. Det bedste valg afhænger af ruten, årstiden og den form for cykling, du foretrækker."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "En god rejseplan begynder med en ærlig samtale om kondition, cykelfærdigheder, cykeltype, daglige distancer og tid til rådighed. MTB- og enduroruter kan have ujævnt eller teknisk underlag; e-MTB-planer skal tage højde for batteriforbruget; gravelture afhænger af grusvejenes tilstand; og landevejsetaper skal tage højde for højdeforskelle, trafik og vejbelægning. Disse detaljer gør planen praktisk for gruppen."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Du kan begynde med en kort lokal tur eller overveje en længere rejse, der forbinder forskellige dale og cykelområder. Tid til transport, restitution, landsbybesøg og skiftende forhold i bjergene bør planlægges fra starten."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/destinations/atlas-mountains",
+                "text": "Udforsk Atlasbjergene"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-tours",
+            "title": "MTB-, e-MTB-, gravel- og landevejsture omkring Imlil",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "VÆLG DIN CYKELSTIL"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Oplev forskellige idéer til cykelrejser i Imlil-dalen og på de nærliggende ruter i Atlasbjergene. Varigheden er vejledende; den endelige rute, inkluderede ydelser, tilgængelighed og dagsetaper skal bekræftes for dine datoer og din gruppe."
+                ]
+              },
+              {
+                "kind": "tour",
+                "id": "mtb-tour-atlas-mountains-2-day"
+              },
+              {
+                "kind": "card",
+                "title": "MTB-eventyr ved foden af Toubkal",
+                "description": "Brug tre dage på at udforske udvalgte mountainbikeruter ved foden af Toubkal. En flerdagestur kan kombinere spor, bjerglandskaber og landsbybesøg med distancer og teknisk sværhedsgrad tilpasset gruppen. Adgangen til sporene og deres aktuelle tilstand bør undersøges, før ruten bekræftes, især på stejle eller stenede strækninger.",
+                "image": {
+                  "src": "/assets/images/singletrack-mtb-atlas-mountains.webp",
+                  "alt": "MTB-eventyr ved foden af Toubkal"
+                },
+                "href": "/contact?tour=Toubkal+Foothills+MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Endurotur i Imlil-dalen",
+                "description": "For cyklister, der ønsker en mere teknisk oplevelse, fokuserer dette todages endurokoncept på udvalgte nedkørsler og krævende bjergstier omkring Imlil. Rutevalget afhænger af erfaring, cykelopsætning, kondition og tryghed på løst eller udsat underlag. Tal om sporenes sværhedsgrad, eventuelle transfers eller følgebil, hvor det tilbydes, samt alternative etaper, før ruten fastlægges.",
+                "image": {
+                  "src": "/assets/images/enduro-morrocco-cycling-tour.webp",
+                  "alt": "Endurotur i Imlil-dalen"
+                },
+                "href": "/contact?tour=Imlil+Valley+Enduro+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "E-MTB-tur fra Imlil til Ouirgane",
+                "description": "Udforsk Atlasbjergene på elektrisk mountainbike på en rejse, der forbinder udvalgte dalruter omkring Imlil og Ouirgane. Elektrisk assistance gør stigninger lettere, men planen skal stadig tage højde for underlag, højdemeter, batterirækkevidde, opladning og alle deltagernes evner. Dagsetaperne bør vælges efter kontrol af rutemuligheder og forhold.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "E-MTB-tur fra Imlil til Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+E-MTB+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "E-MTB-eventyr i Det Høje Atlas",
+                "description": "Brug fire dage på at udforske bjerglandskaber og landlige spor i Det Høje Atlas med elektrisk assistance. Turen kan omfatte udvalgte stigninger, landsbyruter og varierede landskaber, med dagsdistancer tilpasset batterikapacitet, højdemeter, opladningsmuligheder og gruppens tryghed i teknisk terræn. Bekræft cykel og støtteordninger inden rejsen.",
+                "image": {
+                  "src": "/assets/images/ebike-tour-atlas-mountains-morocco.webp",
+                  "alt": "E-MTB-eventyr i Det Høje Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+E-MTB+Adventure"
+              },
+              {
+                "kind": "card",
+                "title": "Elcykelferie blandt Imlils landsbyer",
+                "description": "Nyd en kortere cykelferie med elektrisk assistance omkring Imlil, med overkommelige etaper og tid til at nyde bjergudsigt og landsbyliv. En egnet rute afhænger af cykel, erfaring, stigninger og underlag. Tal om batterirækkevidde og opladningsbehov på forhånd, så planen forbliver behagelig og realistisk.",
+                "image": {
+                  "src": "/assets/images/group-ebike-tour-morocco.webp",
+                  "alt": "Elcykelferie blandt Imlils landsbyer"
+                },
+                "href": "/contact?tour=Imlil+Village+E-Bike+Escape"
+              },
+              {
+                "kind": "card",
+                "title": "Graveltur fra Imlil til Ouirgane",
+                "description": "Udforsk landlige veje og egnede gravelspor ved foden af Atlasbjergene på en tredagesrejse mellem udvalgte dalområder. Underlag og stigninger varierer, så planlægningen bør tage højde for dækvalg, sikker bremsning, stigninger, vandstop og afstande mellem faciliteter. Den endelige rute bør afspejle din erfaring og sporenes aktuelle tilstand.",
+                "image": {
+                  "src": "/assets/images/gravel-bike-atlas-mountains.webp",
+                  "alt": "Graveltur fra Imlil til Ouirgane"
+                },
+                "href": "/contact?tour=Imlil+to+Ouirgane+Gravel+Escape"
+              },
+              {
+                "kind": "tour",
+                "id": "atlas-mountains-gravel-ride-4-day"
+              },
+              {
+                "kind": "card",
+                "title": "Gravelrejse fra Marrakech til Imlil",
+                "description": "Start i Marrakech på en kort gravelrejse mod Atlasbjergene ad veje og spor udvalgt til din gruppe. Ruten bør tage højde for trafik nær byen, skiftende underlag, højdemeter og overgangen til bjergterræn. Bekræft mødesteder, transfers og sikre, egnede cykelstrækninger før afgang.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Gravelrejse fra Marrakech til Imlil"
+                },
+                "href": "/contact?tour=Marrakech+to+Imlil+Gravel+Journey"
+              },
+              {
+                "kind": "card",
+                "title": "Landevejstur i Imlil og Atlasbjergene",
+                "description": "Udforsk asfalterede bjergveje og landskabet omkring Imlil på en landevejsferie tilpasset dit tempo og din erfaring med stigninger. Daglige højdemeter, vejforhold, trafik, vejr og restitution påvirker ruten. Turen bør identificere egnede vejstrækninger og afsætte nok tid til transfers og stop mellem etaperne.",
+                "image": {
+                  "src": "/assets/images/road-cycling-tour-morocco.webp",
+                  "alt": "Landevejstur i Imlil og Atlasbjergene"
+                },
+                "href": "/contact?tour=Imlil+and+Atlas+Road+Cycling+Tour"
+              },
+              {
+                "kind": "card",
+                "title": "Landevejstur over passene i Det Høje Atlas",
+                "description": "Planlæg en firedages landevejsrejse på udvalgte bjergveje og stigninger i Atlasbjergene. Ruten kan tilpasses din kondition, foretrukne dagsdistance og lyst til højdemeter, med realistiske etaper og tid til restitution. Vejforhold, trafik, årstidens vejr og transportafstande skal vurderes, før ruten bekræftes.",
+                "image": {
+                  "src": "/assets/images/road-cycling-morocco.webp",
+                  "alt": "Landevejstur over passene i Det Høje Atlas"
+                },
+                "href": "/contact?tour=High+Atlas+Mountain+Passes+Ride"
+              },
+              {
+                "kind": "tour",
+                "id": "private-road-cycling-tour-4-to-7-days"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "choose-a-cycling-experience-that-fits-the-mountain-terrain",
+            "title": "Vælg en cykeloplevelse, der passer til bjergterrænet.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "DIN CYKEL. DIN RUTE. DIT TEMPO."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Den rette tur afhænger af mere end distance. Tekniske spor kræver gode cykelfærdigheder, elcykler en realistisk batteriplan, gravelruter de rigtige dæk, og landevejsetaper afhænger af stigninger, trafik og forhold. Del dine ønsker, så vi kan drøfte muligheder, der passer til gruppen, før en rute bekræftes."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Tal med os om dine cykelplaner"
+              }
+            ],
+            "tone": "dark"
+          },
+          {
+            "id": "discover-more-of-the-high-atlas",
+            "title": "Oplev mere af Det Høje Atlas",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "UDFORSK DE NÆRLIGGENDE OMRÅDER"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Imlil kan være en del af en større cykelferie. Afhængigt af den valgte cykel og ruteforhold kan du udforske nærliggende dale eller forbinde området med en rejse, der begynder i Marrakech."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Imlil og Toubkal",
+                "description": "Oplev bjerglandsbyer, terrassemarker og imponerende udsigter omkring Imlil og Toubkal-regionen. Vælg spor, elektrisk assisterede ruter eller egnede veje efter din erfaring og de lokale forhold.",
+                "image": {
+                  "src": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+                  "alt": "Imlil og Toubkal"
+                },
+                "href": "/destinations/toubkal"
+              },
+              {
+                "kind": "card",
+                "title": "Ouirgane-dalen",
+                "description": "Et roligere Atlaslandskab med dyrkede dale, landsbyer og landlige spor. Afhængigt af ruteforholdene kan området egne sig til MTB-, e-MTB- og gravelture eller indgå i en længere flerdagesrejse.",
+                "image": {
+                  "src": "/assets/images/ouirgane-valley-ebike-tour.webp",
+                  "alt": "Ouirgane-dalen"
+                }
+              },
+              {
+                "kind": "card",
+                "title": "Forbjergene i Det Høje Atlas",
+                "description": "Udforsk udvalgte bjergspor og asfalterede veje med skiftende højdeforskelle og vid udsigt. Sværhedsgraden varierer, så planlæg efter cykeltype, gruppens erfaring og årstiden.",
+                "image": {
+                  "src": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+                  "alt": "Forbjergene i Det Høje Atlas"
+                },
+                "href": "/destinations/atlas-mountains"
+              },
+              {
+                "kind": "card",
+                "title": "Marrakech og det omkringliggende landskab",
+                "description": "Brug Marrakech som udgangspunkt for kortere ture eller en længere rejse ind i Atlasbjergene. Bekræft startsted, transfers, trafikforhold og rutens underlag for den valgte cykeldisciplin.",
+                "image": {
+                  "src": "/assets/images/cycling-tour-from-marrakech.webp",
+                  "alt": "Marrakech og det omkringliggende landskab"
+                },
+                "href": "/destinations/marrakech"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "make-time-for-the-villages-valleys-and-mountain-views",
+            "title": "Giv dig tid til landsbyerne, dalene og bjergudsigten.",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/group-cycling-atlas-mountains.webp",
+                "alt": "Cyklister udforsker Det Høje Atlas i Marokko"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Oplevelsen af at cykle omkring Imlil måles ikke kun i kilometer. En tur kan føre gennem dyrkede dale, bjerglandsbyer og landskaber, der ændrer sig ved hvert sving. Tid til pauser og lokale oplevelser kan gøre rejsen mere givende end at skynde sig gennem en liste med etaper."
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "God planlægning gør disse øjeblikke mulige. Overvej cykeldisciplin, daglig belastning, transfers, overnatning, udstyr, sæsonforhold og alle gruppemedlemmers ønsker. Uanset om du vælger MTB, e-MTB, gravel eller landevej, bør programmet bygge på egnede ruter og realistiske rejsetider."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/about",
+                "text": "Lær om vores tilgang"
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "a-practical-plan-for-your-preferred-style-of-cycling",
+            "title": "En praktisk plan for din foretrukne cykelstil.",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "PLANLÆG MED LOKAL VIDEN"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Ruterne varierer i bjergregionen, så rejseplanen bør tage højde for din foretrukne cykelstil, dine evner og forholdene på dine rejsedatoer. Drøft de praktiske detaljer, før de endelige aftaler indgås."
+                ]
+              },
+              {
+                "kind": "card",
+                "title": "Valg af cykeldisciplin",
+                "description": "Sammenlign MTB, e-MTB, gravel og landevej efter det underlag og den oplevelse, du ønsker."
+              },
+              {
+                "kind": "card",
+                "title": "Ruter tilpasset dig",
+                "description": "Tal om kondition, cykelfærdigheder, dagsdistance og antallet af højdemeter, der passer til gruppen."
+              },
+              {
+                "kind": "card",
+                "title": "Realistisk logistik",
+                "description": "Overvej transfers, cykelopsætning, overnatning, bagage og eventuelle batteribehov."
+              },
+              {
+                "kind": "card",
+                "title": "Tid til at udforske",
+                "description": "Afsæt tid til bjerglandskaber, landsbybesøg, hvile og skiftende forhold undervejs."
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "imlil-valley-cycling-frequently-asked-questions",
+            "title": "Cykling i Imlil-dalen: ofte stillede spørgsmål",
+            "blocks": [
+              {
+                "kind": "p",
+                "parts": [
+                  "Find svar på almindelige spørgsmål om cykeldiscipliner, ruter og planlægning af en tur omkring Imlil. Kontakt os med datoer og præferencer for at tale om en mere konkret rejseplan."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=details",
+                "text": "Spørg os om din rejse"
+              },
+              {
+                "kind": "faq",
+                "question": "Hvilke cykelstile kan jeg dyrke omkring Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Afhængigt af den konkrete rute, de aktuelle forhold og din erfaring kan du drøfte muligheder for mountainbike, e-MTB, gravel og landevejscykling. Adgang til spor, underlag, stigninger og trafik varierer i området, så programmet bør tilpasses den valgte cykel og cykelstil."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Er Imlil egnet til begyndere?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Nogle lettere veje eller udvalgte spor kan være egnede til motionscyklister, mens tekniske spor, stejle stigninger og ujævne underlag kræver mere erfaring. Fortæl om din sædvanlige cykeldistance, kondition og tryghed på cyklen, så vi kan drøfte en passende rute. Ikke alle bjergstier er egnede til alle cyklister eller cykler."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Hvornår er det bedst at cykle omkring Imlil?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Forår og efterår er ofte behagelige perioder på mange ruter i lavere og mellemhøje områder, men forholdene afhænger af højden og den konkrete rute. I højderne kan det være koldt eller sne, og om sommeren kan temperaturerne stige i de lavere dale. Undersøg forholdene for rejsedatoerne og ruten, før turen bekræftes."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Kan jeg kombinere MTB, e-MTB, gravel og landevejscykling i én ferie?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "En blandet cykelferie kan være mulig, hvis ruteområder, tilgængelige cykler, transfers og gruppens præferencer passer sammen. De forskellige discipliner kræver forskelligt underlag og udstyr, så drøft rækkefølgen af aktiviteter, cykellogistik og dagsdistancer, før programmet fastlægges."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Hvad skal jeg tage højde for på en e-MTB-tur?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Batterikapacitet, højdemeter, assistanceniveau, cyklistens vægt, temperatur, terræn og opladningsmuligheder påvirker rækkevidden. Planen bør rumme en passende batterireserve og realistiske etaper. Bekræft cykel og støtteordninger, før du tager på længere eller mere afsidesliggende ruter."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "faq",
+                "question": "Kan jeg arrangere en privat cykelferie?",
+                "content": [
+                  {
+                    "kind": "p",
+                    "parts": [
+                      "Du kan forespørge om en privat rejse for venner, par eller en gruppe, der rejser sammen. Del datoer, gruppestørrelse, cykeldisciplin, erfaring og ønsker til overnatning. Disse oplysninger hjælper med at finde egnede ruter og praktiske aftaler, der skal bekræftes."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tone": "standard"
+          },
+          {
+            "id": "ready-to-explore-the-high-atlas-by-bike",
+            "title": "Klar til at udforske Det Høje Atlas på cykel?",
+            "blocks": [
+              {
+                "kind": "image",
+                "src": "/assets/images/atlas-mountains-bike-trip-from-marrakech.webp",
+                "alt": "Cykling gennem bjerglandskabet i Marokkos Atlasregion"
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "DIT NÆSTE IMLIL-EVENTYR"
+                ]
+              },
+              {
+                "kind": "p",
+                "parts": [
+                  "Fortæl os, hvornår du gerne vil rejse, hvilken cykelstil du foretrækker, og hvor meget tid du har. Sammen kan vi drøfte egnede ruter omkring Imlil, i de nærliggende dale og i den øvrige Atlasregion."
+                ]
+              },
+              {
+                "kind": "link",
+                "href": "/contact?destination=Imlil+Valley&request=planning",
+                "text": "Planlæg din ferie i Imlil"
+              },
+              {
+                "kind": "link",
+                "href": "/destinations",
+                "text": "Udforsk alle destinationer"
+              }
+            ],
+            "tone": "dark"
+          }
+        ],
+        "topic": "Destinationer"
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "atlas-mountains",
+    "name": "Atlas Mountains",
+    "image": "/assets/images/atlas-mountains-cycling-tour-morocco.webp",
+    "description": "The High Atlas is one of Morocco's most rewarding regions to explore by bike. Mountain tracks, rugged valleys, village lanes and high viewpoints create a varied setting for MTB, E-MTB, gravel and road cycling. The right route depends on altitude, the season, daily distance and your group's riding experience, so leave room to adapt the plan to the conditions.",
+    "tag": "HIGH PASSES · MOUNTAIN TRAILS",
+    "source": "https://mountain-bike-morocco.com/destinations/atlas-mountains",
+    "hero": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+    "introTitle": "A mountain journey shaped by trails, villages and wide-open views.",
+    "overview": [
+      "RIDE THE HIGH ATLAS",
+      "The Atlas Mountains offer a varied setting for a cycling holiday in Morocco. Mountain tracks cross rugged slopes, roads climb towards high passes and routes pass through valleys where fields and villages follow the shape of the land. Riding gives you time to experience these changing landscapes gradually, with stops for viewpoints and local discoveries along the way.",
+      "There is no single route that suits every cyclist. Mountain bikers may prefer technical trails and descents; E-MTB riders may want assistance on longer climbs; gravel cyclists may enjoy quieter tracks and rural roads; and road riders may be drawn to sustained climbs and mountain passes. The best plan takes account of your experience, the time available, seasonal conditions and how much riding you want to do each day.",
+      "Transfers, altitude, route surface, support and accommodation all affect the shape of a multi-day journey. Share your priorities before confirming an itinerary so the practical details can be considered alongside the experience you want from the mountains."
+    ]
+  },
+  {
+    "id": "imlil-toubkal",
+    "name": "Imlil & Toubkal",
+    "image": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+    "description": "Explore the High Atlas around Imlil and the Toubkal foothills, where terraced valleys, mountain villages and rugged slopes shape the ride. Compare suitable MTB, E-MTB, gravel and road options, with route choice matched to the group, season and riding experience.",
+    "tag": "HIGH ATLAS · VILLAGE & MOUNTAIN RIDES",
+    "source": "https://mountain-bike-morocco.com/destinations/imlil-toubkal",
+    "hero": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+    "introTitle": "From Imlil village to the Toubkal foothills, explore the Atlas by bike.",
+    "overview": [
+      "RIDE IMLIL & TOUBKAL",
+      "Imlil and the Toubkal foothills sit among terraced fields, traditional settlements and steep High Atlas slopes. The landscape changes quickly with altitude, from cultivated valley roads to rugged mountain tracks. The area can be a starting point for different cycling experiences, from technical mountain bike trails and electric- assisted climbs to gravel outings and road rides on suitable paved routes. The best choice depends on the route, the season and the kind of riding you enjoy.",
+      "A good itinerary begins with an honest conversation about fitness, handling skills, bike type, daily distance and available time. MTB and enduro routes may involve rough or technical surfaces; E-MTB plans need to account for battery use; gravel journeys depend on the condition of tracks; and road cycling stages should reflect elevation, traffic and the condition of paved roads. Checking these details helps keep the plan practical for your group.",
+      "You can start with a short local ride or discuss a longer journey connecting selected valleys and riding areas. Time for transfers, recovery, village stops and changing mountain conditions should be built into the plan rather than added at the last minute."
+    ]
+  },
+  {
+    "id": "toubkal",
+    "name": "Mount Toubkal Region",
+    "image": "/assets/images/mountain-biking-atlas-mountains-morocco.webp",
+    "description": "Around the Toubkal region, the landscape rises quickly from cultivated valleys to rugged high mountain terrain. Cycling routes are best planned with careful attention to elevation, weather, track conditions and the time available. This region can be a memorable part of a guided MTB or E-MTB itinerary when the riding plan suits the season and the riders taking part.",
+    "tag": "DRAMATIC PEAKS · HIGH ATLAS",
+    "source": "https://mountain-bike-morocco.com/destinations/toubkal",
+    "hero": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+    "introTitle": "One iconic mountain region. Four ways to explore it by bike.",
+    "overview": [
+      "RIDE THE MOUNT TOUBKAL REGION",
+      "Toubkal sits in a striking mountain landscape of terraced fields, traditional settlements and rugged slopes below the High Atlas. The area can be a starting point for different cycling experiences, from technical mountain bike trails and electric- assisted climbs to gravel outings and road rides on suitable paved routes. The best choice depends on the route, the season and the kind of riding you enjoy.",
+      "A good itinerary begins with an honest conversation about fitness, handling skills, bike type, daily distance and available time. MTB and enduro routes may involve rough or technical surfaces; E-MTB plans need to account for battery use; gravel journeys depend on the condition of tracks; and road cycling stages should reflect elevation, traffic and the condition of paved roads. Checking these details helps keep the plan practical for your group.",
+      "You can start with a short local ride or discuss a longer journey connecting selected valleys and riding areas. Time for transfers, recovery, village stops and changing mountain conditions should be built into the plan rather than added at the last minute."
+    ]
+  },
+  {
+    "id": "anti-atlas",
+    "name": "Anti-Atlas",
+    "image": "/assets/images/south-morocco-cycling-tour.webp",
+    "description": "The Anti-Atlas brings a different character to a Moroccan cycling holiday, with rugged rock formations, dry valleys, remote settlements and quiet roads. It can suit riders looking for a journey away from busier mountain areas, particularly on gravel and road routes. Distances between services, temperature, water and support logistics need to be considered when planning each stage.",
+    "tag": "ROCKY HILLS · QUIET ROUTES",
+    "source": "https://mountain-bike-morocco.com/destinations/anti-atlas",
+    "hero": "/assets/images/anti-atlas-cycling-tour.webp",
+    "introTitle": "Granite hills, quiet routes and four ways to explore by bike.",
+    "overview": [
+      "RIDE SOUTHERN MOROCCO",
+      "The Anti-Atlas offers a different feel from Morocco's higher mountain regions. Around Tafraoute and the surrounding countryside, riders can encounter rugged hills, striking rock formations, dry valleys and small settlements linked by rural roads and tracks. The region can suit several styles of cycling, but the right route depends on whether you prefer technical mountain biking, electric-assisted riding, gravel routes or longer days on paved roads.",
+      "Planning should start with your experience, bike setup, travel dates and preferred daily distance. Mountain bike routes may involve rough or rocky terrain; E-MTB plans need to account for battery range and exposed conditions; gravel itineraries depend on the surface and navigation; and road cycling stages should reflect elevation, traffic and road condition. In all cases, water, temperature and realistic distances matter.",
+      "You can enquire about a short ride based around Tafraoute or a longer journey connecting selected areas of southern Morocco. Transfers, overnight stops, recovery time and local route conditions should be checked before the final itinerary is agreed."
+    ]
+  },
+  {
+    "id": "marrakech",
+    "name": "Marrakech & Countryside",
+    "image": "/assets/images/cycling-tour-from-marrakech.webp",
+    "description": "Marrakech is a practical starting point for short guided rides and longer journeys into the surrounding countryside. From the city, a cycling itinerary may head towards rural roads, foothills and nearby valleys, or connect with other regions of Morocco. Consider transfer times, the time of day, traffic, the chosen bike type and how much time you want to spend riding.",
+    "tag": "THE RED CITY · RIDES BEYOND",
+    "source": "https://mountain-bike-morocco.com/destinations/marrakech",
+    "hero": "/assets/images/mountain-bike-morocco-hero.webp",
+    "introTitle": "City culture, open landscapes and four ways to explore by bike.",
+    "overview": [
+      "START IN THE RED CITY",
+      "Marrakech offers a practical starting point for a cycling holiday that can range from a short countryside ride to a longer journey into the Atlas Mountains or towards the Atlantic. Leaving the busy city behind brings a change of pace, with rural roads, open foothills, villages and desert-edge scenery all possible depending on the route selected. Cycling gives you an opportunity to experience the landscape beyond the main sights and build a trip around the kind of riding you enjoy.",
+      "Different disciplines call for different routes. MTB and enduro rides may involve rough tracks or technical descents; E-MTB itineraries need to account for battery capacity and elevation; gravel journeys depend on surface quality; and road cycling stages should reflect gradients, traffic and paved-road conditions. Share your experience, bike setup and preferred daily distance early so that the proposed route can be assessed realistically.",
+      "Whether you want a single ride during a city break or several days linking Marrakech with the surrounding countryside, good planning should leave room for transfers, water stops, recovery and local discoveries. Exact routes, availability and inclusions should be confirmed for your travel dates."
+    ]
+  },
+  {
+    "id": "agafay-desert",
+    "name": "Agafay Desert",
+    "image": "/assets/images/desert-agafay-morocco.webp",
+    "description": "Within reach of Marrakech, the Agafay area offers an open, rocky landscape that contrasts with the greener Atlas valleys. Selected tracks can be considered for MTB, E-MTB or gravel riding, depending on surface and conditions. Plan carefully around heat, water, exposure, route distance and bike suitability, and confirm the intended route before setting off.",
+    "tag": "OPEN HORIZONS · ROCKY TERRAIN",
+    "source": "https://mountain-bike-morocco.com/destinations/agafay-desert",
+    "hero": "/assets/images/agafay-desert-morocco.webp",
+    "introTitle": "Rocky tracks, open horizons and four ways to ride Agafay.",
+    "overview": [
+      "ON THE ROCKY DESERT EDGE",
+      "Agafay is a rocky, arid landscape within reach of Marrakech, offering a striking change from the city streets and greener mountain valleys. Rather than broad sand dunes, the area is known for stony hills, dry tracks and open views. The best cycling route depends on the surface available, your bike setup, the time of year and how comfortable you are riding in exposed conditions.",
+      "Each discipline needs a different approach. MTB routes require confidence on uneven, rocky ground; E-MTB plans need to account for battery range and charging; gravel routes must suit tyre width and surface conditions; and road cycling should use suitable paved roads while considering traffic and gradients. Share your riding experience, equipment and preferred distance so the route can be assessed realistically.",
+      "Whether you want a single day ride or a longer journey that combines Agafay with the Lake Takerkoust area or Atlas foothills, planning should allow for heat, water, transfers and regular breaks. Exact routes, access, availability and inclusions should be confirmed for your travel dates."
+    ]
+  },
+  {
+    "id": "sahara-desert",
+    "name": "Sahara & Southern Morocco",
+    "image": "/assets/images/sahara-morocco-cycling-holiday.webp",
+    "description": "Southern Morocco adds wide horizons, dry valleys, oasis settlements and desert-edge tracks to a cycling journey. Routes can be designed around scenic riding and regional discovery, but distances, temperature, water availability and support become especially important away from larger towns. A multi-region itinerary should allow realistic transfer time as well as time on the bike.",
+    "tag": "DESERT TRACKS · WIDE LANDSCAPES",
+    "source": "https://mountain-bike-morocco.com/destinations/sahara-desert",
+    "hero": "/assets/images/sahara-morocco-cycling-holiday.webp",
+    "introTitle": "Desert roads, remote tracks and four ways to explore southern Morocco.",
+    "overview": [
+      "SOUTHERN MOROCCO DESERT ROUTES",
+      "Morocco’s Sahara gateway region lies far beyond Marrakech and offers a landscape very different from the High Atlas: broad dry valleys, palm groves, plateaus and the great dunes near Merzouga. A cycling trip here needs careful planning because routes, access, water sources and support can be far apart. The best cycling route depends on the surface available, your bike setup, the time of year and how comfortable you are riding in exposed conditions.",
+      "Each discipline needs a different approach. MTB routes require confidence on uneven, rocky ground; E-MTB plans need to account for battery range and charging; gravel routes must suit tyre width and surface conditions; and road cycling should use suitable paved roads while considering traffic and gradients. Share your riding experience, equipment and preferred distance so the route can be assessed realistically.",
+      "Whether you want a shorter ride or a longer journey linking Merzouga, Erg Chebbi, the Draa Valley or Atlas foothill routes, planning should allow for heat, water, transfers, resupply points and regular breaks. Exact routes, access, availability and inclusions should be confirmed for your travel dates."
+    ]
+  },
+  {
+    "id": "atlantic-coast",
+    "name": "Atlantic Coast",
+    "image": "/assets/images/essaouira-cycling-holiday.webp",
+    "description": "Morocco's Atlantic coast offers a different rhythm, with ocean views, coastal communities and routes through the countryside. It may suit road and gravel riders looking for open roads and changing scenery, or travellers who want to combine riding with time beside the sea. Route choice should account for wind, road conditions, distances and the group's preferred pace.",
+    "tag": "OCEAN AIR · COASTAL RIDING",
+    "source": "https://mountain-bike-morocco.com/destinations/atlantic-coast",
+    "hero": "/assets/images/atlantic-coast-cycling-tour-morocco.webp",
+    "introTitle": "Coastal air, rural tracks and open roads—four ways to explore Essaouira.",
+    "overview": [
+      "MOROCCO’S ATLANTIC COAST",
+      "Essaouira makes a distinctive base for a cycling holiday in Morocco. The Atlantic setting, surrounding countryside and routes towards places such as Sidi Kaouki offer an alternative to the high mountain terrain of the Atlas. Depending on the trip, riders can explore suitable paved roads, firm tracks and selected trails, with the itinerary built around the landscapes and riding style they enjoy.",
+      "Each discipline calls for a different plan. MTB routes should match your technical ability and the condition of the trails; E-MTB journeys need realistic battery and charging plans; gravel routes need suitable tyres and a careful look at loose or sandy sections; and road cycling should account for wind, traffic, road surfaces and elevation. The best route is the one that fits the rider and conditions, rather than a fixed distance chosen in advance.",
+      "A short coastal ride can fit into a city break, while a longer itinerary can explore more of the rural region or link selected riding areas with Marrakech. Confirm route access, daily mileage, weather considerations, support, accommodation and transfers before the trip is finalised."
+    ]
+  }
+]

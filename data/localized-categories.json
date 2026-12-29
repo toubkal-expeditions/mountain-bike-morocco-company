@@ -1,0 +1,2886 @@
+{
+  "fr": {
+    "ui": {
+      "eyebrow": "Voyages à vélo privés · Maroc",
+      "collectionCount": "Collection de circuits",
+      "journeys": "{n} itinéraires à vélo",
+      "riding": "Expérience cycliste",
+      "planning": "Organisation",
+      "atGlance": "En bref",
+      "explore": "Explorer les circuits",
+      "plan": "Préparer un voyage privé",
+      "experience": "L’expérience",
+      "rhythm": "Trouvez votre rythme",
+      "starts": "Nous partons de votre niveau.",
+      "differences": "Des cyclistes différents, des ambitions différentes. Trouvez l’expérience qui vous correspond.",
+      "collectionKicker": "La collection de voyages",
+      "englishNotice": "Les fiches de circuits et itinéraires sont actuellement en anglais (EN).",
+      "bespokeTitle": "Votre itinéraire idéal n’est pas ici ?",
+      "bespokeText": "Créons un voyage privé adapté à vos dates, votre niveau et vos envies.",
+      "yourDates": "Vos dates",
+      "yourPace": "Votre rythme",
+      "yourRoute": "Votre parcours",
+      "bespokeAction": "Créer mon voyage",
+      "designed": "Pensé pour vous",
+      "knowledge": "Connaissance locale.",
+      "personal": "Un voyage personnel.",
+      "talk": "Parlons de votre projet",
+      "processTitle": "De la première discussion au départ",
+      "step1Title": "Parlez-nous de votre projet",
+      "step1Text": "Indiquez vos dates, votre discipline, la taille du groupe et vos envies de découverte.",
+      "step2Title": "Construisons votre itinéraire",
+      "step2Text": "Discutons des parcours, étapes, vélos et de l’assistance nécessaire.",
+      "step3Title": "Roulez en confiance",
+      "step3Text": "Confirmez les détails avec notre équipe locale avant le départ.",
+      "startPlanning": "Commencer à préparer votre voyage",
+      "private": "Privé et sur mesure",
+      "better": "Mieux ensemble.",
+      "terms": "À vos conditions.",
+      "privateText": "Voyagez avec vos partenaires de vélo préférés. Nous discuterons du terrain, du rythme et de la logistique pour votre groupe.",
+      "friends": "Amis et clubs",
+      "couples": "Couples",
+      "families": "Familles",
+      "solo": "Voyageurs solos",
+      "availability": "Vérifier les disponibilités sur WhatsApp",
+      "hosts": "Rencontrez vos hôtes",
+      "teamFirst": "Une équipe qui vit",
+      "teamSecond": "et roule au Maroc.",
+      "teamText": "Installée à Imlil dans le Haut Atlas, Mountain Bike Morocco réunit des guides locaux, une expertise du vélo et l’amour des lieux traversés.",
+      "meet": "Rencontrer notre équipe",
+      "reviewSource": "Tripadvisor · Résumé d’un avis",
+      "travelled": "Voyage en",
+      "readReviews": "Lire les avis",
+      "all": "Tous les circuits",
+      "day": "À la journée",
+      "short": "2–4 jours",
+      "long": "5 jours et +",
+      "flex": "Flexible",
+      "search": "Rechercher",
+      "searchPlaceholder": "Chercher un circuit ou une destination",
+      "style": "Discipline",
+      "allStyles": "Toutes les disciplines",
+      "sort": "Trier par",
+      "recommended": "Recommandés",
+      "shortest": "Les plus courts",
+      "longest": "Les plus longs",
+      "alphabetical": "Nom A–Z",
+      "results": "{shown} sur {total} circuits",
+      "reset": "Réinitialiser les filtres",
+      "noResults": "Aucun circuit trouvé",
+      "emptyText": "Essayez une autre recherche ou ajustez vos filtres.",
+      "browseAll": "Voir tous les circuits",
+      "more": "Afficher plus de circuits",
+      "durationFilter": "Durée du séjour",
+      "catalogue": "Catalogue de circuits",
+      "distance": "DISTANCE",
+      "gain": "DÉNIVELÉ",
+      "high": "POINT HAUT",
+      "days": "JOURS",
+      "custom": "Sur mesure",
+      "terrain": "Terrain",
+      "figures": "Chiffres indicatifs · à confirmer avec votre guide",
+      "booking": "Réserver",
+      "itinerary": "Voir l’itinéraire",
+      "save": "Enregistrer",
+      "remove": "Retirer des favoris",
+      "view": "Voir",
+      "difficultyUnknown": "À confirmer",
+      "difficultyModerateHard": "Modéré à difficile",
+      "difficultyEasyModerate": "Facile à modéré",
+      "difficultyInterAdvanced": "Intermédiaire à avancé",
+      "difficultyChallenging": "Difficile",
+      "difficultyModerate": "Modéré",
+      "difficultyEasy": "Facile",
+      "terrainMtb": "Sentiers et pistes de montagne",
+      "terrainEmtb": "Pistes et sentiers de montagne",
+      "terrainGravel": "Pistes gravel et routes",
+      "terrainRoad": "Routes asphaltées et cols",
+      "terrainOther": "Selon le parcours choisi",
+      "distNote": "Distance totale indicative",
+      "gainNote": "Dénivelé positif indicatif",
+      "highNote": "Plus haut point indiqué, à confirmer",
+      "daysNote": "Durée indicative",
+      "collections": "Collections à vélo",
+      "allCollections": "Toutes les collections",
+      "exploreCollections": "Découvrir les collections"
+    },
+    "categories": {
+      "mtb": {
+        "name": "VTT",
+        "title": "Circuits VTT au Maroc",
+        "headline": "Suivez les sentiers, loin des foules.",
+        "intro": "Des chemins ancestraux aux singletracks techniques du Haut Atlas, découvrez le Maroc à VTT avec des guides locaux. Nous adaptons le circuit à votre expérience et à vos envies.",
+        "highlights": [
+          "Sentiers naturels et singletracks",
+          "Guides locaux de montagne",
+          "Parcours adaptés à votre niveau",
+          "Vélos et assistance à organiser"
+        ],
+        "experiences": [
+          {
+            "title": "Découvrir les sentiers",
+            "description": "Une première immersion entre chemins de village, vallées et panoramas."
+          },
+          {
+            "title": "Explorer plus loin",
+            "description": "Reliez villages isolés et vallées de montagne sur plusieurs jours."
+          },
+          {
+            "title": "Terrain technique",
+            "description": "Échangez avec votre guide sur les descentes rocheuses et les parcours enduro."
+          }
+        ],
+        "collectionTitle": "Trouvez votre aventure en montagne.",
+        "collectionDescription": "Des escapades dans l’Atlas aux longues expéditions dans le sud marocain, choisissez votre circuit VTT.",
+        "planning": "Indiquez votre expérience, les distances souhaitées et les descentes que vous appréciez. Nous discuterons d’un équilibre entre défi, paysages et récupération.",
+        "seoDescription": "Explorez le Haut Atlas à VTT avec des guides locaux : singletracks, villages et expéditions privées, adaptées à votre niveau."
+      },
+      "e-mtb": {
+        "name": "VTT électrique",
+        "title": "Circuits VTT électrique au Maroc",
+        "headline": "Allez plus loin. Découvrez davantage.",
+        "intro": "L’assistance électrique ouvre de nouvelles perspectives sur les cols, les villages reculés et le désert marocain. Parcourez ces paysages avec un guide local, selon votre expérience et les capacités du vélo.",
+        "highlights": [
+          "Exploration avec assistance électrique",
+          "Connaissance locale des parcours",
+          "Gestion du rythme et de la batterie",
+          "Options privées avec guide"
+        ],
+        "experiences": [
+          {
+            "title": "Une découverte en douceur",
+            "description": "Explorez les pistes de vallée et les chemins de village avec assistance."
+          },
+          {
+            "title": "Aventures dans le Haut Atlas",
+            "description": "Profitez des paysages de montagne et de longues ascensions sur plusieurs jours."
+          },
+          {
+            "title": "De l’Atlas au désert",
+            "description": "Traversez villages de montagne et pistes ensoleillées du sud."
+          }
+        ],
+        "collectionTitle": "Plus de montagnes, plus de possibilités.",
+        "collectionDescription": "Découvrez les sorties à la journée et les voyages de plusieurs jours en VTT électrique.",
+        "planning": "Parlez-nous de vos sorties habituelles et de votre vélo préféré. Nous discuterons du terrain, de l’assistance, de la recharge et de la logistique.",
+        "seoDescription": "Voyagez à VTT électrique au Maroc : sorties guidées depuis Marrakech, Haut Atlas et désert, avec parcours adaptés et gestion de la batterie."
+      },
+      "gravel": {
+        "name": "Gravel",
+        "title": "Circuits gravel au Maroc",
+        "headline": "Là où s’arrête le bitume.",
+        "intro": "Pistes tranquilles, grands espaces et routes de montagne invitent à l’exploration. Découvrez un voyage gravel entre endurance et plaisir de rouler, avec l’aide de guides connaissant le terrain.",
+        "highlights": [
+          "Pistes reculées et routes paisibles",
+          "Parcours sur revêtements variés",
+          "Guides locaux et itinéraires",
+          "Expéditions privées"
+        ],
+        "experiences": [
+          {
+            "title": "Premières escapades gravel",
+            "description": "Découvrez les pistes pittoresques, loin des routes fréquentées."
+          },
+          {
+            "title": "Traversées de l’Atlas",
+            "description": "Reliez vallées, hameaux isolés et terrains changeants."
+          },
+          {
+            "title": "Expéditions dans le désert",
+            "description": "L’aventure se vit sur les longues pistes ouvertes du sud marocain."
+          }
+        ],
+        "collectionTitle": "Prenez les chemins de traverse.",
+        "collectionDescription": "Découvrez les parcours gravel de l’Atlas, du Sahara et de la côte Atlantique, des courts séjours aux longues traversées.",
+        "planning": "Indiquez votre kilométrage habituel et la proportion de route et de piste souhaitée. Nous discuterons des conditions, des pneus, des étapes et de l’assistance.",
+        "seoDescription": "Explorez le Maroc en gravel : pistes isolées, traversées de l’Atlas et du Sahara, routes tranquilles et circuits privés guidés."
+      },
+      "road": {
+        "name": "Vélo de route",
+        "title": "Circuits vélo de route au Maroc",
+        "headline": "Chaque ascension, un nouvel horizon.",
+        "intro": "Explorez les routes asphaltées paisibles, les cols de montagne et les paysages contrastés du Maroc. Notre équipe locale vous aide à préparer un voyage adapté à vos ambitions.",
+        "highlights": [
+          "Routes asphaltées pittoresques",
+          "Cols de montagne et côte",
+          "Distances et dénivelé à planifier",
+          "Options privées avec guide"
+        ],
+        "experiences": [
+          {
+            "title": "Sorties panoramiques",
+            "description": "Prenez le temps de profiter des routes vallonnées et des paysages."
+          },
+          {
+            "title": "Défis en montagne",
+            "description": "Échangez sur les ascensions et descentes de l’Atlas adaptées à votre expérience."
+          },
+          {
+            "title": "Découverte longue distance",
+            "description": "Reliez plusieurs régions lors d’un circuit de plusieurs jours."
+          }
+        ],
+        "collectionTitle": "La route vous appartient.",
+        "collectionDescription": "Choisissez entre escapades, circuits en montagne et voyages à vélo de route à travers le Maroc.",
+        "planning": "Indiquez vos distances habituelles, votre expérience en montée et votre vélo. Nous discuterons des étapes, des pentes, des pauses et de l’assistance.",
+        "seoDescription": "Parcourez les cols de l’Atlas et les routes du Maroc à vélo de route, avec des circuits privés et des étapes adaptées à votre niveau."
+      },
+      "luxury": {
+        "name": "Voyages à vélo haut de gamme",
+        "title": "Voyages à vélo haut de gamme au Maroc",
+        "headline": "Des parcours exceptionnels, des séjours soignés.",
+        "intro": "Associez le plaisir du vélo au temps de découvrir l’hospitalité marocaine. Nous préparons un voyage privé avec des hébergements choisis, de belles routes et des détails qui font la différence.",
+        "highlights": [
+          "Hébergements soigneusement choisis",
+          "Itinéraire privé",
+          "Un rythme qui vous convient",
+          "Hospitalité locale"
+        ],
+        "experiences": [
+          {
+            "title": "Voyager à votre rythme",
+            "description": "Alternez le plaisir du vélo et des moments de détente et de découverte."
+          },
+          {
+            "title": "Sorties privées panoramiques",
+            "description": "Découvrez des paysages marquants sur des parcours conçus pour votre groupe."
+          },
+          {
+            "title": "Saveurs du Maroc",
+            "description": "Profitez des spécialités locales, des villages et de moments de repos entre les étapes."
+          }
+        ],
+        "collectionTitle": "Bien rouler, se ressourcer.",
+        "collectionDescription": "Découvrez nos séjours à vélo, avec des hébergements et des prestations à définir selon votre groupe.",
+        "planning": "Précisez vos envies d’hébergement, le temps de vélo et les prestations souhaitées. Nous discuterons des disponibilités et de la combinaison idéale.",
+        "seoDescription": "Préparez un voyage à vélo haut de gamme au Maroc : itinéraires privés, hébergements choisis et hospitalité locale dans l’Atlas et au-delà."
+      },
+      "private-groups": {
+        "name": "Groupes privés",
+        "title": "Circuits à vélo pour groupes privés au Maroc",
+        "headline": "Votre groupe, votre Maroc.",
+        "intro": "Rassemblez vos amis, votre club ou vos partenaires de vélo autour d’une aventure sur mesure. Choisissez votre discipline, vos dates et les lieux à découvrir avec l’aide de notre équipe locale.",
+        "highlights": [
+          "Groupes privés et clubs",
+          "Itinéraires flexibles",
+          "Parcours adaptés au groupe",
+          "Assistance coordonnée"
+        ],
+        "experiences": [
+          {
+            "title": "Entre amis à vélo",
+            "description": "Partagez des paysages, des sorties mémorables et des moments hors du quotidien."
+          },
+          {
+            "title": "Clubs cyclistes",
+            "description": "Échangez sur les distances, les terrains et les défis adaptés à votre groupe."
+          },
+          {
+            "title": "Un voyage à partager",
+            "description": "Associez vélo, gastronomie locale et nouvelles découvertes."
+          }
+        ],
+        "collectionTitle": "Créez votre propre voyage.",
+        "collectionDescription": "Parcourez nos idées de circuits privés comme point de départ pour un itinéraire adapté à votre groupe.",
+        "planning": "Précisez la taille du groupe, les niveaux et les dates. Nous discuterons des guides, des vélos et de l’assistance qui conviennent à chacun.",
+        "seoDescription": "Organisez un séjour à vélo privé au Maroc pour amis, clubs et groupes : itinéraires flexibles, guides locaux et logistique adaptée."
+      },
+      "family-mtb": {
+        "name": "Vélo en famille",
+        "title": "Vacances à vélo en famille au Maroc",
+        "headline": "Partagez le plaisir de découvrir.",
+        "intro": "Prenez le temps de vivre une aventure en famille, à un rythme qui convient à tous. Notre équipe locale vous aide à choisir les parcours, les vélos et les arrangements pratiques.",
+        "highlights": [
+          "Planification pour les familles",
+          "Distances et terrain adaptés",
+          "Temps pour les pauses",
+          "Choix des vélos et assistance"
+        ],
+        "experiences": [
+          {
+            "title": "Petites découvertes",
+            "description": "Initiez-vous en douceur aux vallées et aux villages du Maroc."
+          },
+          {
+            "title": "Explorer ensemble",
+            "description": "Prévoyez quelques journées à vélo avec des pauses et de belles découvertes."
+          },
+          {
+            "title": "Au-delà du vélo",
+            "description": "Associez les sorties à la découverte de la vie villageoise et des saveurs locales."
+          }
+        ],
+        "collectionTitle": "De petites découvertes, de grands souvenirs.",
+        "collectionDescription": "Découvrez nos idées de séjours en famille et parlons de l’âge, du niveau et du rythme de chaque participant.",
+        "planning": "Précisez l’âge, la taille, l’expérience et les besoins de chaque cycliste. Nous vérifierons les vélos et les parcours avant de confirmer le séjour.",
+        "seoDescription": "Découvrez le Maroc en famille à vélo : vallées, villages et circuits adaptés au rythme, à l’âge et à l’expérience de chacun."
+      },
+      "from-marrakech": {
+        "name": "Départ de Marrakech",
+        "title": "Circuits à vélo au départ de Marrakech",
+        "headline": "Au-delà de la ville, un autre Maroc.",
+        "intro": "Partez de Marrakech ou de ses environs vers les vallées, les contreforts de l’Atlas et les paysages désertiques. Choisissez une courte escapade ou un voyage guidé plus long.",
+        "highlights": [
+          "Départs de Marrakech",
+          "Paysages de l’Atlas et du désert",
+          "Sorties courtes et longs séjours",
+          "Itinéraires privés"
+        ],
+        "experiences": [
+          {
+            "title": "Une journée hors de la ville",
+            "description": "Découvrez des paysages paisibles à proximité de Marrakech."
+          },
+          {
+            "title": "Vers les montagnes",
+            "description": "Rejoignez les villages et les vallées de l’Atlas sur plusieurs jours."
+          },
+          {
+            "title": "Plus au sud",
+            "description": "Reliez les paysages de montagne aux grands espaces du sud marocain."
+          }
+        ],
+        "collectionTitle": "Votre aventure commence ici.",
+        "collectionDescription": "Découvrez les circuits dont le point d’arrivée ou de départ se trouve à Marrakech ou à proximité.",
+        "planning": "Indiquez votre hébergement, vos dates et votre discipline préférée. Nous discuterons des prises en charge, des transferts et des parcours adaptés.",
+        "seoDescription": "Partez de Marrakech pour des circuits VTT, électriques, gravel ou route vers l’Atlas et le désert, à la journée ou sur plusieurs jours."
+      },
+      "high-atlas": {
+        "name": "Haut Atlas",
+        "title": "Circuits à vélo dans le Haut Atlas",
+        "headline": "Un monde de montagnes à découvrir.",
+        "intro": "Roulez au pied de sommets impressionnants, à travers des vallées reculées et des villages du Haut Atlas. Basée à Imlil, notre équipe vous aide à choisir un circuit adapté à votre expérience.",
+        "highlights": [
+          "Parcours de montagne du Haut Atlas",
+          "Connaissance locale d’Imlil",
+          "Plusieurs disciplines cyclistes",
+          "Options privées avec guide"
+        ],
+        "experiences": [
+          {
+            "title": "Vallées et vie des villages",
+            "description": "Découvrez le rythme des montagnes sur les pistes et routes pittoresques."
+          },
+          {
+            "title": "Grandes aventures en montagne",
+            "description": "Échangez sur les routes exigeantes, les ascensions et le terrain isolé."
+          },
+          {
+            "title": "Une traversée de l’Atlas",
+            "description": "Reliez paysages, villages et journées de vélo enrichissantes."
+          }
+        ],
+        "collectionTitle": "Trouvez votre chemin vers l’Atlas.",
+        "collectionDescription": "Choisissez un séjour guidé en VTT, électrique, gravel ou vélo de route dans le Haut Atlas.",
+        "planning": "Indiquez votre discipline, votre expérience en montée et la saison souhaitée. Nous discuterons de l’altitude, des conditions, des étapes et de l’assistance.",
+        "seoDescription": "Explorez le Haut Atlas à vélo depuis Imlil : VTT, VTT électrique, gravel et route, avec itinéraires privés adaptés à votre expérience."
+      }
+    },
+    "reviews": [
+      {
+        "title": "Une semaine au-delà des attentes",
+        "summary": "Chris a apprécié l’organisation de la semaine dans l’Atlas depuis Imlil, l’attention du guide, les sentiers variés et les repas frais préparés en chemin."
+      },
+      {
+        "title": "Singletracks, paysages et hospitalité",
+        "summary": "Bengt a souligné la souplesse de l’organisation, la gentillesse du guide et de l’équipe, les singletracks, les montagnes et la cuisine locale."
+      },
+      {
+        "title": "Trois jours de paysages et de villages",
+        "summary": "Trail674128 décrit une sortie de trois jours bien organisée, entre beaux villages, vues sur les montagnes et accueil chaleureux depuis Marrakech jusqu’à la fin."
+      },
+      {
+        "title": "Une semaine dans l’Atlas bien organisée",
+        "summary": "Catherine a apprécié cette semaine guidée à VTT, les sites de l’Atlas et l’organisation depuis l’arrivée à l’aéroport jusqu’à la fin du séjour."
+      },
+      {
+        "title": "Une sortie mémorable en VTT électrique à Ouirgane",
+        "summary": "Viktorija a retenu les vues sur la vallée d’Ouirgane, l’énergie du guide local et les histoires partagées en chemin."
+      },
+      {
+        "title": "Un accueil chaleureux dans les montagnes",
+        "summary": "Lisa a apprécié la sympathie des guides locaux et la découverte de la vie des villages de montagne, notamment la cuisine et l’agriculture."
+      }
+    ],
+    "overview": {
+      "title": "Circuits à vélo au Maroc",
+      "headline": "Un pays fait pour le vélo.",
+      "intro": "Des singletracks du Haut Atlas aux pistes du désert et aux routes de la côte Atlantique, choisissez un voyage privé guidé à travers les paysages marocains.",
+      "paragraph1": "VTT sur les chemins ancestraux, VTT électrique pour les longues ascensions, gravel sur les pistes isolées et vélo de route sur les cols : chaque discipline révèle un autre visage du Maroc.",
+      "paragraph2": "Choisissez une sortie depuis Marrakech, un court séjour ou une expédition de plusieurs jours. Notre équipe discute de votre expérience, de vos dates, du terrain et des prestations nécessaires à votre voyage.",
+      "seoDescription": "Circuits privés VTT, VTT électrique, gravel et vélo de route au Maroc : comparez les neuf collections et préparez votre séjour avec des guides locaux."
+    }
+  },
+  "es": {
+    "ui": {
+      "eyebrow": "Viajes privados en bicicleta · Marruecos",
+      "collectionCount": "Colección de rutas",
+      "journeys": "{n} rutas en bicicleta",
+      "riding": "Experiencia ciclista",
+      "planning": "Planificación",
+      "atGlance": "De un vistazo",
+      "explore": "Explorar las rutas",
+      "plan": "Planificar un viaje privado",
+      "experience": "La experiencia",
+      "rhythm": "Encuentra tu ritmo",
+      "starts": "Partimos de tu nivel.",
+      "differences": "Distintos ciclistas, distintas ambiciones. Encuentra la experiencia que encaja contigo.",
+      "collectionKicker": "Colección de viajes",
+      "englishNotice": "Las fichas e itinerarios de las rutas están actualmente en inglés (EN).",
+      "bespokeTitle": "¿No encuentras tu itinerario ideal?",
+      "bespokeText": "Creemos un viaje privado adaptado a tus fechas, capacidades y objetivos.",
+      "yourDates": "Tus fechas",
+      "yourPace": "Tu ritmo",
+      "yourRoute": "Tu ruta",
+      "bespokeAction": "Crear mi viaje",
+      "designed": "Diseñado para ti",
+      "knowledge": "Conocimiento local.",
+      "personal": "Un viaje personal.",
+      "talk": "Hablemos de tus planes",
+      "processTitle": "De la primera conversación a la ruta",
+      "step1Title": "Cuéntanos tu proyecto",
+      "step1Text": "Comparte fechas, disciplina, tamaño del grupo y lugares que quieres descubrir.",
+      "step2Title": "Diseñemos tu itinerario",
+      "step2Text": "Hablemos de recorridos, etapas, bicicletas y apoyo necesario.",
+      "step3Title": "Pedalea con confianza",
+      "step3Text": "Confirma los detalles con nuestro equipo local antes de salir.",
+      "startPlanning": "Empieza a planificar tu viaje",
+      "private": "Privado y a medida",
+      "better": "Mejor en compañía.",
+      "terms": "A tu manera.",
+      "privateText": "Viaja con quienes disfrutas pedaleando. Hablaremos del terreno, ritmo y logística para que el viaje encaje con tu grupo.",
+      "friends": "Amigos y clubes",
+      "couples": "Parejas",
+      "families": "Familias",
+      "solo": "Viajeros solos",
+      "availability": "Consultar disponibilidad por WhatsApp",
+      "hosts": "Conoce a tus anfitriones",
+      "teamFirst": "Un equipo que vive",
+      "teamSecond": "y pedalea en Marruecos.",
+      "teamText": "Desde Imlil, en el Alto Atlas, Mountain Bike Morocco reúne guías locales, experiencia ciclista y amor por los lugares que recorremos.",
+      "meet": "Conoce al equipo local",
+      "reviewSource": "Tripadvisor · Resumen de una opinión",
+      "travelled": "Viaje en",
+      "readReviews": "Leer opiniones",
+      "all": "Todas las rutas",
+      "day": "Rutas de un día",
+      "short": "2–4 días",
+      "long": "5 días o más",
+      "flex": "Flexible",
+      "search": "Buscar",
+      "searchPlaceholder": "Buscar ruta o destino",
+      "style": "Disciplina",
+      "allStyles": "Todas las disciplinas",
+      "sort": "Ordenar por",
+      "recommended": "Recomendadas",
+      "shortest": "Más cortas",
+      "longest": "Más largas",
+      "alphabetical": "Nombre A–Z",
+      "results": "{shown} de {total} rutas",
+      "reset": "Restablecer filtros",
+      "noResults": "No hay rutas que coincidan",
+      "emptyText": "Prueba otra búsqueda o ajusta los filtros.",
+      "browseAll": "Ver todas las rutas",
+      "more": "Cargar más rutas",
+      "durationFilter": "Duración del viaje",
+      "catalogue": "Catálogo de rutas",
+      "distance": "DISTANCIA",
+      "gain": "DESNIVEL",
+      "high": "COTA ALTA",
+      "days": "DÍAS",
+      "custom": "A medida",
+      "terrain": "Terreno",
+      "figures": "Cifras orientativas · a confirmar con tu guía",
+      "booking": "Reservar",
+      "itinerary": "Ver itinerario",
+      "save": "Guardar",
+      "remove": "Quitar de favoritos",
+      "view": "Ver",
+      "difficultyUnknown": "Por confirmar",
+      "difficultyModerateHard": "Moderado a difícil",
+      "difficultyEasyModerate": "Fácil a moderado",
+      "difficultyInterAdvanced": "Intermedio a avanzado",
+      "difficultyChallenging": "Exigente",
+      "difficultyModerate": "Moderado",
+      "difficultyEasy": "Fácil",
+      "terrainMtb": "Senderos y pistas de montaña",
+      "terrainEmtb": "Pistas y senderos de montaña",
+      "terrainGravel": "Pistas gravel y carreteras",
+      "terrainRoad": "Carreteras asfaltadas y puertos",
+      "terrainOther": "Según la ruta elegida",
+      "distNote": "Distancia total orientativa",
+      "gainNote": "Desnivel positivo orientativo",
+      "highNote": "Punto más alto indicado, por confirmar",
+      "daysNote": "Duración orientativa",
+      "collections": "Colecciones de ciclismo",
+      "allCollections": "Todas las colecciones",
+      "exploreCollections": "Explorar colecciones"
+    },
+    "categories": {
+      "mtb": {
+        "name": "Bicicleta de montaña",
+        "title": "Rutas de MTB en Marruecos",
+        "headline": "Sigue los senderos, lejos de las multitudes.",
+        "intro": "Desde antiguos caminos de pueblos hasta singletracks técnicos del Alto Atlas, descubre Marruecos en MTB con guías locales. Adaptamos el recorrido a tu experiencia y tus objetivos.",
+        "highlights": [
+          "Senderos naturales y singletrack",
+          "Guías locales de montaña",
+          "Rutas adaptadas a tu nivel",
+          "Bicicletas y apoyo a organizar"
+        ],
+        "experiences": [
+          {
+            "title": "Descubrir los senderos",
+            "description": "Una primera experiencia entre caminos de pueblos, valles y vistas panorámicas."
+          },
+          {
+            "title": "Explorar más lejos",
+            "description": "Conecta valles remotos y pueblos de montaña en una aventura de varios días."
+          },
+          {
+            "title": "Terreno técnico",
+            "description": "Comenta con tu guía los descensos rocosos y recorridos de enduro."
+          }
+        ],
+        "collectionTitle": "Encuentra tu aventura en la montaña.",
+        "collectionDescription": "Desde escapadas en el Atlas hasta largas expediciones al sur de Marruecos, elige tu ruta en MTB.",
+        "planning": "Cuéntanos tu experiencia, distancias diarias y descensos preferidos. Juntos buscaremos un equilibrio entre reto, paisaje y descanso.",
+        "seoDescription": "Explora el Alto Atlas en MTB con guías locales: singletracks, pueblos y expediciones privadas adaptadas a tu nivel."
+      },
+      "e-mtb": {
+        "name": "MTB eléctrica",
+        "title": "Rutas en MTB eléctrica en Marruecos",
+        "headline": "Llega más lejos. Descubre más.",
+        "intro": "La asistencia eléctrica abre nuevas posibilidades entre puertos, pueblos remotos y desiertos. Explora Marruecos con un guía local y un itinerario adaptado a tu experiencia y a tu bicicleta.",
+        "highlights": [
+          "Exploración con asistencia eléctrica",
+          "Conocimiento local de rutas",
+          "Gestión del ritmo y la batería",
+          "Opciones privadas con guía"
+        ],
+        "experiences": [
+          {
+            "title": "Una introducción tranquila",
+            "description": "Recorre pistas de valles y caminos de pueblos con asistencia eléctrica."
+          },
+          {
+            "title": "Aventuras en el Alto Atlas",
+            "description": "Disfruta de la montaña y de largas subidas durante varios días."
+          },
+          {
+            "title": "De la montaña al desierto",
+            "description": "Conecta pueblos de montaña y pistas soleadas en el sur."
+          }
+        ],
+        "collectionTitle": "Más montañas, más posibilidades.",
+        "collectionDescription": "Descubre salidas de un día y viajes de varios días en MTB eléctrica por el Atlas y el desierto.",
+        "planning": "Cuéntanos cómo sueles pedalear y qué e-bike prefieres. Hablaremos del terreno, asistencia, recarga y logística.",
+        "seoDescription": "Viaja por Marruecos en MTB eléctrica: rutas guiadas desde Marrakech, Alto Atlas y desierto, con recorridos adaptados y planificación de la batería."
+      },
+      "gravel": {
+        "name": "Gravel",
+        "title": "Rutas gravel en Marruecos",
+        "headline": "Donde termina el asfalto.",
+        "intro": "Pistas tranquilas, paisajes abiertos y carreteras de montaña invitan a explorar. Vive un viaje gravel entre aventura y resistencia, con guías que conocen el terreno.",
+        "highlights": [
+          "Pistas remotas y carreteras tranquilas",
+          "Recorridos de superficie mixta",
+          "Guías locales y planificación",
+          "Expediciones privadas"
+        ],
+        "experiences": [
+          {
+            "title": "Primeras escapadas gravel",
+            "description": "Descubre el ritmo de las pistas panorámicas lejos del tráfico."
+          },
+          {
+            "title": "Travesías del Atlas",
+            "description": "Conecta valles, pueblos remotos y terrenos variados."
+          },
+          {
+            "title": "Expediciones por el desierto",
+            "description": "Haz del viaje una aventura en las largas pistas del sur de Marruecos."
+          }
+        ],
+        "collectionTitle": "Toma el camino menos transitado.",
+        "collectionDescription": "Explora recorridos gravel en el Atlas, el Sahara y la costa atlántica, desde escapadas hasta travesías.",
+        "planning": "Cuéntanos tu kilometraje habitual y la mezcla de asfalto y grava que prefieres. Hablaremos de condiciones, neumáticos, etapas y apoyo.",
+        "seoDescription": "Descubre Marruecos en gravel: pistas remotas, travesías del Atlas y el Sahara, carreteras tranquilas y rutas privadas con guía."
+      },
+      "road": {
+        "name": "Ciclismo de carretera",
+        "title": "Rutas de ciclismo de carretera en Marruecos",
+        "headline": "Cada subida, un nuevo horizonte.",
+        "intro": "Explora carreteras asfaltadas tranquilas, puertos de montaña y paisajes de contrastes. Nuestro equipo local te ayuda a diseñar un viaje de carretera a tu medida.",
+        "highlights": [
+          "Carreteras asfaltadas panorámicas",
+          "Puertos de montaña y costa",
+          "Planificación de distancia y desnivel",
+          "Opciones privadas con guía"
+        ],
+        "experiences": [
+          {
+            "title": "Rutas panorámicas",
+            "description": "Disfruta de carreteras onduladas, vistas cambiantes y paradas tranquilas."
+          },
+          {
+            "title": "Retos de montaña",
+            "description": "Comenta con tu guía las subidas y bajadas del Atlas adecuadas a tu experiencia."
+          },
+          {
+            "title": "Descubrimiento de larga distancia",
+            "description": "Conecta distintas regiones en varios días de ciclismo de carretera."
+          }
+        ],
+        "collectionTitle": "La carretera es tuya para descubrir.",
+        "collectionDescription": "Elige escapadas, circuitos de montaña y viajes de carretera por Marruecos.",
+        "planning": "Comparte tus distancias habituales, experiencia en subidas y bicicleta. Hablaremos de etapas, pendientes, paradas y apoyo.",
+        "seoDescription": "Pedalea por los puertos del Atlas y carreteras de Marruecos con circuitos privados y etapas adaptadas a tu nivel de ciclismo."
+      },
+      "luxury": {
+        "name": "Ciclismo de lujo",
+        "title": "Viajes de ciclismo de lujo en Marruecos",
+        "headline": "Rutas extraordinarias, estancias cuidadas.",
+        "intro": "Combina la libertad de pedalear con tiempo para disfrutar de la hospitalidad marroquí. Preparamos un viaje privado con alojamientos elegidos, rutas inspiradoras y detalles que marcan la diferencia.",
+        "highlights": [
+          "Alojamientos seleccionados",
+          "Itinerarios privados",
+          "Un ritmo a tu medida",
+          "Hospitalidad local"
+        ],
+        "experiences": [
+          {
+            "title": "Viajar sin prisas",
+            "description": "Alterna jornadas gratificantes en bicicleta con momentos de descanso y descubrimiento."
+          },
+          {
+            "title": "Rutas privadas panorámicas",
+            "description": "Disfruta de paisajes memorables en recorridos adaptados a tu grupo."
+          },
+          {
+            "title": "Sabores de Marruecos",
+            "description": "Descubre la gastronomía local, la vida de los pueblos y la calma entre etapas."
+          }
+        ],
+        "collectionTitle": "Pedalea bien, descansa mejor.",
+        "collectionDescription": "Descubre escapadas y vacaciones en bicicleta con alojamiento y servicios acordados para tu grupo.",
+        "planning": "Cuéntanos qué alojamiento, tiempo de pedaleo y extras buscas. Hablaremos de disponibilidad y de la combinación idónea.",
+        "seoDescription": "Planifica un viaje de ciclismo de lujo en Marruecos: itinerarios privados, alojamientos seleccionados y hospitalidad local en el Atlas."
+      },
+      "private-groups": {
+        "name": "Grupos privados",
+        "title": "Viajes en bicicleta para grupos privados en Marruecos",
+        "headline": "Tu grupo, tu Marruecos.",
+        "intro": "Reúne a tus amigos, club o compañeros para una aventura a medida. Elige disciplina, fechas y lugares que quieres conocer con nuestra ayuda local.",
+        "highlights": [
+          "Grupos privados y clubes",
+          "Itinerarios flexibles",
+          "Rutas adaptadas al grupo",
+          "Apoyo coordinado"
+        ],
+        "experiences": [
+          {
+            "title": "Amigos sobre dos ruedas",
+            "description": "Comparte paisajes, rutas memorables y tiempo lejos de la rutina."
+          },
+          {
+            "title": "Clubes ciclistas",
+            "description": "Hablemos de distancias, terreno y retos que funcionen para tu grupo."
+          },
+          {
+            "title": "Un viaje para compartir",
+            "description": "Combina ciclismo, comida local y nuevas experiencias."
+          }
+        ],
+        "collectionTitle": "Haz tuyo el viaje.",
+        "collectionDescription": "Explora ideas de rutas privadas como punto de partida para crear un recorrido a medida.",
+        "planning": "Indica el tamaño del grupo, los niveles y las fechas. Hablaremos de guías, bicicletas y apoyo adecuados para todos.",
+        "seoDescription": "Organiza un viaje en bicicleta privado por Marruecos para amigos, clubes o grupos, con itinerarios flexibles y guías locales."
+      },
+      "family-mtb": {
+        "name": "Ciclismo en familia",
+        "title": "Vacaciones en bicicleta en familia en Marruecos",
+        "headline": "Comparte la alegría de explorar.",
+        "intro": "Disfruta de tiempo en familia y de una aventura al ritmo de todos. Nuestro equipo local puede orientar sobre rutas, ajuste de bicicletas y detalles prácticos.",
+        "highlights": [
+          "Planificación para familias",
+          "Distancias y terreno adecuados",
+          "Tiempo para paradas",
+          "Bicicletas y apoyo a acordar"
+        ],
+        "experiences": [
+          {
+            "title": "Pequeños descubrimientos",
+            "description": "Una introducción suave a los valles y pueblos de Marruecos."
+          },
+          {
+            "title": "Explorar juntos",
+            "description": "Planifica días de bicicleta con espacio para descansos y descubrimientos."
+          },
+          {
+            "title": "Más allá de la bicicleta",
+            "description": "Combina las rutas con la vida de los pueblos, sabores locales y paisajes."
+          }
+        ],
+        "collectionTitle": "Pequeños momentos, grandes recuerdos.",
+        "collectionDescription": "Descubre ideas de viajes en familia y comenta edades, experiencia, tallas y ritmo.",
+        "planning": "Comparte las edades, alturas, experiencia y necesidades de los participantes. Revisaremos las bicicletas y rutas antes de confirmar.",
+        "seoDescription": "Descubre Marruecos en bicicleta en familia: valles, pueblos y recorridos adecuados a la edad, experiencia y ritmo de cada participante."
+      },
+      "from-marrakech": {
+        "name": "Desde Marrakech",
+        "title": "Rutas en bicicleta desde Marrakech",
+        "headline": "Más allá de la ciudad, otro Marruecos.",
+        "intro": "Sal de Marrakech o sus alrededores hacia valles, estribaciones del Atlas y paisajes desérticos. Elige una escapada corta o una aventura guiada de varios días.",
+        "highlights": [
+          "Salidas desde Marrakech",
+          "Paisajes del Atlas y del desierto",
+          "Rutas cortas y viajes largos",
+          "Itinerarios privados"
+        ],
+        "experiences": [
+          {
+            "title": "Un día fuera de la ciudad",
+            "description": "Descubre paisajes tranquilos cerca de Marrakech."
+          },
+          {
+            "title": "Hacia la montaña",
+            "description": "Recorre pueblos y valles del Atlas durante varios días."
+          },
+          {
+            "title": "Más al sur",
+            "description": "Conecta las montañas con los espacios abiertos del sur de Marruecos."
+          }
+        ],
+        "collectionTitle": "Tu aventura comienza aquí.",
+        "collectionDescription": "Descubre rutas que empiezan o tienen punto de llegada en Marrakech o sus alrededores.",
+        "planning": "Indica dónde te alojas, fechas y disciplina preferida. Hablaremos de recogidas, traslados y rutas adaptadas a tu horario.",
+        "seoDescription": "Pedalea desde Marrakech hacia el Atlas y el desierto: MTB, e-bike, gravel y carretera, en rutas de un día o varios días."
+      },
+      "high-atlas": {
+        "name": "Alto Atlas",
+        "title": "Rutas en bicicleta por el Alto Atlas",
+        "headline": "Un mundo de montaña por descubrir.",
+        "intro": "Pedalea bajo cumbres impresionantes, por valles remotos y caminos de pueblos del Alto Atlas. Desde Imlil, nuestro equipo local te ayuda a elegir el itinerario adecuado.",
+        "highlights": [
+          "Rutas de montaña en el Alto Atlas",
+          "Conocimiento local desde Imlil",
+          "Diferentes disciplinas ciclistas",
+          "Opciones privadas con guía"
+        ],
+        "experiences": [
+          {
+            "title": "Valles y vida de los pueblos",
+            "description": "Descubre el ritmo de las montañas en pistas y caminos panorámicos."
+          },
+          {
+            "title": "Aventuras de alta montaña",
+            "description": "Comenta rutas exigentes, ascensos y terreno remoto."
+          },
+          {
+            "title": "Una travesía del Atlas",
+            "description": "Conecta paisajes, pueblos y jornadas gratificantes de pedaleo."
+          }
+        ],
+        "collectionTitle": "Encuentra tu camino hacia el Atlas.",
+        "collectionDescription": "Elige entre viajes guiados de MTB, e-bike, gravel y carretera por el Alto Atlas.",
+        "planning": "Comparte tu disciplina, experiencia en ascensos y temporada preferida. Hablaremos de condiciones, altitud, etapas y apoyo.",
+        "seoDescription": "Explora el Alto Atlas en bicicleta desde Imlil: rutas privadas de MTB, e-bike, gravel y carretera adaptadas a tu experiencia."
+      }
+    },
+    "reviews": [
+      {
+        "title": "Una semana que superó las expectativas",
+        "summary": "Chris destacó la planificación de la semana en el Atlas desde Imlil, la atención del guía, los senderos variados y la comida fresca preparada en ruta."
+      },
+      {
+        "title": "Singletrack, paisajes y hospitalidad",
+        "summary": "Bengt valoró la flexibilidad de la organización, la amabilidad del guía y el equipo, los singletracks, los paisajes y la comida local."
+      },
+      {
+        "title": "Tres días entre vistas y pueblos",
+        "summary": "Trail674128 describió una ruta de tres días bien organizada, con pueblos pintorescos, vistas de montaña y un equipo acogedor desde Marrakech hasta el final."
+      },
+      {
+        "title": "Una semana en el Atlas bien organizada",
+        "summary": "Catherine elogió la semana guiada de MTB por el Atlas y la organización desde la llegada al aeropuerto hasta el final."
+      },
+      {
+        "title": "Una ruta memorable en e-bike por Ouirgane",
+        "summary": "Viktorija recordó las vistas del valle de Ouirgane, la energía del guía local y sus historias durante la ruta."
+      },
+      {
+        "title": "Una cálida bienvenida en las montañas",
+        "summary": "Lisa valoró la amabilidad de los guías locales y descubrir la vida de los pueblos de montaña, sus alimentos y agricultura."
+      }
+    ],
+    "overview": {
+      "title": "Viajes y rutas en bicicleta por Marruecos",
+      "headline": "Un país hecho para pedalear.",
+      "intro": "Desde los singletracks del Alto Atlas hasta las pistas del desierto y las carreteras atlánticas, elige un viaje privado con guías locales a través de los paisajes marroquíes.",
+      "paragraph1": "MTB en antiguos senderos, eléctrica para las largas subidas, gravel en pistas remotas y carretera en los puertos: cada disciplina revela una faceta distinta de Marruecos.",
+      "paragraph2": "Elige una salida desde Marrakech, una escapada o una expedición de varios días. Nuestro equipo hablará de tu experiencia, fechas, terreno y los servicios que necesitas.",
+      "seoDescription": "Compara rutas privadas de MTB, e-bike, gravel y carretera en Marruecos. Descubre nueve colecciones y planifica tu viaje con guías locales."
+    }
+  },
+  "it": {
+    "ui": {
+      "eyebrow": "Viaggi privati in bicicletta · Marocco",
+      "collectionCount": "Collezione di tour",
+      "journeys": "{n} itinerari in bicicletta",
+      "riding": "Esperienza ciclistica",
+      "planning": "Pianificazione",
+      "atGlance": "In breve",
+      "explore": "Esplora i tour",
+      "plan": "Pianifica un viaggio privato",
+      "experience": "L’esperienza",
+      "rhythm": "Trova il tuo ritmo",
+      "starts": "Partiamo dal tuo livello.",
+      "differences": "Ciclisti e ambizioni diverse. Trova l’esperienza più adatta a te.",
+      "collectionKicker": "La collezione di viaggi",
+      "englishNotice": "Le schede e gli itinerari dei tour sono attualmente in inglese (EN).",
+      "bespokeTitle": "Non trovi il tuo itinerario ideale?",
+      "bespokeText": "Creiamo un viaggio privato su misura per date, capacità e obiettivi.",
+      "yourDates": "Le tue date",
+      "yourPace": "Il tuo ritmo",
+      "yourRoute": "Il tuo percorso",
+      "bespokeAction": "Crea il mio viaggio",
+      "designed": "Pensato per te",
+      "knowledge": "Conoscenza locale.",
+      "personal": "Un viaggio personale.",
+      "talk": "Parliamo del tuo progetto",
+      "processTitle": "Dalla prima conversazione alla pedalata",
+      "step1Title": "Raccontaci il tuo progetto",
+      "step1Text": "Condividi date, stile, numero di partecipanti e luoghi da scoprire.",
+      "step2Title": "Costruiamo il tuo itinerario",
+      "step2Text": "Discutiamo percorsi, tappe, biciclette e assistenza necessaria.",
+      "step3Title": "Pedala con fiducia",
+      "step3Text": "Conferma i dettagli con il nostro team locale prima di partire.",
+      "startPlanning": "Inizia a pianificare il viaggio",
+      "private": "Privato e su misura",
+      "better": "Meglio insieme.",
+      "terms": "Alle tue condizioni.",
+      "privateText": "Viaggia con chi ami pedalare. Discuteremo terreno, ritmo e logistica per il tuo gruppo.",
+      "friends": "Amici e club",
+      "couples": "Coppie",
+      "families": "Famiglie",
+      "solo": "Viaggiatori singoli",
+      "availability": "Verifica disponibilità su WhatsApp",
+      "hosts": "Incontra i tuoi ospiti",
+      "teamFirst": "Un team che vive",
+      "teamSecond": "e pedala in Marocco.",
+      "teamText": "Con sede a Imlil, nell’Alto Atlante, Mountain Bike Morocco unisce guide locali, esperienza ciclistica e amore per i luoghi attraversati.",
+      "meet": "Incontra il nostro team",
+      "reviewSource": "Tripadvisor · Sintesi di una recensione",
+      "travelled": "Viaggio a",
+      "readReviews": "Leggi le recensioni",
+      "all": "Tutti i tour",
+      "day": "Tour giornalieri",
+      "short": "2–4 giorni",
+      "long": "5+ giorni",
+      "flex": "Flessibile",
+      "search": "Cerca",
+      "searchPlaceholder": "Cerca un tour o una destinazione",
+      "style": "Disciplina",
+      "allStyles": "Tutte le discipline",
+      "sort": "Ordina per",
+      "recommended": "Consigliati",
+      "shortest": "Più brevi",
+      "longest": "Più lunghi",
+      "alphabetical": "Nome A–Z",
+      "results": "{shown} di {total} tour",
+      "reset": "Azzera i filtri",
+      "noResults": "Nessun tour corrispondente",
+      "emptyText": "Prova un’altra ricerca o modifica i filtri.",
+      "browseAll": "Vedi tutti i tour",
+      "more": "Carica altri tour",
+      "durationFilter": "Durata del viaggio",
+      "catalogue": "Catalogo dei tour",
+      "distance": "DISTANZA",
+      "gain": "DISLIVELLO",
+      "high": "QUOTA MAX",
+      "days": "GIORNI",
+      "custom": "Su misura",
+      "terrain": "Terreno",
+      "figures": "Dati indicativi · da confermare con la guida",
+      "booking": "Prenota",
+      "itinerary": "Vedi itinerario",
+      "save": "Salva",
+      "remove": "Rimuovi dai preferiti",
+      "view": "Vedi",
+      "difficultyUnknown": "Da confermare",
+      "difficultyModerateHard": "Moderato–impegnativo",
+      "difficultyEasyModerate": "Facile–moderato",
+      "difficultyInterAdvanced": "Intermedio–avanzato",
+      "difficultyChallenging": "Impegnativo",
+      "difficultyModerate": "Moderato",
+      "difficultyEasy": "Facile",
+      "terrainMtb": "Sentieri e piste di montagna",
+      "terrainEmtb": "Piste e sentieri di montagna",
+      "terrainGravel": "Piste gravel e strade",
+      "terrainRoad": "Strade asfaltate e passi",
+      "terrainOther": "Secondo il percorso scelto",
+      "distNote": "Distanza totale indicativa",
+      "gainNote": "Dislivello positivo indicativo",
+      "highNote": "Quota più alta indicata, da confermare",
+      "daysNote": "Durata indicativa",
+      "collections": "Collezioni ciclistiche",
+      "allCollections": "Tutte le collezioni",
+      "exploreCollections": "Esplora le collezioni"
+    },
+    "categories": {
+      "mtb": {
+        "name": "Mountain bike",
+        "title": "Tour in mountain bike in Marocco",
+        "headline": "Segui i sentieri, lontano dalla folla.",
+        "intro": "Dagli antichi sentieri dei villaggi ai singletrack tecnici dell’Alto Atlante, scopri il Marocco in MTB con guide locali. Adattiamo il percorso alla tua esperienza e ai tuoi obiettivi.",
+        "highlights": [
+          "Sentieri naturali e singletrack",
+          "Guide locali di montagna",
+          "Percorsi adatti alle tue capacità",
+          "Biciclette e assistenza da concordare"
+        ],
+        "experiences": [
+          {
+            "title": "Scoprire i sentieri",
+            "description": "Un primo assaggio di sentieri rurali, vallate e panorami."
+          },
+          {
+            "title": "Esplorare più lontano",
+            "description": "Collega vallate remote e villaggi di montagna in un’avventura di più giorni."
+          },
+          {
+            "title": "Terreno tecnico",
+            "description": "Parla con la guida delle discese rocciose e degli itinerari enduro."
+          }
+        ],
+        "collectionTitle": "Trova la tua avventura in montagna.",
+        "collectionDescription": "Dalle brevi fughe nell’Atlante alle spedizioni nel sud del Marocco, scegli il tuo viaggio in MTB.",
+        "planning": "Raccontaci la tua esperienza, le distanze e le discese preferite. Discuteremo il giusto equilibrio tra sfida, paesaggi e recupero.",
+        "seoDescription": "Esplora l’Alto Atlante in mountain bike con guide locali: singletrack, villaggi e spedizioni private adatte al tuo livello."
+      },
+      "e-mtb": {
+        "name": "MTB elettrica",
+        "title": "Tour in MTB elettrica in Marocco",
+        "headline": "Vai più lontano. Scopri di più.",
+        "intro": "L’assistenza elettrica apre nuove possibilità tra salite, villaggi remoti e deserti marocchini. Scopri questi paesaggi con una guida locale e un itinerario adatto alla tua esperienza e alla bici.",
+        "highlights": [
+          "Esplorazione con assistenza elettrica",
+          "Conoscenza locale dei percorsi",
+          "Gestione del ritmo e della batteria",
+          "Opzioni private con guida"
+        ],
+        "experiences": [
+          {
+            "title": "Una scoperta tranquilla",
+            "description": "Percorri piste di valle e sentieri di villaggio con assistenza elettrica."
+          },
+          {
+            "title": "Avventure nell’Alto Atlante",
+            "description": "Goditi i paesaggi di montagna e le lunghe salite su più giorni."
+          },
+          {
+            "title": "Dalle montagne al deserto",
+            "description": "Collega villaggi di montagna e piste soleggiate del sud."
+          }
+        ],
+        "collectionTitle": "Più montagne, più possibilità.",
+        "collectionDescription": "Scopri escursioni giornaliere e viaggi di più giorni in MTB elettrica nell’Atlante e nel deserto.",
+        "planning": "Descrivici le tue uscite abituali e la e-bike che preferisci. Discuteremo terreno, assistenza, ricarica e logistica.",
+        "seoDescription": "Viaggia in Marocco in MTB elettrica: tour guidati da Marrakech, nell’Alto Atlante e nel deserto, con percorsi e ricarica pianificati."
+      },
+      "gravel": {
+        "name": "Gravel",
+        "title": "Tour gravel in Marocco",
+        "headline": "Dove finisce l’asfalto.",
+        "intro": "Piste tranquille, spazi aperti e strade di montagna invitano all’esplorazione. Vivi un viaggio gravel fra scoperta e resistenza, con guide che conoscono il terreno.",
+        "highlights": [
+          "Piste remote e strade tranquille",
+          "Terreni misti",
+          "Guide locali e pianificazione",
+          "Spedizioni private"
+        ],
+        "experiences": [
+          {
+            "title": "Prime avventure gravel",
+            "description": "Scopri piste panoramiche lontano dal traffico."
+          },
+          {
+            "title": "Traversate dell’Atlante",
+            "description": "Collega vallate, villaggi remoti e terreni diversi."
+          },
+          {
+            "title": "Spedizioni nel deserto",
+            "description": "Vivi l’avventura sulle lunghe piste del sud del Marocco."
+          }
+        ],
+        "collectionTitle": "Scegli le strade meno battute.",
+        "collectionDescription": "Esplora percorsi gravel nell’Atlante, nel Sahara e sulla costa atlantica, da brevi uscite a lunghe traversate.",
+        "planning": "Indicaci i chilometri abituali e la proporzione di asfalto e sterrato che preferisci. Discuteremo condizioni, pneumatici, tappe e assistenza.",
+        "seoDescription": "Scopri il Marocco in gravel: piste remote, traversate dell’Atlante e del Sahara, strade tranquille e tour privati guidati."
+      },
+      "road": {
+        "name": "Ciclismo su strada",
+        "title": "Tour di ciclismo su strada in Marocco",
+        "headline": "Ogni salita, un nuovo orizzonte.",
+        "intro": "Esplora tranquille strade asfaltate, passi di montagna e paesaggi contrastanti. Il nostro team locale ti aiuta a progettare un viaggio su strada secondo le tue ambizioni.",
+        "highlights": [
+          "Strade asfaltate panoramiche",
+          "Passi di montagna e costa",
+          "Pianificazione di distanza e dislivello",
+          "Opzioni private con guida"
+        ],
+        "experiences": [
+          {
+            "title": "Uscite panoramiche",
+            "description": "Goditi strade ondulate, panorami mutevoli e soste tranquille."
+          },
+          {
+            "title": "Sfide in montagna",
+            "description": "Discuti con la guida le salite e discese dell’Atlante adatte alla tua esperienza."
+          },
+          {
+            "title": "Scoperte a lunga distanza",
+            "description": "Collega regioni diverse in un viaggio di più giorni."
+          }
+        ],
+        "collectionTitle": "La strada è tutta da scoprire.",
+        "collectionDescription": "Scegli fra brevi fughe, circuiti di montagna e viaggi su strada attraverso il Marocco.",
+        "planning": "Indicaci le distanze abituali, l’esperienza in salita e la bicicletta. Discuteremo tappe, pendenze, soste e assistenza.",
+        "seoDescription": "Pedala sui passi dell’Atlante e sulle strade del Marocco con tour privati, guide locali e tappe adatte alla tua esperienza."
+      },
+      "luxury": {
+        "name": "Ciclismo di lusso",
+        "title": "Viaggi in bicicletta di lusso in Marocco",
+        "headline": "Percorsi straordinari, soggiorni curati.",
+        "intro": "Unisci la libertà della bicicletta al piacere dell’ospitalità marocchina. Progettiamo un viaggio privato con alloggi selezionati, itinerari stimolanti e dettagli che fanno la differenza.",
+        "highlights": [
+          "Alloggi selezionati",
+          "Itinerari privati",
+          "Un ritmo su misura",
+          "Ospitalità locale"
+        ],
+        "experiences": [
+          {
+            "title": "Viaggiare con calma",
+            "description": "Alterna piacevoli giornate in sella a momenti di relax e scoperta."
+          },
+          {
+            "title": "Uscite private panoramiche",
+            "description": "Scopri paesaggi memorabili su percorsi pensati per il tuo gruppo."
+          },
+          {
+            "title": "I sapori del Marocco",
+            "description": "Goditi la cucina locale, la vita nei villaggi e il riposo fra le tappe."
+          }
+        ],
+        "collectionTitle": "Pedala bene, riposa meglio.",
+        "collectionDescription": "Scopri fughe e vacanze in bicicletta, con alloggi e servizi da concordare per il tuo gruppo.",
+        "planning": "Parlaci degli alloggi, del tempo in sella e dei servizi che desideri. Discuteremo disponibilità e combinazione ideale.",
+        "seoDescription": "Organizza un viaggio in bicicletta di lusso in Marocco: itinerari privati, alloggi selezionati e ospitalità locale nell’Atlante."
+      },
+      "private-groups": {
+        "name": "Gruppi privati",
+        "title": "Tour in bicicletta per gruppi privati in Marocco",
+        "headline": "Il tuo gruppo, il tuo Marocco.",
+        "intro": "Riunisci amici, club o compagni di pedalata per un’avventura su misura. Scegli stile, date e luoghi da scoprire con l’aiuto del nostro team locale.",
+        "highlights": [
+          "Gruppi privati e club",
+          "Itinerari flessibili",
+          "Percorsi adatti al gruppo",
+          "Assistenza coordinata"
+        ],
+        "experiences": [
+          {
+            "title": "Amici su due ruote",
+            "description": "Condividi paesaggi, pedalate memorabili e tempo lontano dalla solita routine."
+          },
+          {
+            "title": "Club ciclistici",
+            "description": "Parliamo di distanze, terreno e sfide adatte al tuo gruppo."
+          },
+          {
+            "title": "Un viaggio da condividere",
+            "description": "Combina ciclismo, sapori locali e nuove esperienze."
+          }
+        ],
+        "collectionTitle": "Fai tuo il viaggio.",
+        "collectionDescription": "Esplora le idee di viaggi privati come punto di partenza per un itinerario su misura.",
+        "planning": "Indicaci il numero di partecipanti, i livelli e le date. Discuteremo guide, biciclette e assistenza adatte a tutti.",
+        "seoDescription": "Organizza un tour privato in bicicletta in Marocco per amici, club e gruppi, con itinerari flessibili, guide locali e assistenza."
+      },
+      "family-mtb": {
+        "name": "Ciclismo in famiglia",
+        "title": "Vacanze in bicicletta in famiglia in Marocco",
+        "headline": "Condividi la gioia di esplorare.",
+        "intro": "Dedica tempo alla famiglia e all’avventura con un ritmo adatto a tutti. Il nostro team locale può consigliarti percorsi, dimensioni delle biciclette e dettagli pratici.",
+        "highlights": [
+          "Pianificazione per le famiglie",
+          "Distanze e terreni idonei",
+          "Tempo per le soste",
+          "Biciclette e assistenza da concordare"
+        ],
+        "experiences": [
+          {
+            "title": "Piccole scoperte",
+            "description": "Un primo approccio tranquillo alle vallate e ai villaggi del Marocco."
+          },
+          {
+            "title": "Esplorare insieme",
+            "description": "Organizza giornate in bicicletta con tempo per soste e scoperte."
+          },
+          {
+            "title": "Oltre la bicicletta",
+            "description": "Unisci le pedalate alla vita dei villaggi, ai sapori locali e ai paesaggi."
+          }
+        ],
+        "collectionTitle": "Piccole scoperte, grandi ricordi.",
+        "collectionDescription": "Esplora idee per famiglie e parliamo di età, esperienza, misure e ritmo.",
+        "planning": "Indicaci età, altezza, esperienza ed esigenze dei partecipanti. Verificheremo le biciclette e i percorsi prima della conferma.",
+        "seoDescription": "Scopri il Marocco in bicicletta con la famiglia: vallate, villaggi e itinerari adatti all’età, all’esperienza e al ritmo di ciascuno."
+      },
+      "from-marrakech": {
+        "name": "Da Marrakech",
+        "title": "Tour in bicicletta da Marrakech",
+        "headline": "Oltre la città, un altro Marocco.",
+        "intro": "Parti da Marrakech o dai dintorni verso vallate, pendici dell’Atlante e paesaggi desertici. Scegli una breve fuga o un’avventura guidata di più giorni.",
+        "highlights": [
+          "Partenze da Marrakech",
+          "Paesaggi dell’Atlante e del deserto",
+          "Uscite brevi e viaggi lunghi",
+          "Itinerari privati"
+        ],
+        "experiences": [
+          {
+            "title": "Una giornata fuori città",
+            "description": "Scopri paesaggi tranquilli vicino a Marrakech."
+          },
+          {
+            "title": "Verso le montagne",
+            "description": "Raggiungi villaggi e vallate dell’Atlante in più giorni."
+          },
+          {
+            "title": "Più a sud",
+            "description": "Collega le montagne con gli spazi aperti del sud del Marocco."
+          }
+        ],
+        "collectionTitle": "La tua avventura inizia qui.",
+        "collectionDescription": "Scopri i tour con un punto di partenza o di arrivo a Marrakech o nei dintorni.",
+        "planning": "Indicaci dove soggiorni, le date e lo stile di ciclismo. Discuteremo trasferimenti, punti di incontro e percorsi adatti ai tuoi tempi.",
+        "seoDescription": "Parti da Marrakech per esplorare l’Atlante e il deserto in MTB, e-bike, gravel o bici da strada, in giornata o su più giorni."
+      },
+      "high-atlas": {
+        "name": "Alto Atlante",
+        "title": "Tour in bicicletta nell’Alto Atlante",
+        "headline": "Un mondo di montagne da scoprire.",
+        "intro": "Pedala ai piedi di vette spettacolari, tra vallate remote e villaggi dell’Alto Atlante. Da Imlil, il nostro team locale ti aiuta a scegliere l’itinerario adatto alla tua esperienza.",
+        "highlights": [
+          "Percorsi di montagna nell’Alto Atlante",
+          "Conoscenza locale da Imlil",
+          "Diverse discipline ciclistiche",
+          "Opzioni private con guida"
+        ],
+        "experiences": [
+          {
+            "title": "Vallate e vita dei villaggi",
+            "description": "Scopri il ritmo delle montagne su piste e strade panoramiche."
+          },
+          {
+            "title": "Avventure in alta montagna",
+            "description": "Discuti percorsi impegnativi, salite e terreni remoti."
+          },
+          {
+            "title": "Una traversata dell’Atlante",
+            "description": "Collega paesaggi, villaggi e gratificanti giornate in sella."
+          }
+        ],
+        "collectionTitle": "Trova la tua strada verso l’Atlante.",
+        "collectionDescription": "Scegli fra tour guidati in MTB, e-bike, gravel e bici da strada nell’Alto Atlante.",
+        "planning": "Indicaci la disciplina, l’esperienza in salita e la stagione preferita. Discuteremo condizioni, altitudine, tappe e assistenza.",
+        "seoDescription": "Esplora l’Alto Atlante in bicicletta da Imlil: tour privati in MTB, e-bike, gravel e bici da strada adatti al tuo livello."
+      }
+    },
+    "reviews": [
+      {
+        "title": "Una settimana oltre le aspettative",
+        "summary": "Chris ha apprezzato la pianificazione della settimana nell’Atlante da Imlil, la cura della guida, i sentieri vari e i pasti freschi lungo il percorso."
+      },
+      {
+        "title": "Singletrack, paesaggi e ospitalità",
+        "summary": "Bengt ha sottolineato la flessibilità dell’organizzazione, la cordialità della guida e del team, i singletrack, i paesaggi e il cibo locale."
+      },
+      {
+        "title": "Tre giorni di panorami e villaggi",
+        "summary": "Trail674128 ha descritto un tour di tre giorni ben organizzato, con bei villaggi, viste sulle montagne e accoglienza da Marrakech fino alla fine."
+      },
+      {
+        "title": "Una settimana nell’Atlante ben organizzata",
+        "summary": "Catherine ha elogiato la settimana in MTB con guida e l’organizzazione dall’arrivo in aeroporto fino alla conclusione."
+      },
+      {
+        "title": "Un’indimenticabile uscita in e-bike a Ouirgane",
+        "summary": "Viktorija ha ricordato i panorami della valle di Ouirgane, l’energia della guida e i racconti lungo il percorso."
+      },
+      {
+        "title": "Un’accoglienza calorosa in montagna",
+        "summary": "Lisa ha apprezzato la cordialità delle guide e l’occasione di conoscere la vita dei villaggi di montagna, la cucina e l’agricoltura."
+      }
+    ],
+    "overview": {
+      "title": "Viaggi e tour in bicicletta in Marocco",
+      "headline": "Un paese fatto per pedalare.",
+      "intro": "Dai singletrack dell’Alto Atlante alle piste del deserto e alle strade della costa atlantica, scegli un viaggio privato con guide locali attraverso i paesaggi marocchini.",
+      "paragraph1": "MTB sugli antichi sentieri, elettrica per le lunghe salite, gravel sulle piste remote e ciclismo su strada sui passi: ogni disciplina rivela un volto diverso del Marocco.",
+      "paragraph2": "Scegli un’escursione da Marrakech, una breve fuga o una spedizione di più giorni. Il nostro team discuterà esperienza, date, terreno e servizi necessari.",
+      "seoDescription": "Confronta tour privati in MTB, e-bike, gravel e bici da strada in Marocco. Esplora nove collezioni e pianifica il viaggio con guide locali."
+    }
+  },
+  "de": {
+    "ui": {
+      "eyebrow": "Private Radreisen · Marokko",
+      "collectionCount": "Tourenauswahl",
+      "journeys": "{n} Radreisen",
+      "riding": "Fahrerlebnis",
+      "planning": "Planung",
+      "atGlance": "Auf einen Blick",
+      "explore": "Touren entdecken",
+      "plan": "Private Reise planen",
+      "experience": "Das Erlebnis",
+      "rhythm": "Finde deinen Rhythmus",
+      "starts": "Wir beginnen auf deinem Niveau.",
+      "differences": "Unterschiedliche Fahrer, unterschiedliche Ziele. Finde das passende Erlebnis.",
+      "collectionKicker": "Die Reiseauswahl",
+      "englishNotice": "Tourbeschreibungen und Reiseverläufe sind derzeit auf Englisch (EN).",
+      "bespokeTitle": "Noch nicht deine perfekte Route?",
+      "bespokeText": "Wir gestalten eine private Radreise nach deinen Terminen, Fähigkeiten und Wünschen.",
+      "yourDates": "Deine Termine",
+      "yourPace": "Dein Tempo",
+      "yourRoute": "Deine Route",
+      "bespokeAction": "Eigene Reise gestalten",
+      "designed": "Für dich geplant",
+      "knowledge": "Lokale Kenntnisse.",
+      "personal": "Eine persönliche Reise.",
+      "talk": "Besprich deine Pläne",
+      "processTitle": "Vom ersten Gespräch bis zur Tour",
+      "step1Title": "Erzähle uns von deiner Tour",
+      "step1Text": "Teile uns Termine, Radstil, Gruppengröße und Wunschziele mit.",
+      "step2Title": "Gestalte deine Route",
+      "step2Text": "Wir besprechen Strecken, Etappen, Bikes und benötigten Support.",
+      "step3Title": "Fahre mit Vertrauen",
+      "step3Text": "Bestätige die Details vor der Abreise mit unserem lokalen Team.",
+      "startPlanning": "Beginne deine Reiseplanung",
+      "private": "Privat und maßgeschneidert",
+      "better": "Zusammen ist es schöner.",
+      "terms": "Nach deinen Vorstellungen.",
+      "privateText": "Reise mit Menschen, mit denen du gerne radelst. Wir stimmen Gelände, Tempo und Logistik auf deine Gruppe ab.",
+      "friends": "Freunde und Vereine",
+      "couples": "Paare",
+      "families": "Familien",
+      "solo": "Alleinreisende",
+      "availability": "Verfügbarkeit per WhatsApp prüfen",
+      "hosts": "Lerne deine Gastgeber kennen",
+      "teamFirst": "Ein Team, das in Marokko",
+      "teamSecond": "lebt und Rad fährt.",
+      "teamText": "Mountain Bike Morocco mit Sitz in Imlil im Hohen Atlas vereint lokale Guides, Radsporterfahrung und Liebe zu den Regionen, die wir befahren.",
+      "meet": "Unser lokales Team kennenlernen",
+      "reviewSource": "Tripadvisor · Zusammenfassung einer Bewertung",
+      "travelled": "Reise im",
+      "readReviews": "Bewertungen lesen",
+      "all": "Alle Touren",
+      "day": "Tagestouren",
+      "short": "2–4 Tage",
+      "long": "5+ Tage",
+      "flex": "Flexibel",
+      "search": "Suchen",
+      "searchPlaceholder": "Tour oder Reiseziel suchen",
+      "style": "Radstil",
+      "allStyles": "Alle Radstile",
+      "sort": "Sortieren nach",
+      "recommended": "Empfohlen",
+      "shortest": "Kürzeste zuerst",
+      "longest": "Längste zuerst",
+      "alphabetical": "Name A–Z",
+      "results": "{shown} von {total} Touren",
+      "reset": "Filter zurücksetzen",
+      "noResults": "Keine passenden Touren",
+      "emptyText": "Versuche eine andere Suche oder passe die Filter an.",
+      "browseAll": "Alle Touren ansehen",
+      "more": "Mehr Touren laden",
+      "durationFilter": "Reisedauer",
+      "catalogue": "Tourenkatalog",
+      "distance": "DISTANZ",
+      "gain": "HÖHENMETER",
+      "high": "HÖCHSTPUNKT",
+      "days": "TAGE",
+      "custom": "Individuell",
+      "terrain": "Gelände",
+      "figures": "Richtwerte · mit deinem Guide abklären",
+      "booking": "Buchung anfragen",
+      "itinerary": "Reiseverlauf ansehen",
+      "save": "Speichern",
+      "remove": "Aus Favoriten entfernen",
+      "view": "Ansehen",
+      "difficultyUnknown": "Noch offen",
+      "difficultyModerateHard": "Mittel–schwer",
+      "difficultyEasyModerate": "Leicht–mittel",
+      "difficultyInterAdvanced": "Fortgeschritten",
+      "difficultyChallenging": "Anspruchsvoll",
+      "difficultyModerate": "Mittel",
+      "difficultyEasy": "Leicht",
+      "terrainMtb": "Bergtrails und Pisten",
+      "terrainEmtb": "Bergpisten und Trails",
+      "terrainGravel": "Schotterpisten und Straßen",
+      "terrainRoad": "Asphaltstraßen und Pässe",
+      "terrainOther": "Je nach gewählter Route",
+      "distNote": "Ungefähre Gesamtdistanz",
+      "gainNote": "Ungefähre Höhenmeter bergauf",
+      "highNote": "Höchster angegebener Punkt, zu bestätigen",
+      "daysNote": "Ungefähre Dauer",
+      "collections": "Radreise-Kollektionen",
+      "allCollections": "Alle Kollektionen",
+      "exploreCollections": "Kollektionen entdecken"
+    },
+    "categories": {
+      "mtb": {
+        "name": "Mountainbike",
+        "title": "Mountainbike-Touren in Marokko",
+        "headline": "Folge den Trails, nicht der Menge.",
+        "intro": "Von alten Dorfpfaden bis zu technischen Singletrails im Hohen Atlas: Entdecke Marokko mit dem Mountainbike und einheimischen Guides. Wir stimmen die Route auf dein Können und deine Wünsche ab.",
+        "highlights": [
+          "Naturtrails und Singletrails",
+          "Einheimische Bergguides",
+          "Strecken passend zu deinem Können",
+          "Bike- und Supportplanung"
+        ],
+        "experiences": [
+          {
+            "title": "Trails entdecken",
+            "description": "Ein erster Eindruck von Dorfpfaden, Tälern und weiten Ausblicken."
+          },
+          {
+            "title": "Weiter erkunden",
+            "description": "Verbinde abgelegene Täler und Bergdörfer auf einer Mehrtagestour."
+          },
+          {
+            "title": "Technisches Gelände",
+            "description": "Besprich felsige Abfahrten und Enduro-Strecken mit deinem Guide."
+          }
+        ],
+        "collectionTitle": "Finde dein Bergabenteuer.",
+        "collectionDescription": "Von kurzen Ausflügen im Atlas bis zu längeren Expeditionen im Süden: Entdecke deine Mountainbike-Tour.",
+        "planning": "Erzähle uns von deiner Trailerfahrung, Wunschdistanzen und bevorzugten Abfahrten. Wir besprechen die Balance aus Herausforderung, Landschaft und Erholung.",
+        "seoDescription": "Entdecke den Hohen Atlas per Mountainbike: Singletrails, Bergdörfer und private Touren mit lokalen Guides, passend zu deinem Können."
+      },
+      "e-mtb": {
+        "name": "E-Mountainbike",
+        "title": "E-Mountainbike-Touren in Marokko",
+        "headline": "Fahre weiter. Entdecke mehr.",
+        "intro": "Elektrische Unterstützung eröffnet neue Möglichkeiten an Pässen, in abgelegenen Dörfern und Wüstenlandschaften. Erlebe Marokko mit einem lokalen Guide und einer Route passend zu deinem Können und deinem Bike.",
+        "highlights": [
+          "Entdeckungen mit E-Unterstützung",
+          "Lokale Streckenkenntnis",
+          "Tempo- und Akkuplanung",
+          "Private geführte Touren"
+        ],
+        "experiences": [
+          {
+            "title": "Entspannter Einstieg",
+            "description": "Erkunde Talwege und ruhige Dorfpfade mit elektrischer Unterstützung."
+          },
+          {
+            "title": "Abenteuer im Hohen Atlas",
+            "description": "Genieße Berglandschaften und längere Anstiege auf mehreren Etappen."
+          },
+          {
+            "title": "Von den Bergen in die Wüste",
+            "description": "Verbinde Bergdörfer mit sonnigen Pisten im Süden."
+          }
+        ],
+        "collectionTitle": "Mehr Berge, mehr Möglichkeiten.",
+        "collectionDescription": "Entdecke E-MTB-Tagestouren und mehrtägige Reisen durch Atlas und Wüste.",
+        "planning": "Erzähle uns von deinen üblichen Touren und deinem bevorzugten E-Bike. Wir besprechen Gelände, Unterstützung, Laden und Logistik.",
+        "seoDescription": "Erlebe Marokko per E-Mountainbike: geführte Touren ab Marrakesch, im Hohen Atlas und in der Wüste mit passender Akkuplanung."
+      },
+      "gravel": {
+        "name": "Gravelbike",
+        "title": "Gravelbike-Touren in Marokko",
+        "headline": "Wo der Asphalt endet.",
+        "intro": "Ruhige Pisten, weite Landschaften und Bergstraßen laden zum Entdecken ein. Erlebe eine Gravelreise zwischen Abenteuer und Ausdauer, mit Guides, die das Gelände kennen.",
+        "highlights": [
+          "Abgelegene Pisten und ruhige Straßen",
+          "Wechselnde Untergründe",
+          "Lokale Guides und Routenplanung",
+          "Private Expeditionen"
+        ],
+        "experiences": [
+          {
+            "title": "Erste Gravelabenteuer",
+            "description": "Entdecke aussichtsreiche Pisten abseits des Verkehrs."
+          },
+          {
+            "title": "Atlas-Durchquerungen",
+            "description": "Verbinde Täler, abgelegene Orte und wechselndes Gelände."
+          },
+          {
+            "title": "Wüstenexpeditionen",
+            "description": "Erlebe das Abenteuer auf den langen Pisten Südmarokkos."
+          }
+        ],
+        "collectionTitle": "Wähle die weniger befahrenen Wege.",
+        "collectionDescription": "Entdecke Gravelrouten im Atlas, in der Sahara und an der Atlantikküste, von kurzen Touren bis zu langen Durchquerungen.",
+        "planning": "Nenne uns deine üblichen Kilometer und den gewünschten Anteil an Asphalt und Schotter. Wir besprechen Bedingungen, Reifen, Etappen und Support.",
+        "seoDescription": "Erkunde Marokko per Gravelbike: abgelegene Pisten, Atlas- und Sahara-Durchquerungen sowie private geführte Radreisen."
+      },
+      "road": {
+        "name": "Rennrad",
+        "title": "Rennrad-Touren in Marokko",
+        "headline": "Jeder Anstieg, ein neuer Horizont.",
+        "intro": "Entdecke ruhige Asphaltstraßen, Bergpässe und kontrastreiche Landschaften. Unser lokales Team hilft dir, eine Rennradreise nach deinen Wünschen zu planen.",
+        "highlights": [
+          "Aussichtsreiche Asphaltstraßen",
+          "Bergpässe und Küste",
+          "Planung von Distanz und Höhenmetern",
+          "Private geführte Optionen"
+        ],
+        "experiences": [
+          {
+            "title": "Panoramatouren",
+            "description": "Genieße wellige Straßen, wechselnde Aussichten und entspannte Pausen."
+          },
+          {
+            "title": "Herausforderungen in den Bergen",
+            "description": "Besprich passende Anstiege und Abfahrten im Atlas mit deinem Guide."
+          },
+          {
+            "title": "Entdeckungen auf langen Strecken",
+            "description": "Verbinde verschiedene Regionen auf einer mehrtägigen Rennradreise."
+          }
+        ],
+        "collectionTitle": "Entdecke die Freiheit der Straße.",
+        "collectionDescription": "Wähle aus kurzen Auszeiten, Bergrunden und Rennradreisen durch Marokko.",
+        "planning": "Teile uns deine üblichen Distanzen, Erfahrung am Berg und Bike-Ausstattung mit. Wir besprechen Etappen, Steigungen, Pausen und Support.",
+        "seoDescription": "Fahre mit dem Rennrad über die Pässe des Atlas und Marokkos Straßen: private Touren, lokale Guides und Etappen nach deinem Können."
+      },
+      "luxury": {
+        "name": "Luxus-Radreisen",
+        "title": "Luxus-Radreisen in Marokko",
+        "headline": "Außergewöhnliche Touren, besondere Unterkünfte.",
+        "intro": "Verbinde die Freiheit des Radfahrens mit Zeit für marokkanische Gastfreundschaft. Wir planen eine private Reise mit ausgewählten Unterkünften, schönen Routen und liebevollen Details.",
+        "highlights": [
+          "Ausgewählte Unterkünfte",
+          "Private Reiseplanung",
+          "Dein eigenes Tempo",
+          "Lokale Gastfreundschaft"
+        ],
+        "experiences": [
+          {
+            "title": "Entschleunigt reisen",
+            "description": "Verbinde erfüllende Tage im Sattel mit Momenten der Ruhe und Entdeckung."
+          },
+          {
+            "title": "Private Panoramatouren",
+            "description": "Entdecke eindrucksvolle Landschaften auf Routen passend zu deiner Gruppe."
+          },
+          {
+            "title": "Marokko genießen",
+            "description": "Erlebe lokale Küche, Dorfleben und Entspannung zwischen den Etappen."
+          }
+        ],
+        "collectionTitle": "Genussvoll fahren, entspannt erholen.",
+        "collectionDescription": "Entdecke Radurlaube und Auszeiten, bei denen Unterkünfte und Leistungen auf deine Gruppe abgestimmt werden.",
+        "planning": "Erzähle uns von deinen Unterkunftswünschen, deiner Fahrzeit und gewünschten Extras. Wir besprechen Verfügbarkeit und die passende Kombination.",
+        "seoDescription": "Plane eine Luxus-Radreise in Marokko: private Routen, ausgewählte Unterkünfte und lokale Gastfreundschaft im Atlas und darüber hinaus."
+      },
+      "private-groups": {
+        "name": "Private Gruppen",
+        "title": "Private Radreisen für Gruppen in Marokko",
+        "headline": "Deine Gruppe, dein Marokko.",
+        "intro": "Bring Freunde, Verein oder Radpartner für ein individuelles Abenteuer zusammen. Wählt euren Radstil, Termine und Wunschziele mit Hilfe unseres lokalen Teams.",
+        "highlights": [
+          "Private Gruppen und Vereine",
+          "Flexible Reiseplanung",
+          "Strecken für eure Gruppe",
+          "Abgestimmter Support"
+        ],
+        "experiences": [
+          {
+            "title": "Freunde auf zwei Rädern",
+            "description": "Teilt schöne Landschaften, unvergessliche Touren und Zeit abseits des Alltags."
+          },
+          {
+            "title": "Radsportvereine",
+            "description": "Besprecht Distanzen, Gelände und Herausforderungen, die zu eurer Gruppe passen."
+          },
+          {
+            "title": "Gemeinsam auf Reisen",
+            "description": "Verbindet Radfahren, lokale Küche und neue Erfahrungen."
+          }
+        ],
+        "collectionTitle": "Macht die Reise zu eurer eigenen.",
+        "collectionDescription": "Entdeckt private Reiseideen als Ausgangspunkt für eine individuelle Route.",
+        "planning": "Nennt uns Gruppengröße, unterschiedliche Leistungsniveaus und Termine. Wir besprechen Guides, Bikes und Unterstützung für alle.",
+        "seoDescription": "Organisiere eine private Radreise für Freunde, Vereine oder Gruppen in Marokko mit flexiblen Routen, lokalen Guides und abgestimmtem Support."
+      },
+      "family-mtb": {
+        "name": "Radreisen mit Familie",
+        "title": "Familien-Radurlaub in Marokko",
+        "headline": "Teilt die Freude am Entdecken.",
+        "intro": "Erlebt gemeinsame Familienzeit und ein Abenteuer in einem Tempo, das zu allen passt. Unser lokales Team berät euch zu Strecken, passenden Fahrrädern und praktischen Details.",
+        "highlights": [
+          "Familiengerechte Planung",
+          "Passende Distanzen und Gelände",
+          "Zeit für Pausen",
+          "Bike-Größen und Unterstützung"
+        ],
+        "experiences": [
+          {
+            "title": "Kleine Entdeckungen",
+            "description": "Ein sanfter Einstieg in die Täler und Dörfer Marokkos."
+          },
+          {
+            "title": "Gemeinsam erkunden",
+            "description": "Plant schöne Radtage mit Raum für Pausen und Entdeckungen."
+          },
+          {
+            "title": "Mehr als Radfahren",
+            "description": "Verbindet die Fahrten mit Dorfleben, lokalen Speisen und Landschaften."
+          }
+        ],
+        "collectionTitle": "Kleine Entdeckungen, bleibende Erinnerungen.",
+        "collectionDescription": "Entdeckt Ideen für Familienreisen und besprecht Alter, Erfahrung, Bike-Größen und Tempo.",
+        "planning": "Nennt uns Alter, Größe, Erfahrung und Bedürfnisse der Teilnehmenden. Wir klären passende Fahrräder und Routen vor der Bestätigung.",
+        "seoDescription": "Entdeckt Marokko gemeinsam per Rad: Täler, Dörfer und Familienreisen angepasst an Alter, Erfahrung und Tempo der Teilnehmenden."
+      },
+      "from-marrakech": {
+        "name": "Ab Marrakesch",
+        "title": "Radtouren ab Marrakesch",
+        "headline": "Jenseits der Stadt wartet ein anderes Marokko.",
+        "intro": "Starte in Marrakesch oder Umgebung und fahre in Täler, zu den Ausläufern des Atlas oder in offene Wüstenlandschaften. Wähle eine kurze Ausfahrt oder eine längere geführte Reise.",
+        "highlights": [
+          "Abfahrt ab Marrakesch",
+          "Atlas- und Wüstenlandschaften",
+          "Kurze und längere Touren",
+          "Private Reiseplanung"
+        ],
+        "experiences": [
+          {
+            "title": "Ein Tag außerhalb der Stadt",
+            "description": "Entdecke ruhige Landschaften nahe Marrakesch."
+          },
+          {
+            "title": "In die Berge",
+            "description": "Fahre über mehrere Tage zu Dörfern und Tälern des Atlas."
+          },
+          {
+            "title": "Weiter nach Süden",
+            "description": "Verbinde Berglandschaften mit den weiten Ebenen Südmarokkos."
+          }
+        ],
+        "collectionTitle": "Dein Abenteuer beginnt hier.",
+        "collectionDescription": "Entdecke Touren mit Ankunfts- oder Ausgangspunkt in Marrakesch oder Umgebung.",
+        "planning": "Teile uns Unterkunft, Termine und bevorzugten Radstil mit. Wir besprechen Abholung, Transfers und Strecken passend zu deinem Zeitplan.",
+        "seoDescription": "Radreisen ab Marrakesch in den Atlas und die Wüste: Mountainbike, E-MTB, Gravel und Rennrad, als Tages- oder Mehrtagestour."
+      },
+      "high-atlas": {
+        "name": "Hoher Atlas",
+        "title": "Radreisen im Hohen Atlas",
+        "headline": "Eine Bergwelt zum Entdecken.",
+        "intro": "Fahre unter beeindruckenden Gipfeln durch abgelegene Täler und Dörfer des Hohen Atlas. Unser Team in Imlil hilft dir, eine Route passend zu deinem Radstil und Können zu wählen.",
+        "highlights": [
+          "Bergrouten im Hohen Atlas",
+          "Lokale Kenntnisse aus Imlil",
+          "Verschiedene Radstile",
+          "Private geführte Optionen"
+        ],
+        "experiences": [
+          {
+            "title": "Täler und Dorfleben",
+            "description": "Entdecke den Rhythmus der Berge auf aussichtsreichen Pisten und Dorfstraßen."
+          },
+          {
+            "title": "Hochgebirgsabenteuer",
+            "description": "Besprich anspruchsvollere Routen, Anstiege und abgelegenes Gelände."
+          },
+          {
+            "title": "Eine Atlas-Durchquerung",
+            "description": "Verbinde Landschaften, Dörfer und erfüllende Radtage."
+          }
+        ],
+        "collectionTitle": "Finde deinen Weg in den Atlas.",
+        "collectionDescription": "Wähle aus geführten Mountainbike-, E-MTB-, Gravel- und Rennradreisen im Hohen Atlas.",
+        "planning": "Nenne deinen Radstil, Klettererfahrung und gewünschte Jahreszeit. Wir besprechen Bedingungen, Höhe, Etappen und Unterstützung.",
+        "seoDescription": "Entdecke den Hohen Atlas per Rad ab Imlil: private MTB-, E-MTB-, Gravel- und Rennradtouren mit lokalem Guide."
+      }
+    },
+    "reviews": [
+      {
+        "title": "Eine Woche, die Erwartungen übertraf",
+        "summary": "Chris lobte die sorgfältige Planung der Atlaswoche ab Imlil, die aufmerksame Führung, abwechslungsreiche Trails und frisch zubereitete Mahlzeiten."
+      },
+      {
+        "title": "Singletrails, Landschaft und Gastfreundschaft",
+        "summary": "Bengt betonte die flexible Planung, den freundlichen Guide und das Team, die Singletrails, Berglandschaften und lokale Küche."
+      },
+      {
+        "title": "Drei Tage mit Aussichten und Dorfpfaden",
+        "summary": "Trail674128 beschrieb eine gut organisierte Dreitagestour mit schönen Dörfern, Bergblicken und herzlicher Betreuung von Marrakesch bis zum Ende."
+      },
+      {
+        "title": "Eine gut organisierte Woche im Atlas",
+        "summary": "Catherine lobte die geführte Mountainbike-Woche und die durchdachte Organisation von der Ankunft am Flughafen bis zum Abschluss."
+      },
+      {
+        "title": "Eine unvergessliche E-Bike-Tour in Ouirgane",
+        "summary": "Viktorija erinnerte sich an die Ausblicke im Ouirgane-Tal, den engagierten lokalen Guide und seine Geschichten unterwegs."
+      },
+      {
+        "title": "Ein herzlicher Empfang in den Bergen",
+        "summary": "Lisa schätzte die freundlichen lokalen Guides und den Einblick ins Leben der Bergdörfer, einschließlich Küche und Landwirtschaft."
+      }
+    ],
+    "overview": {
+      "title": "Radreisen und Radtouren in Marokko",
+      "headline": "Ein Land wie geschaffen fürs Radfahren.",
+      "intro": "Von den Singletrails des Hohen Atlas bis zu Wüstenpisten und Straßen an der Atlantikküste: Wähle eine private geführte Radreise durch Marokkos Landschaften.",
+      "paragraph1": "Mountainbike auf Dorfpfaden, E-MTB für lange Anstiege, Gravel auf abgelegenen Pisten und Rennrad auf Bergpässen: Jeder Radstil zeigt ein anderes Gesicht Marokkos.",
+      "paragraph2": "Wähle eine Tagestour ab Marrakesch, einen kurzen Urlaub oder eine längere Expedition. Unser Team bespricht deine Erfahrung, Termine, Gelände und benötigte Leistungen.",
+      "seoDescription": "Vergleiche private MTB-, E-MTB-, Gravel- und Rennradreisen in Marokko. Entdecke neun Kollektionen und plane deine Reise mit lokalen Guides."
+    }
+  },
+  "nl": {
+    "ui": {
+      "eyebrow": "Privéfietsreizen · Marokko",
+      "collectionCount": "Tourcollectie",
+      "journeys": "{n} fietsreizen",
+      "riding": "Fietservaring",
+      "planning": "Planning",
+      "atGlance": "In één oogopslag",
+      "explore": "Ontdek de tours",
+      "plan": "Plan een privéreis",
+      "experience": "De ervaring",
+      "rhythm": "Vind jouw fietsritme",
+      "starts": "We beginnen op jouw niveau.",
+      "differences": "Verschillende fietsers, verschillende ambities. Vind de ervaring die bij je past.",
+      "collectionKicker": "De reiscollectie",
+      "englishNotice": "De tourbeschrijvingen en routes zijn momenteel in het Engels (EN).",
+      "bespokeTitle": "Nog niet jouw ideale route?",
+      "bespokeText": "Laten we een privéfietsreis maken rond jouw data, niveau en doelen.",
+      "yourDates": "Jouw data",
+      "yourPace": "Jouw tempo",
+      "yourRoute": "Jouw route",
+      "bespokeAction": "Maak mijn eigen reis",
+      "designed": "Voor jou ontworpen",
+      "knowledge": "Lokale kennis.",
+      "personal": "Een persoonlijke reis.",
+      "talk": "Bespreek je plannen",
+      "processTitle": "Van het eerste gesprek tot de rit",
+      "step1Title": "Vertel ons over je reis",
+      "step1Text": "Deel je data, fietsstijl, groepsgrootte en gewenste bestemmingen.",
+      "step2Title": "Stel je route samen",
+      "step2Text": "Bespreek routes, etappes, fietsen en de ondersteuning die je nodig hebt.",
+      "step3Title": "Fiets met vertrouwen",
+      "step3Text": "Bevestig de details met ons lokale team voor vertrek.",
+      "startPlanning": "Begin met het plannen van je reis",
+      "private": "Privé en op maat",
+      "better": "Beter samen.",
+      "terms": "Op jouw voorwaarden.",
+      "privateText": "Reis met de mensen met wie je graag fietst. We bespreken terrein, tempo en logistiek voor jouw groep.",
+      "friends": "Vrienden en clubs",
+      "couples": "Stellen",
+      "families": "Gezinnen",
+      "solo": "Solo-reizigers",
+      "availability": "Beschikbaarheid via WhatsApp",
+      "hosts": "Ontmoet je gastheren",
+      "teamFirst": "Een team dat in Marokko",
+      "teamSecond": "woont en fietst.",
+      "teamText": "Vanuit Imlil in de Hoge Atlas brengt Mountain Bike Morocco lokale gidsen, fietservaring en liefde voor de regio samen.",
+      "meet": "Ontmoet ons lokale team",
+      "reviewSource": "Tripadvisor · Samenvatting van een beoordeling",
+      "travelled": "Reis in",
+      "readReviews": "Lees beoordelingen",
+      "all": "Alle tours",
+      "day": "Dagtochten",
+      "short": "2–4 dagen",
+      "long": "5+ dagen",
+      "flex": "Flexibel",
+      "search": "Zoeken",
+      "searchPlaceholder": "Zoek een tour of bestemming",
+      "style": "Fietsstijl",
+      "allStyles": "Alle fietsstijlen",
+      "sort": "Sorteren op",
+      "recommended": "Aanbevolen",
+      "shortest": "Kortste eerst",
+      "longest": "Langste eerst",
+      "alphabetical": "Naam A–Z",
+      "results": "{shown} van {total} tours",
+      "reset": "Filters wissen",
+      "noResults": "Geen passende tours gevonden",
+      "emptyText": "Probeer een andere zoekopdracht of pas de filters aan.",
+      "browseAll": "Bekijk alle tours",
+      "more": "Meer tours laden",
+      "durationFilter": "Reisduur",
+      "catalogue": "Tourcatalogus",
+      "distance": "AFSTAND",
+      "gain": "HOOGTEMETERS",
+      "high": "HOOGSTE PUNT",
+      "days": "DAGEN",
+      "custom": "Op maat",
+      "terrain": "Terrein",
+      "figures": "Indicatieve gegevens · te bevestigen met je gids",
+      "booking": "Boeken",
+      "itinerary": "Bekijk route",
+      "save": "Opslaan",
+      "remove": "Uit favorieten verwijderen",
+      "view": "Bekijk",
+      "difficultyUnknown": "Te bevestigen",
+      "difficultyModerateHard": "Gemiddeld–zwaar",
+      "difficultyEasyModerate": "Licht–gemiddeld",
+      "difficultyInterAdvanced": "Gemiddeld–gevorderd",
+      "difficultyChallenging": "Uitdagend",
+      "difficultyModerate": "Gemiddeld",
+      "difficultyEasy": "Licht",
+      "terrainMtb": "Bergtrails en pistes",
+      "terrainEmtb": "Bergpaden en trails",
+      "terrainGravel": "Gravelpaden en wegen",
+      "terrainRoad": "Asfaltwegen en passen",
+      "terrainOther": "Afhankelijk van de gekozen route",
+      "distNote": "Indicatieve totale afstand",
+      "gainNote": "Indicatieve hoogtemeters",
+      "highNote": "Hoogste vermelde punt, te bevestigen",
+      "daysNote": "Indicatieve duur",
+      "collections": "Fietscollecties",
+      "allCollections": "Alle collecties",
+      "exploreCollections": "Ontdek de collecties"
+    },
+    "categories": {
+      "mtb": {
+        "name": "Mountainbike",
+        "title": "Mountainbiketours in Marokko",
+        "headline": "Volg de trails, niet de drukte.",
+        "intro": "Van eeuwenoude dorpspaden tot technische singletracks in de Hoge Atlas: ontdek Marokko op de mountainbike met lokale gidsen. We stemmen de route af op jouw ervaring en wensen.",
+        "highlights": [
+          "Natuurlijke trails en singletracks",
+          "Lokale berggidsen",
+          "Routes passend bij je niveau",
+          "Fietsen en ondersteuning afstemmen"
+        ],
+        "experiences": [
+          {
+            "title": "De trails ontdekken",
+            "description": "Een eerste kennismaking met dorpspaden, valleien en weidse uitzichten."
+          },
+          {
+            "title": "Verder verkennen",
+            "description": "Verbind afgelegen valleien en bergdorpen tijdens een meerdaags avontuur."
+          },
+          {
+            "title": "Technisch terrein",
+            "description": "Bespreek rotsachtige afdalingen en enduroroutes met je gids."
+          }
+        ],
+        "collectionTitle": "Vind jouw bergavontuur.",
+        "collectionDescription": "Van korte tochten in de Atlas tot langere expedities in het zuiden van Marokko: kies jouw mountainbikereis.",
+        "planning": "Vertel ons over je trailervaring, gewenste afstanden en favoriete afdalingen. We bespreken een balans tussen uitdaging, landschap en herstel.",
+        "seoDescription": "Ontdek de Hoge Atlas op de mountainbike: singletracks, bergdorpen en privétours met lokale gidsen, afgestemd op jouw niveau."
+      },
+      "e-mtb": {
+        "name": "Elektrische mountainbike",
+        "title": "E-MTB-tours in Marokko",
+        "headline": "Rijd verder. Ontdek meer.",
+        "intro": "Elektrische ondersteuning biedt nieuwe mogelijkheden op bergpassen, in afgelegen dorpen en woestijnlandschappen. Ontdek Marokko met een lokale gids en een route afgestemd op jouw ervaring en fiets.",
+        "highlights": [
+          "Ontdekken met elektrische ondersteuning",
+          "Lokale routekennis",
+          "Tempo- en accuplanning",
+          "Privétours met gids"
+        ],
+        "experiences": [
+          {
+            "title": "Een rustige kennismaking",
+            "description": "Verken valleipaden en rustige dorpswegen met elektrische ondersteuning."
+          },
+          {
+            "title": "Avonturen in de Hoge Atlas",
+            "description": "Geniet van berglandschappen en langere beklimmingen over meerdere dagen."
+          },
+          {
+            "title": "Van de bergen naar de woestijn",
+            "description": "Verbind bergdorpen met zonnige pistes in het zuiden."
+          }
+        ],
+        "collectionTitle": "Meer bergen, meer mogelijkheden.",
+        "collectionDescription": "Ontdek dagtochten en meerdaagse e-MTB-reizen door de Atlas en de woestijn.",
+        "planning": "Vertel ons over je gebruikelijke ritten en je favoriete e-bike. We bespreken terrein, ondersteuning, laden en logistiek.",
+        "seoDescription": "Verken Marokko per e-MTB: begeleide tochten vanuit Marrakech, door de Hoge Atlas en de woestijn, met passende accuplanning."
+      },
+      "gravel": {
+        "name": "Gravelbike",
+        "title": "Gravelbiketours in Marokko",
+        "headline": "Waar het asfalt ophoudt.",
+        "intro": "Rustige pistes, open landschappen en bergwegen nodigen uit tot ontdekken. Beleef een gravelreis tussen avontuur en uithoudingsvermogen, met gidsen die het terrein kennen.",
+        "highlights": [
+          "Afgelegen pistes en rustige wegen",
+          "Routes met diverse ondergronden",
+          "Lokale gidsen en routeplanning",
+          "Privé-expedities"
+        ],
+        "experiences": [
+          {
+            "title": "Eerste gravelavonturen",
+            "description": "Ontdek schilderachtige pistes, weg van het drukke verkeer."
+          },
+          {
+            "title": "Dwars door de Atlas",
+            "description": "Verbind valleien, afgelegen dorpen en afwisselend terrein."
+          },
+          {
+            "title": "Woestijnexpedities",
+            "description": "Beleef het avontuur op lange, open pistes in Zuid-Marokko."
+          }
+        ],
+        "collectionTitle": "Kies de minder bereisde wegen.",
+        "collectionDescription": "Ontdek gravelroutes in de Atlas, Sahara en aan de Atlantische kust, van korte tochten tot lange doorkruisingen.",
+        "planning": "Vertel ons hoeveel kilometer je normaal rijdt en welke combinatie van asfalt en gravel je wilt. We bespreken omstandigheden, banden, dagetappes en ondersteuning.",
+        "seoDescription": "Ontdek Marokko per gravelbike: afgelegen pistes, doorkruisingen van Atlas en Sahara, rustige wegen en privétours met gids."
+      },
+      "road": {
+        "name": "Wielrennen",
+        "title": "Wielrentours in Marokko",
+        "headline": "Elke klim, een nieuwe horizon.",
+        "intro": "Ontdek rustige asfaltwegen, bergpassen en contrastrijke landschappen. Ons lokale team helpt je een wielrenreis te plannen die bij jouw ambities past.",
+        "highlights": [
+          "Schilderachtige asfaltwegen",
+          "Bergpassen en kust",
+          "Planning van afstand en hoogtemeters",
+          "Privétours met gids"
+        ],
+        "experiences": [
+          {
+            "title": "Panoramische ritten",
+            "description": "Geniet van glooiende wegen, wisselende uitzichten en rustige pauzes."
+          },
+          {
+            "title": "Uitdagingen in de bergen",
+            "description": "Bespreek beklimmingen en afdalingen in de Atlas die bij je ervaring passen."
+          },
+          {
+            "title": "Langeafstandsavonturen",
+            "description": "Verbind verschillende regio’s tijdens een meerdaagse wielrenreis."
+          }
+        ],
+        "collectionTitle": "Ontdek de vrijheid van de weg.",
+        "collectionDescription": "Kies uit korte uitstapjes, bergrondes en wielrenvakanties door Marokko.",
+        "planning": "Vertel ons over je gebruikelijke afstanden, klimervaring en fiets. Samen bespreken we etappes, hellingen, pauzes en ondersteuning.",
+        "seoDescription": "Fiets over de bergpassen van de Atlas en Marokkaanse wegen met privétours, lokale gidsen en etappes afgestemd op jouw ervaring."
+      },
+      "luxury": {
+        "name": "Luxe fietsvakanties",
+        "title": "Luxe fietsvakanties in Marokko",
+        "headline": "Bijzondere ritten, mooie verblijven.",
+        "intro": "Combineer de vrijheid van fietsen met tijd voor Marokkaanse gastvrijheid. We plannen een privéreis met zorgvuldig gekozen verblijven, inspirerende routes en aandacht voor de details.",
+        "highlights": [
+          "Zorgvuldig gekozen accommodaties",
+          "Privérouteplanning",
+          "Een passend tempo",
+          "Lokale gastvrijheid"
+        ],
+        "experiences": [
+          {
+            "title": "Reizen zonder haast",
+            "description": "Combineer mooie dagen op de fiets met rust en tijd voor ontdekking."
+          },
+          {
+            "title": "Panoramische privéritten",
+            "description": "Ontdek bijzondere landschappen op routes afgestemd op je groep."
+          },
+          {
+            "title": "Proef Marokko",
+            "description": "Geniet van lokaal eten, dorpsleven en ontspanning tussen de fietsdagen."
+          }
+        ],
+        "collectionTitle": "Fiets heerlijk, rust in stijl.",
+        "collectionDescription": "Ontdek korte en langere fietsvakanties met verblijf en voorzieningen afgestemd op je groep.",
+        "planning": "Vertel ons welke accommodaties, fietstijd en extra’s je zoekt. We bespreken beschikbaarheid en de juiste combinatie voor je reis.",
+        "seoDescription": "Plan een luxe fietsvakantie in Marokko: privéroutes, zorgvuldig gekozen accommodaties en lokale gastvrijheid in de Atlas."
+      },
+      "private-groups": {
+        "name": "Privégroepen",
+        "title": "Privéfietsreizen voor groepen in Marokko",
+        "headline": "Jouw groep, jouw Marokko.",
+        "intro": "Breng vrienden, je club of fietspartners samen voor een avontuur op maat. Kies jullie fietsstijl, reisdata en bestemmingen met hulp van ons lokale team.",
+        "highlights": [
+          "Privégroepen en clubs",
+          "Flexibele routeplanning",
+          "Routes voor jullie groep",
+          "Afgestemde ondersteuning"
+        ],
+        "experiences": [
+          {
+            "title": "Vrienden op twee wielen",
+            "description": "Deel mooie landschappen, onvergetelijke ritten en tijd buiten de dagelijkse routine."
+          },
+          {
+            "title": "Fietsclubs",
+            "description": "Bespreek afstanden, terrein en uitdagingen die bij jullie groep passen."
+          },
+          {
+            "title": "Samen op reis",
+            "description": "Combineer fietsen, lokale gerechten en nieuwe ervaringen."
+          }
+        ],
+        "collectionTitle": "Maak de reis helemaal van jullie.",
+        "collectionDescription": "Bekijk ideeën voor privéreizen als startpunt voor een route op maat.",
+        "planning": "Vertel ons hoeveel deelnemers er zijn, welke niveaus en welke data. We bespreken gidsen, fietsen en passende ondersteuning.",
+        "seoDescription": "Organiseer een privéfietsreis voor vrienden, clubs en groepen in Marokko met flexibele routes, lokale gidsen en afgestemde ondersteuning."
+      },
+      "family-mtb": {
+        "name": "Fietsen met het gezin",
+        "title": "Fietsvakanties met het gezin in Marokko",
+        "headline": "Deel het plezier van ontdekken.",
+        "intro": "Maak tijd voor het gezin en een avontuur in een tempo dat voor iedereen werkt. Ons lokale team kan adviseren over routes, passende fietsen en praktische details.",
+        "highlights": [
+          "Planning voor gezinnen",
+          "Geschikte afstanden en terrein",
+          "Tijd voor pauzes",
+          "Passende fietsen en ondersteuning"
+        ],
+        "experiences": [
+          {
+            "title": "Kleine ontdekkingen",
+            "description": "Een rustige kennismaking met valleien en dorpen in Marokko."
+          },
+          {
+            "title": "Samen verkennen",
+            "description": "Plan mooie fietsdagen met tijd voor pauzes en ontdekkingen."
+          },
+          {
+            "title": "Meer dan fietsen",
+            "description": "Combineer ritten met dorpsleven, lokale gerechten en landschappen."
+          }
+        ],
+        "collectionTitle": "Kleine ontdekkingen, blijvende herinneringen.",
+        "collectionDescription": "Bekijk reisideeën en bespreek leeftijd, ervaring, fietsmaten en een geschikt tempo.",
+        "planning": "Vertel ons de leeftijden, lengtes, ervaring en specifieke behoeften. We bespreken geschikte fietsen en routes vóór bevestiging.",
+        "seoDescription": "Ontdek Marokko op de fiets met het gezin: valleien, dorpen en routes afgestemd op leeftijd, ervaring en het tempo van alle deelnemers."
+      },
+      "from-marrakech": {
+        "name": "Vanuit Marrakech",
+        "title": "Fietstours vanuit Marrakech",
+        "headline": "Buiten de stad wacht een ander Marokko.",
+        "intro": "Vertrek vanuit Marrakech of omgeving naar valleien, uitlopers van de Atlas en open woestijnlandschappen. Kies een korte tocht of een langer begeleid avontuur.",
+        "highlights": [
+          "Vertrek vanuit Marrakech",
+          "Atlas- en woestijnlandschappen",
+          "Korte en langere ritten",
+          "Privérouteplanning"
+        ],
+        "experiences": [
+          {
+            "title": "Een dag buiten de stad",
+            "description": "Ontdek rustige landschappen vlak bij Marrakech."
+          },
+          {
+            "title": "De bergen in",
+            "description": "Rijd over meerdere dagen naar bergdorpen en valleien van de Atlas."
+          },
+          {
+            "title": "Verder naar het zuiden",
+            "description": "Verbind het berglandschap met de open ruimtes van Zuid-Marokko."
+          }
+        ],
+        "collectionTitle": "Jouw avontuur begint hier.",
+        "collectionDescription": "Ontdek reizen met aankomst- of vertrekpunt in Marrakech of omgeving.",
+        "planning": "Vertel ons waar je verblijft, je data en favoriete fietsstijl. We bespreken ophaalpunten, transfers en routes die bij je planning passen.",
+        "seoDescription": "Vertrek vanuit Marrakech voor MTB-, e-bike-, gravel- en wielrentochten door de Atlas en de woestijn, een dag of meerdere dagen."
+      },
+      "high-atlas": {
+        "name": "Hoge Atlas",
+        "title": "Fietstours in de Hoge Atlas",
+        "headline": "Een bergwereld om te ontdekken.",
+        "intro": "Fiets onder indrukwekkende toppen, door afgelegen valleien en langs dorpswegen van de Hoge Atlas. Vanuit Imlil helpt ons lokale team een route te kiezen die bij je ervaring past.",
+        "highlights": [
+          "Bergroutes in de Hoge Atlas",
+          "Lokale kennis vanuit Imlil",
+          "Verschillende fietsstijlen",
+          "Privétours met gids"
+        ],
+        "experiences": [
+          {
+            "title": "Valleien en dorpsleven",
+            "description": "Ontdek het ritme van de bergen op schilderachtige pistes en dorpswegen."
+          },
+          {
+            "title": "Hooggebergte-avonturen",
+            "description": "Bespreek uitdagende routes, beklimmingen en afgelegen bergterrein."
+          },
+          {
+            "title": "Een langere Atlasreis",
+            "description": "Verbind landschappen, dorpen en mooie fietsdagen."
+          }
+        ],
+        "collectionTitle": "Vind jouw weg door de Atlas.",
+        "collectionDescription": "Kies uit begeleide MTB-, e-bike-, gravel- en wielrenreizen in de Hoge Atlas.",
+        "planning": "Vertel ons je fietsstijl, klimervaring en favoriete seizoen. We bespreken omstandigheden, hoogte, dagetappes en ondersteuning.",
+        "seoDescription": "Verken de Hoge Atlas op de fiets vanuit Imlil: MTB, e-MTB, gravel en wielrennen, met privéroutes en lokale gidsen."
+      }
+    },
+    "reviews": [
+      {
+        "title": "Een week boven verwachting",
+        "summary": "Chris prees de zorgvuldige planning van de Atlasweek vanuit Imlil, de attente gids, afwisselende trails en verse maaltijden onderweg."
+      },
+      {
+        "title": "Singletracks, landschap en gastvrijheid",
+        "summary": "Bengt benadrukte de flexibele planning, vriendelijke gids en ondersteuning, de singletracks, berglandschappen en lokale keuken."
+      },
+      {
+        "title": "Drie dagen met uitzichten en dorpspaden",
+        "summary": "Trail674128 beschreef een goed georganiseerde driedaagse rit langs mooie dorpen en berggezichten, met gastvrije ondersteuning vanaf Marrakech."
+      },
+      {
+        "title": "Een goed georganiseerde week in de Atlas",
+        "summary": "Catherine prees de begeleide mountainbikeweek door de Atlas en de organisatie vanaf aankomst op de luchthaven tot het einde."
+      },
+      {
+        "title": "Een onvergetelijke e-bikerit in Ouirgane",
+        "summary": "Viktorija herinnerde zich de uitzichten in de Ouirganevallei, de energieke lokale gids en zijn verhalen onderweg."
+      },
+      {
+        "title": "Een warm welkom in de bergen",
+        "summary": "Lisa waardeerde de vriendelijke lokale gidsen en de kennismaking met het leven in bergdorpen, inclusief lokaal eten en landbouw."
+      }
+    ],
+    "overview": {
+      "title": "Fietstours en fietsvakanties in Marokko",
+      "headline": "Een land gemaakt om te fietsen.",
+      "intro": "Van singletracks in de Hoge Atlas tot woestijnpistes en Atlantische kustwegen: kies een begeleide privéreis door de landschappen van Marokko.",
+      "paragraph1": "Mountainbike op oude dorpspaden, e-MTB voor lange beklimmingen, gravel op afgelegen pistes en wielrennen op bergpassen: iedere fietsstijl toont een ander gezicht van Marokko.",
+      "paragraph2": "Kies een dagtocht vanuit Marrakech, een korte vakantie of een langere expeditie. Ons team bespreekt je ervaring, data, terrein en gewenste voorzieningen.",
+      "seoDescription": "Vergelijk privé MTB-, e-MTB-, gravel- en wielrentours in Marokko. Ontdek negen collecties en plan jouw reis met lokale gidsen."
+    }
+  },
+  "no": {
+    "ui": {
+      "eyebrow": "Private sykkelreiser · Marokko",
+      "collectionCount": "Turutvalg",
+      "journeys": "{n} sykkelturer",
+      "riding": "Sykkelopplevelse",
+      "planning": "Planlegging",
+      "atGlance": "Kort fortalt",
+      "explore": "Utforsk turene",
+      "plan": "Planlegg en privat tur",
+      "experience": "Opplevelsen",
+      "rhythm": "Finn sykkelrytmen din",
+      "starts": "Vi starter på ditt nivå.",
+      "differences": "Ulike syklister, ulike ambisjoner. Finn opplevelsen som passer deg.",
+      "collectionKicker": "Reiseutvalget",
+      "englishNotice": "Turbeskrivelser og reiseruter er foreløpig på engelsk (EN).",
+      "bespokeTitle": "Finner du ikke den perfekte ruten?",
+      "bespokeText": "La oss lage en privat sykkelreise tilpasset datoer, ferdigheter og ambisjoner.",
+      "yourDates": "Dine datoer",
+      "yourPace": "Ditt tempo",
+      "yourRoute": "Din rute",
+      "bespokeAction": "Lag min egen tur",
+      "designed": "Planlagt for deg",
+      "knowledge": "Lokalkunnskap.",
+      "personal": "En personlig reise.",
+      "talk": "Snakk om planene dine",
+      "processTitle": "Fra første samtale til sykkelturen",
+      "step1Title": "Fortell oss om turen",
+      "step1Text": "Del datoer, sykkelstil, gruppestørrelse og steder du vil oppleve.",
+      "step2Title": "Utform reiseruten",
+      "step2Text": "Diskuter egnede ruter, etapper, sykler og nødvendig støtte.",
+      "step3Title": "Sykle med trygghet",
+      "step3Text": "Bekreft detaljene med vårt lokale team før avreise.",
+      "startPlanning": "Begynn å planlegge reisen",
+      "private": "Privat og skreddersydd",
+      "better": "Bedre sammen.",
+      "terms": "På egne premisser.",
+      "privateText": "Reis med dem du liker å sykle med. Vi diskuterer terreng, tempo og logistikk som passer gruppen din.",
+      "friends": "Venner og klubber",
+      "couples": "Par",
+      "families": "Familier",
+      "solo": "Alenereisende",
+      "availability": "Sjekk tilgjengelighet på WhatsApp",
+      "hosts": "Møt vertene dine",
+      "teamFirst": "Et team som bor",
+      "teamSecond": "og sykler i Marokko.",
+      "teamText": "Mountain Bike Morocco holder til i Imlil i Høye Atlas og samler lokale guider, sykkelerfaring og kjærlighet til stedene vi sykler gjennom.",
+      "meet": "Møt vårt lokale team",
+      "reviewSource": "Tripadvisor · Sammendrag av en anmeldelse",
+      "travelled": "Reise i",
+      "readReviews": "Les anmeldelser",
+      "all": "Alle turer",
+      "day": "Dagsturer",
+      "short": "2–4 dager",
+      "long": "5+ dager",
+      "flex": "Fleksibelt",
+      "search": "Søk",
+      "searchPlaceholder": "Søk etter tur eller reisemål",
+      "style": "Sykkelstil",
+      "allStyles": "Alle sykkelstiler",
+      "sort": "Sorter etter",
+      "recommended": "Anbefalt",
+      "shortest": "Korteste først",
+      "longest": "Lengste først",
+      "alphabetical": "Navn A–Å",
+      "results": "{shown} av {total} turer",
+      "reset": "Nullstill filtre",
+      "noResults": "Ingen turer samsvarer",
+      "emptyText": "Prøv et annet søk eller juster filtrene.",
+      "browseAll": "Se alle turer",
+      "more": "Vis flere turer",
+      "durationFilter": "Turens varighet",
+      "catalogue": "Turkatalog",
+      "distance": "DISTANSE",
+      "gain": "HØYDEMETER",
+      "high": "HØYESTE PUNKT",
+      "days": "DAGER",
+      "custom": "Tilpasset",
+      "terrain": "Terreng",
+      "figures": "Veiledende tall · avklares med guiden",
+      "booking": "Bestill",
+      "itinerary": "Se reiserute",
+      "save": "Lagre",
+      "remove": "Fjern fra favoritter",
+      "view": "Se",
+      "difficultyUnknown": "Avklares",
+      "difficultyModerateHard": "Moderat–krevende",
+      "difficultyEasyModerate": "Lett–moderat",
+      "difficultyInterAdvanced": "Middels–avansert",
+      "difficultyChallenging": "Krevende",
+      "difficultyModerate": "Moderat",
+      "difficultyEasy": "Lett",
+      "terrainMtb": "Fjellstier og grusveier",
+      "terrainEmtb": "Fjellveier og stier",
+      "terrainGravel": "Grusveier og veier",
+      "terrainRoad": "Asfaltveier og fjellpass",
+      "terrainOther": "Etter valgt rute",
+      "distNote": "Veiledende total distanse",
+      "gainNote": "Veiledende høydemeter",
+      "highNote": "Høyeste oppgitte punkt, avklares",
+      "daysNote": "Veiledende varighet",
+      "collections": "Sykkelkolleksjoner",
+      "allCollections": "Alle kolleksjoner",
+      "exploreCollections": "Utforsk kolleksjonene"
+    },
+    "categories": {
+      "mtb": {
+        "name": "Terrengsykling",
+        "title": "Terrengsykkelturer i Marokko",
+        "headline": "Følg stiene, ikke folkemengden.",
+        "intro": "Fra gamle landsbystier til tekniske singletracks i Høye Atlas: opplev Marokko på terrengsykkel med lokale guider. Vi tilpasser ruten til erfaringen og ønskene dine.",
+        "highlights": [
+          "Naturlige stier og singletrack",
+          "Lokale fjellguider",
+          "Ruter tilpasset nivået ditt",
+          "Sykkel og støtte avklares"
+        ],
+        "experiences": [
+          {
+            "title": "Oppdag stiene",
+            "description": "En første smakebit på landsbystier, daler og vid utsikt."
+          },
+          {
+            "title": "Utforsk videre",
+            "description": "Knytt sammen avsidesliggende daler og fjellandsbyer på en flerdagers tur."
+          },
+          {
+            "title": "Teknisk terreng",
+            "description": "Snakk med guiden om steinete utforkjøringer og enduroruter."
+          }
+        ],
+        "collectionTitle": "Finn ditt fjelleventyr.",
+        "collectionDescription": "Fra korte turer i Atlas til lange ekspedisjoner sør i Marokko, finn terrengsykkelturen som passer deg.",
+        "planning": "Fortell om stierfaringen din, ønsket daglig distanse og utforkjøringene du liker. Vi diskuterer balansen mellom utfordring, natur og hvile.",
+        "seoDescription": "Opplev Høye Atlas på terrengsykkel med lokale guider: singletrack, fjellandsbyer og private turer tilpasset nivået ditt."
+      },
+      "e-mtb": {
+        "name": "Elektrisk terrengsykkel",
+        "title": "E-MTB-turer i Marokko",
+        "headline": "Sykle lenger. Oppdag mer.",
+        "intro": "Elektrisk assistanse åpner nye muligheter i fjellpass, avsidesliggende landsbyer og ørkenlandskap. Opplev Marokko med lokal guide og en rute tilpasset erfaringen og sykkelen din.",
+        "highlights": [
+          "Utforskning med el-assistanse",
+          "Lokal rutekunnskap",
+          "Planlegging av tempo og batteri",
+          "Private guidede turer"
+        ],
+        "experiences": [
+          {
+            "title": "En rolig introduksjon",
+            "description": "Utforsk dalveier og stille landsbystier med elektrisk hjelp."
+          },
+          {
+            "title": "Eventyr i Høye Atlas",
+            "description": "Nyt fjellandskap og lengre stigninger over flere dager."
+          },
+          {
+            "title": "Fra fjell til ørken",
+            "description": "Knytt fjellandsbyer sammen med solrike grusveier i sør."
+          }
+        ],
+        "collectionTitle": "Flere fjell, flere muligheter.",
+        "collectionDescription": "Oppdag dagsturer og flerdagersturer med elektrisk terrengsykkel gjennom Atlas og ørkenen.",
+        "planning": "Fortell om vanlige sykkelturer og foretrukket elsykkel. Vi diskuterer terreng, assistanse, lading og logistikk.",
+        "seoDescription": "Utforsk Marokko på e-MTB: guidede turer fra Marrakech, i Høye Atlas og ørkenen, med planlegging av rute og batteri."
+      },
+      "gravel": {
+        "name": "Gravelsykling",
+        "title": "Gravelsykkelturer i Marokko",
+        "headline": "Der asfalten tar slutt.",
+        "intro": "Stille grusveier, åpne landskap og fjellveier inviterer til utforskning. Opplev en gravelreise mellom eventyr og utholdenhet, med guider som kjenner terrenget.",
+        "highlights": [
+          "Avsidesliggende grusveier og rolige veier",
+          "Ruter med variert underlag",
+          "Lokale guider og ruteplanlegging",
+          "Private ekspedisjoner"
+        ],
+        "experiences": [
+          {
+            "title": "Første graveleventyr",
+            "description": "Oppdag vakre grusveier langt fra trafikken."
+          },
+          {
+            "title": "Gjennom Atlasfjellene",
+            "description": "Knytt sammen daler, avsidesliggende landsbyer og variert terreng."
+          },
+          {
+            "title": "Ørkenekspedisjoner",
+            "description": "Opplev eventyret på lange, åpne grusveier sør i Marokko."
+          }
+        ],
+        "collectionTitle": "Velg veiene færre ferdes på.",
+        "collectionDescription": "Oppdag gravelruter i Atlas, Sahara og langs Atlanterhavskysten, fra korte turer til lange traverser.",
+        "planning": "Fortell om vanlig distanse og ønsket kombinasjon av asfalt og grus. Vi diskuterer forhold, dekk, etapper og støtte.",
+        "seoDescription": "Opplev Marokko på gravel: avsidesliggende grusveier, traverser i Atlas og Sahara og private guidede sykkelturer."
+      },
+      "road": {
+        "name": "Landeveissykling",
+        "title": "Landeveissykkelturer i Marokko",
+        "headline": "Hver stigning, en ny horisont.",
+        "intro": "Utforsk rolige asfaltveier, fjellpass og kontrastfylte landskap. Vårt lokale team hjelper deg å planlegge en landeveisreise etter dine ambisjoner.",
+        "highlights": [
+          "Vakre asfaltveier",
+          "Fjellpass og kyst",
+          "Planlegging av distanse og høydemeter",
+          "Private guidede turer"
+        ],
+        "experiences": [
+          {
+            "title": "Panoramaturer",
+            "description": "Nyt bølgende veier, skiftende utsikt og rolige pauser."
+          },
+          {
+            "title": "Fjellutfordringer",
+            "description": "Snakk med guiden om stigninger og utforkjøringer i Atlas som passer erfaringen din."
+          },
+          {
+            "title": "Langdistanseopplevelser",
+            "description": "Knytt sammen ulike regioner på en flerdagers landeveisreise."
+          }
+        ],
+        "collectionTitle": "Veien er din å utforske.",
+        "collectionDescription": "Velg mellom korte turer, fjellrunder og landeveisreiser gjennom Marokko.",
+        "planning": "Fortell om vanlige distanser, klatreerfaring og sykkel. Vi diskuterer dagsetapper, stigninger, pauser og støtte.",
+        "seoDescription": "Sykle over Atlasfjellenes pass og på Marokkos veier med private turer, lokale guider og etapper tilpasset erfaringen din."
+      },
+      "luxury": {
+        "name": "Luksus sykkelferier",
+        "title": "Luksuriøse sykkelferier i Marokko",
+        "headline": "Ekstraordinære turer, flotte opphold.",
+        "intro": "Kombiner friheten på sykkelen med tid til å oppleve marokkansk gjestfrihet. Vi planlegger en privat reise med utvalgte overnattingssteder, inspirerende ruter og omtanke for detaljene.",
+        "highlights": [
+          "Utvalgte overnattingssteder",
+          "Privat ruteplanlegging",
+          "Et tempo som passer deg",
+          "Lokal gjestfrihet"
+        ],
+        "experiences": [
+          {
+            "title": "Reis i rolig tempo",
+            "description": "Kombiner gode dager i sadelen med tid til avslapning og oppdagelser."
+          },
+          {
+            "title": "Private panoramaturer",
+            "description": "Opplev minneverdige landskap på ruter tilpasset gruppen din."
+          },
+          {
+            "title": "Smaken av Marokko",
+            "description": "Nyt lokale smaker, landsbyliv og hvile mellom sykkeldagene."
+          }
+        ],
+        "collectionTitle": "Sykle godt, hvil behagelig.",
+        "collectionDescription": "Oppdag korte og lange sykkelferier med overnatting og tjenester avtalt for gruppen din.",
+        "planning": "Fortell hvilke overnattingssteder, hvor mye sykling og hvilke tillegg du ønsker. Vi diskuterer tilgjengelighet og den rette kombinasjonen.",
+        "seoDescription": "Planlegg en luksuriøs sykkelferie i Marokko: private ruter, utvalgte overnattingssteder og lokal gjestfrihet i Atlasfjellene."
+      },
+      "private-groups": {
+        "name": "Private grupper",
+        "title": "Private sykkelturer for grupper i Marokko",
+        "headline": "Din gruppe, ditt Marokko.",
+        "intro": "Samle venner, klubb eller sykkelpartnere til et skreddersydd eventyr. Velg sykkelstil, datoer og steder dere vil oppdage, med hjelp fra vårt lokale team.",
+        "highlights": [
+          "Private grupper og klubber",
+          "Fleksibel ruteplanlegging",
+          "Ruter for gruppen",
+          "Koordinert støtte"
+        ],
+        "experiences": [
+          {
+            "title": "Venner på to hjul",
+            "description": "Del landskap, minneverdige turer og tid borte fra hverdagen."
+          },
+          {
+            "title": "Sykkelklubber",
+            "description": "Diskuter distanser, terreng og utfordringer som passer gruppen deres."
+          },
+          {
+            "title": "En reise å dele",
+            "description": "Kombiner sykling, lokal mat og nye opplevelser."
+          }
+        ],
+        "collectionTitle": "Gjør reisen til deres egen.",
+        "collectionDescription": "Se ideer til private sykkelturer som utgangspunkt for en rute tilpasset gruppen.",
+        "planning": "Fortell om gruppestørrelse, ulike ferdighetsnivåer og datoer. Vi diskuterer guider, sykler og støtte som passer alle.",
+        "seoDescription": "Organiser en privat sykkelferie for venner, klubber eller grupper i Marokko med fleksible ruter, lokale guider og tilpasset støtte."
+      },
+      "family-mtb": {
+        "name": "Familiesykling",
+        "title": "Sykkelferier for familier i Marokko",
+        "headline": "Del gleden ved å utforske.",
+        "intro": "Skap tid til familien og et eventyr i et tempo som passer alle. Vårt lokale team gir råd om ruter, sykkeltilpasning og praktiske detaljer.",
+        "highlights": [
+          "Familievennlig planlegging",
+          "Passende distanser og terreng",
+          "Tid til pauser",
+          "Sykkelstørrelser og støtte"
+        ],
+        "experiences": [
+          {
+            "title": "Små oppdagelser",
+            "description": "En rolig introduksjon til Marokkos daler og landsbyer."
+          },
+          {
+            "title": "Utforsk sammen",
+            "description": "Planlegg fine sykkeldager med tid til pauser og oppdagelser."
+          },
+          {
+            "title": "Mer enn sykling",
+            "description": "Kombiner turene med landsbyliv, lokale smaker og vakre landskap."
+          }
+        ],
+        "collectionTitle": "Små oppdagelser, varige minner.",
+        "collectionDescription": "Se familievennlige reiseideer og diskuter alder, erfaring, sykkelstørrelser og tempo.",
+        "planning": "Fortell alder, høyde, erfaring og eventuelle behov. Vi avklarer passende sykler og ruter før bestilling bekreftes.",
+        "seoDescription": "Opplev Marokko på sykkel med familien: daler, landsbyer og ruter tilpasset alder, erfaring og tempo."
+      },
+      "from-marrakech": {
+        "name": "Fra Marrakech",
+        "title": "Sykkelturer fra Marrakech",
+        "headline": "Utenfor byen venter et annet Marokko.",
+        "intro": "Start i eller nær Marrakech og dra mot daler, Atlasfjellenes fot og åpne ørkenlandskap. Velg en kort tur eller et lengre guidet eventyr.",
+        "highlights": [
+          "Avreise fra Marrakech",
+          "Atlas- og ørkenlandskap",
+          "Korte og lange turer",
+          "Privat ruteplanlegging"
+        ],
+        "experiences": [
+          {
+            "title": "En dag utenfor byen",
+            "description": "Oppdag rolige landskap innen rekkevidde fra Marrakech."
+          },
+          {
+            "title": "Inn i fjellene",
+            "description": "Sykle til fjellandsbyer og dramatiske Atlas-daler over flere dager."
+          },
+          {
+            "title": "Videre sørover",
+            "description": "Knytt fjellandskapet sammen med åpne områder sør i Marokko."
+          }
+        ],
+        "collectionTitle": "Eventyret ditt starter her.",
+        "collectionDescription": "Oppdag turer med ankomst- eller startpunkt i eller nær Marrakech.",
+        "planning": "Fortell hvor du bor, aktuelle datoer og foretrukket sykkelstil. Vi diskuterer henting, transport og ruter som passer tidsplanen din.",
+        "seoDescription": "Dra fra Marrakech på MTB-, elsykkel-, gravel- eller landeveisturer gjennom Atlas og ørkenen, én eller flere dager."
+      },
+      "high-atlas": {
+        "name": "Høye Atlas",
+        "title": "Sykkelturer i Høye Atlas",
+        "headline": "En fjellverden å utforske.",
+        "intro": "Sykle under spektakulære topper, gjennom avsidesliggende daler og på landsbyveier i Høye Atlas. Fra Imlil hjelper vårt lokale team deg å finne en rute som passer erfaringen din.",
+        "highlights": [
+          "Fjellruter i Høye Atlas",
+          "Lokalkunnskap fra Imlil",
+          "Ulike sykkelstiler",
+          "Private guidede turer"
+        ],
+        "experiences": [
+          {
+            "title": "Daler og landsbyliv",
+            "description": "Oppdag fjellenes rytme på vakre grusveier og landsbyveier."
+          },
+          {
+            "title": "Høyfjellseventyr",
+            "description": "Diskuter utfordrende ruter, stigninger og avsidesliggende fjellterreng."
+          },
+          {
+            "title": "En lengre Atlasreise",
+            "description": "Knytt sammen landskap, landsbyer og gode dager i sadelen."
+          }
+        ],
+        "collectionTitle": "Finn din vei inn i Atlas.",
+        "collectionDescription": "Velg blant guidede MTB-, e-MTB-, gravel- og landeveisturer i Høye Atlas.",
+        "planning": "Fortell om sykkelstil, klatreerfaring og ønsket årstid. Vi diskuterer forhold, høyde, dagsetapper og støtte.",
+        "seoDescription": "Utforsk Høye Atlas på sykkel fra Imlil: private MTB-, e-MTB-, gravel- og landeveisturer med lokalkjente guider."
+      }
+    },
+    "reviews": [
+      {
+        "title": "En uke som overgikk forventningene",
+        "summary": "Chris roste planleggingen av Atlasuken fra Imlil, den oppmerksomme guiden, varierte stier og ferske måltider underveis."
+      },
+      {
+        "title": "Singletrack, landskap og gjestfrihet",
+        "summary": "Bengt fremhevet fleksibel planlegging, vennlig guide og støtte, minneverdige stier, fjellandskap og lokal mat."
+      },
+      {
+        "title": "Tre dager med utsikt og landsbystier",
+        "summary": "Trail674128 beskrev en godt organisert tredagerstur med vakre landsbyer, fjellutsikt og hyggelig støtte fra Marrakech til slutten."
+      },
+      {
+        "title": "En velorganisert uke i Atlas",
+        "summary": "Catherine roste den guidede terrengsykkeluken og organiseringen fra ankomst på flyplassen til avslutningen."
+      },
+      {
+        "title": "En minneverdig elsykkeltur i Ouirgane",
+        "summary": "Viktorija husket utsikten i Ouirganedalen, den energiske lokale guiden og historiene underveis."
+      },
+      {
+        "title": "En varm velkomst i fjellene",
+        "summary": "Lisa satte pris på de vennlige lokale guidene og muligheten til å bli kjent med livet i fjellandsbyene, lokal mat og jordbruk."
+      }
+    ],
+    "overview": {
+      "title": "Sykkelturer og sykkelferier i Marokko",
+      "headline": "Et land skapt for sykling.",
+      "intro": "Fra singletrack i Høye Atlas til ørkenveier og veier langs Atlanterhavskysten: velg en privat guidet sykkelreise gjennom Marokkos landskap.",
+      "paragraph1": "Terrengsykkel på gamle landsbystier, e-MTB for lange stigninger, gravel på avsides grusveier og landeveissykkel over fjellpass: hver stil viser en ny side av Marokko.",
+      "paragraph2": "Velg en dagstur fra Marrakech, en kort ferie eller en lengre ekspedisjon. Vårt team diskuterer erfaring, datoer, terreng og behov for støtte.",
+      "seoDescription": "Sammenlign private MTB-, e-MTB-, gravel- og landeveisturer i Marokko. Oppdag ni kolleksjoner og planlegg reisen med lokale guider."
+    }
+  },
+  "da": {
+    "ui": {
+      "eyebrow": "Private cykelrejser · Marokko",
+      "collectionCount": "Turudvalg",
+      "journeys": "{n} cykelrejser",
+      "riding": "Cykeloplevelse",
+      "planning": "Planlægning",
+      "atGlance": "Kort fortalt",
+      "explore": "Udforsk turene",
+      "plan": "Planlæg en privat rejse",
+      "experience": "Oplevelsen",
+      "rhythm": "Find din cykelrytme",
+      "starts": "Vi starter på dit niveau.",
+      "differences": "Forskellige cyklister, forskellige ambitioner. Find den oplevelse, der passer til dig.",
+      "collectionKicker": "Rejseudvalget",
+      "englishNotice": "Turbeskrivelser og rejseplaner er foreløbig på engelsk (EN).",
+      "bespokeTitle": "Har du ikke fundet den perfekte rute?",
+      "bespokeText": "Lad os skabe en privat cykelrejse tilpasset dine datoer, færdigheder og ambitioner.",
+      "yourDates": "Dine datoer",
+      "yourPace": "Dit tempo",
+      "yourRoute": "Din rute",
+      "bespokeAction": "Skab min egen rejse",
+      "designed": "Tilrettelagt for dig",
+      "knowledge": "Lokalkendskab.",
+      "personal": "En personlig rejse.",
+      "talk": "Tal om dine planer",
+      "processTitle": "Fra første samtale til cykelturen",
+      "step1Title": "Fortæl os om din tur",
+      "step1Text": "Del datoer, cykelstil, gruppestørrelse og steder, du vil opleve.",
+      "step2Title": "Udform din rejseplan",
+      "step2Text": "Drøft ruter, etaper, cykler og nødvendig støtte.",
+      "step3Title": "Cykel med tryghed",
+      "step3Text": "Bekræft detaljerne med vores lokale team inden afrejse.",
+      "startPlanning": "Begynd at planlægge din rejse",
+      "private": "Privat og skræddersyet",
+      "better": "Bedre sammen.",
+      "terms": "På dine egne præmisser.",
+      "privateText": "Rejs med dem, du holder af at cykle med. Vi drøfter terræn, tempo og logistik, der passer til din gruppe.",
+      "friends": "Venner og klubber",
+      "couples": "Par",
+      "families": "Familier",
+      "solo": "Solorejsende",
+      "availability": "Tjek tilgængelighed på WhatsApp",
+      "hosts": "Mød dine værter",
+      "teamFirst": "Et team, der bor",
+      "teamSecond": "og cykler i Marokko.",
+      "teamText": "Mountain Bike Morocco har base i Imlil i Høje Atlas og samler lokale guider, cykelerfaring og kærlighed til stederne, vi cykler igennem.",
+      "meet": "Mød vores lokale team",
+      "reviewSource": "Tripadvisor · Resumé af en anmeldelse",
+      "travelled": "Rejse i",
+      "readReviews": "Læs anmeldelser",
+      "all": "Alle ture",
+      "day": "Dagsture",
+      "short": "2–4 dage",
+      "long": "5+ dage",
+      "flex": "Fleksibelt",
+      "search": "Søg",
+      "searchPlaceholder": "Søg efter tur eller destination",
+      "style": "Cykelstil",
+      "allStyles": "Alle cykelstilarter",
+      "sort": "Sortér efter",
+      "recommended": "Anbefalet",
+      "shortest": "Korteste først",
+      "longest": "Længste først",
+      "alphabetical": "Navn A–Å",
+      "results": "{shown} af {total} ture",
+      "reset": "Nulstil filtre",
+      "noResults": "Ingen matchende ture",
+      "emptyText": "Prøv en anden søgning eller tilpas filtrene.",
+      "browseAll": "Se alle ture",
+      "more": "Vis flere ture",
+      "durationFilter": "Rejsens varighed",
+      "catalogue": "Turkatalog",
+      "distance": "DISTANCE",
+      "gain": "HØJDEMETER",
+      "high": "HØJESTE PUNKT",
+      "days": "DAGE",
+      "custom": "Skræddersyet",
+      "terrain": "Terræn",
+      "figures": "Vejledende tal · afklares med guiden",
+      "booking": "Book",
+      "itinerary": "Se rejseplan",
+      "save": "Gem",
+      "remove": "Fjern fra favoritter",
+      "view": "Se",
+      "difficultyUnknown": "Afklares",
+      "difficultyModerateHard": "Moderat–krævende",
+      "difficultyEasyModerate": "Let–moderat",
+      "difficultyInterAdvanced": "Mellem–avanceret",
+      "difficultyChallenging": "Krævende",
+      "difficultyModerate": "Moderat",
+      "difficultyEasy": "Let",
+      "terrainMtb": "Bjergstier og grusveje",
+      "terrainEmtb": "Bjergveje og stier",
+      "terrainGravel": "Grusveje og veje",
+      "terrainRoad": "Asfaltveje og bjergpas",
+      "terrainOther": "Efter den valgte rute",
+      "distNote": "Vejledende samlet distance",
+      "gainNote": "Vejledende højdemeter",
+      "highNote": "Højeste angivne punkt, afklares",
+      "daysNote": "Vejledende varighed",
+      "collections": "Cykelkollektioner",
+      "allCollections": "Alle kollektioner",
+      "exploreCollections": "Udforsk kollektionerne"
+    },
+    "categories": {
+      "mtb": {
+        "name": "Mountainbike",
+        "title": "Mountainbiketure i Marokko",
+        "headline": "Følg stierne, ikke menneskemængden.",
+        "intro": "Fra gamle landsbystier til tekniske singletracks i Høje Atlas: oplev Marokko på mountainbike med lokale guider. Vi tilpasser ruten til din erfaring og dine ønsker.",
+        "highlights": [
+          "Naturlige stier og singletrack",
+          "Lokale bjergguider",
+          "Ruter tilpasset dit niveau",
+          "Cykel og støtte afklares"
+        ],
+        "experiences": [
+          {
+            "title": "Opdag stierne",
+            "description": "En første smagsprøve på landsbystier, dale og vid udsigt."
+          },
+          {
+            "title": "Udforsk længere væk",
+            "description": "Forbind afsidesliggende dale og bjerglandsbyer på et flerdages eventyr."
+          },
+          {
+            "title": "Teknisk terræn",
+            "description": "Tal med guiden om stenede nedkørsler og enduroruter."
+          }
+        ],
+        "collectionTitle": "Find dit bjergeventyr.",
+        "collectionDescription": "Fra korte ture i Atlas til længere ekspeditioner i det sydlige Marokko: find en mountainbikerejse, der passer dig.",
+        "planning": "Fortæl om din erfaring, ønskede daglige distancer og yndlingsnedkørsler. Vi drøfter balancen mellem udfordring, landskab og restitution.",
+        "seoDescription": "Oplev Høje Atlas på mountainbike med lokale guider: singletrack, bjerglandsbyer og private ture tilpasset dit niveau."
+      },
+      "e-mtb": {
+        "name": "Elektrisk mountainbike",
+        "title": "E-MTB-ture i Marokko",
+        "headline": "Kør længere. Opdag mere.",
+        "intro": "Elektrisk assistance åbner muligheder i bjergpas, afsidesliggende landsbyer og ørkenlandskaber. Oplev Marokko med lokal guide og en rute tilpasset din erfaring og cykel.",
+        "highlights": [
+          "Udforskning med el-assistance",
+          "Lokalt rutekendskab",
+          "Planlægning af tempo og batteri",
+          "Private guidede ture"
+        ],
+        "experiences": [
+          {
+            "title": "En rolig introduktion",
+            "description": "Udforsk dalveje og stille landsbystier med elektrisk hjælp."
+          },
+          {
+            "title": "Eventyr i Høje Atlas",
+            "description": "Nyd bjerglandskaber og længere stigninger over flere dage."
+          },
+          {
+            "title": "Fra bjerge til ørken",
+            "description": "Forbind bjerglandsbyer med solrige grusveje mod syd."
+          }
+        ],
+        "collectionTitle": "Flere bjerge, flere muligheder.",
+        "collectionDescription": "Oplev dagsture og flerdagesture på elektrisk mountainbike gennem Atlas og ørken.",
+        "planning": "Fortæl om dine sædvanlige cykelture og din foretrukne elcykel. Vi drøfter terræn, assistance, opladning og logistik.",
+        "seoDescription": "Oplev Marokko på e-MTB: guidede ture fra Marrakech, i Høje Atlas og ørkenen med tilpasset rute- og batteriplanlægning."
+      },
+      "gravel": {
+        "name": "Gravelcykling",
+        "title": "Gravelture i Marokko",
+        "headline": "Hvor asfalten ender.",
+        "intro": "Stille grusveje, åbne landskaber og bjergveje indbyder til udforskning. Oplev en gravelrejse, der balancerer eventyr og udholdenhed, med guider, som kender terrænet.",
+        "highlights": [
+          "Afsides grusveje og rolige veje",
+          "Ruter med forskellige underlag",
+          "Lokale guider og ruteplanlægning",
+          "Private ekspeditioner"
+        ],
+        "experiences": [
+          {
+            "title": "De første graveloplevelser",
+            "description": "Opdag smukke grusveje langt fra trafikken."
+          },
+          {
+            "title": "Gennem Atlasbjergene",
+            "description": "Forbind dale, afsides bosættelser og skiftende terræn."
+          },
+          {
+            "title": "Ørkenekspeditioner",
+            "description": "Oplev eventyret på lange, åbne grusveje i det sydlige Marokko."
+          }
+        ],
+        "collectionTitle": "Vælg de mindre befærdede veje.",
+        "collectionDescription": "Udforsk gravelruter i Atlas, Sahara og langs Atlanterhavskysten, fra korte ture til lange gennemkørsler.",
+        "planning": "Fortæl om dine sædvanlige distancer og dit foretrukne mix af asfalt og grus. Vi drøfter forhold, dæk, etaper og støtte.",
+        "seoDescription": "Oplev Marokko på gravel: afsides grusveje, gennemkørsler i Atlas og Sahara, rolige veje og private guidede cykelture."
+      },
+      "road": {
+        "name": "Landevejscykling",
+        "title": "Landevejscykelture i Marokko",
+        "headline": "Hver stigning, en ny horisont.",
+        "intro": "Udforsk rolige asfaltveje, bjergpas og kontrastrige landskaber. Vores lokale team hjælper dig med at planlægge en landevejsrejse efter dine ambitioner.",
+        "highlights": [
+          "Smukke asfaltveje",
+          "Bjergpas og kyst",
+          "Planlægning af distance og højdemeter",
+          "Private guidede ture"
+        ],
+        "experiences": [
+          {
+            "title": "Panoramature",
+            "description": "Nyd bølgende veje, skiftende udsigter og rolige pauser."
+          },
+          {
+            "title": "Bjergudfordringer",
+            "description": "Tal med guiden om stigninger og nedkørsler i Atlas, der passer til din erfaring."
+          },
+          {
+            "title": "Langdistanceoplevelser",
+            "description": "Forbind forskellige regioner på en flerdages landevejsrejse."
+          }
+        ],
+        "collectionTitle": "Vejen er din at udforske.",
+        "collectionDescription": "Vælg mellem korte udflugter, bjergrunder og landevejsrejser gennem Marokko.",
+        "planning": "Fortæl om almindelige distancer, klatreerfaring og din cykel. Vi drøfter etaper, stigninger, pauser og støtte.",
+        "seoDescription": "Cykel over Atlasbjergenes pas og på Marokkos veje med private ture, lokale guider og etaper tilpasset din erfaring."
+      },
+      "luxury": {
+        "name": "Luksuscykelferier",
+        "title": "Luksuriøse cykelferier i Marokko",
+        "headline": "Ekstraordinære ture, smukke ophold.",
+        "intro": "Kombinér friheden på cyklen med tid til marokkansk gæstfrihed. Vi planlægger en privat rejse med udvalgte overnatningssteder, inspirerende ruter og sans for detaljerne.",
+        "highlights": [
+          "Udvalgte overnatningssteder",
+          "Privat ruteplanlægning",
+          "Et tempo, der passer dig",
+          "Lokal gæstfrihed"
+        ],
+        "experiences": [
+          {
+            "title": "Rejs i roligt tempo",
+            "description": "Kombinér gode dage i sadlen med tid til afslapning og oplevelser."
+          },
+          {
+            "title": "Private panoramature",
+            "description": "Oplev mindeværdige landskaber på ruter tilpasset din gruppe."
+          },
+          {
+            "title": "Smagen af Marokko",
+            "description": "Nyd lokale smage, landsbyliv og ro mellem cykeldagene."
+          }
+        ],
+        "collectionTitle": "Cykel godt, hvil behageligt.",
+        "collectionDescription": "Opdag korte og lange cykelferier med overnatning og ydelser aftalt for din gruppe.",
+        "planning": "Fortæl hvilke overnatningssteder, hvor meget cykling og hvilke ekstra ønsker du har. Vi drøfter tilgængelighed og den rette kombination.",
+        "seoDescription": "Planlæg en luksuriøs cykelferie i Marokko: private ruter, udvalgte overnatningssteder og lokal gæstfrihed i Atlasbjergene."
+      },
+      "private-groups": {
+        "name": "Private grupper",
+        "title": "Private cykelrejser for grupper i Marokko",
+        "headline": "Din gruppe, dit Marokko.",
+        "intro": "Saml venner, klub eller cykelpartnere til et skræddersyet eventyr. Vælg cykelstil, datoer og steder, I vil opdage, med hjælp fra vores lokale team.",
+        "highlights": [
+          "Private grupper og klubber",
+          "Fleksibel ruteplanlægning",
+          "Ruter til jeres gruppe",
+          "Koordineret støtte"
+        ],
+        "experiences": [
+          {
+            "title": "Venner på to hjul",
+            "description": "Del landskaber, mindeværdige ture og tid væk fra hverdagen."
+          },
+          {
+            "title": "Cykelklubber",
+            "description": "Drøft distancer, terræn og udfordringer, der passer til jeres gruppe."
+          },
+          {
+            "title": "En rejse at dele",
+            "description": "Kombinér cykling, lokal mad og nye oplevelser."
+          }
+        ],
+        "collectionTitle": "Gør rejsen til jeres egen.",
+        "collectionDescription": "Se ideer til private cykelture som udgangspunkt for en rute tilpasset gruppen.",
+        "planning": "Fortæl om gruppens størrelse, forskellige niveauer og datoer. Vi drøfter guider, cykler og støtte, som passer alle.",
+        "seoDescription": "Organisér en privat cykelrejse for venner, klubber eller grupper i Marokko med fleksible ruter, lokale guider og tilpasset støtte."
+      },
+      "family-mtb": {
+        "name": "Familiecykling",
+        "title": "Cykelferier for familier i Marokko",
+        "headline": "Del glæden ved at udforske.",
+        "intro": "Skab tid til familien og et eventyr i et tempo, der passer alle. Vores lokale team rådgiver om ruter, passende cykler og praktiske detaljer.",
+        "highlights": [
+          "Familievenlig planlægning",
+          "Passende distancer og terræn",
+          "Tid til pauser",
+          "Cykelstørrelser og støtte"
+        ],
+        "experiences": [
+          {
+            "title": "Små opdagelser",
+            "description": "En rolig introduktion til Marokkos dale og landsbyer."
+          },
+          {
+            "title": "Udforsk sammen",
+            "description": "Planlæg gode cykeldage med plads til pauser og opdagelser."
+          },
+          {
+            "title": "Mere end cykling",
+            "description": "Kombinér turene med landsbyliv, lokale smage og landskaber."
+          }
+        ],
+        "collectionTitle": "Små opdagelser, varige minder.",
+        "collectionDescription": "Udforsk rejseideer til familier og drøft alder, erfaring, cykelstørrelser og tempo.",
+        "planning": "Fortæl om alder, højde, erfaring og særlige behov. Vi afklarer passende cykler og ruter inden bekræftelsen.",
+        "seoDescription": "Oplev Marokko på cykel med familien: dale, landsbyer og ruter tilpasset alder, erfaring og tempo."
+      },
+      "from-marrakech": {
+        "name": "Fra Marrakech",
+        "title": "Cykelture fra Marrakech",
+        "headline": "Uden for byen venter et andet Marokko.",
+        "intro": "Start i eller nær Marrakech og kør mod dale, Atlasbjergenes udløbere og åbne ørkenlandskaber. Vælg en kort tur eller et længere guidet eventyr.",
+        "highlights": [
+          "Afrejse fra Marrakech",
+          "Atlas- og ørkenlandskaber",
+          "Korte og længere ture",
+          "Privat ruteplanlægning"
+        ],
+        "experiences": [
+          {
+            "title": "En dag uden for byen",
+            "description": "Opdag rolige landskaber inden for rækkevidde af Marrakech."
+          },
+          {
+            "title": "Ind i bjergene",
+            "description": "Kør til bjerglandsbyer og dramatiske Atlasdale over flere dage."
+          },
+          {
+            "title": "Længere sydpå",
+            "description": "Forbind bjerglandskaber med det sydlige Marokkos åbne vidder."
+          }
+        ],
+        "collectionTitle": "Dit eventyr begynder her.",
+        "collectionDescription": "Opdag ture med ankomst- eller startpunkt i eller nær Marrakech.",
+        "planning": "Fortæl, hvor du bor, aktuelle datoer og foretrukken cykelstil. Vi drøfter afhentning, transport og ruter, der passer tidsplanen.",
+        "seoDescription": "Tag fra Marrakech på MTB-, elcykel-, gravel- eller landevejsture mod Atlas og ørkenen, en eller flere dage."
+      },
+      "high-atlas": {
+        "name": "Høje Atlas",
+        "title": "Cykelture i Høje Atlas",
+        "headline": "En bjergverden at udforske.",
+        "intro": "Cykel under imponerende bjergtoppe, gennem afsides dale og på landsbyveje i Høje Atlas. Fra Imlil hjælper vores lokale team dig med at vælge en rute, der passer din erfaring.",
+        "highlights": [
+          "Bjergruter i Høje Atlas",
+          "Lokalkendskab fra Imlil",
+          "Forskellige cykelstilarter",
+          "Private guidede ture"
+        ],
+        "experiences": [
+          {
+            "title": "Dale og landsbyliv",
+            "description": "Opdag bjergenes rytme på smukke grusveje og landsbyveje."
+          },
+          {
+            "title": "Højfjeldseventyr",
+            "description": "Drøft udfordrende ruter, stigninger og afsides bjergterræn."
+          },
+          {
+            "title": "En længere Atlasrejse",
+            "description": "Forbind landskaber, landsbyer og gode dage i sadlen."
+          }
+        ],
+        "collectionTitle": "Find din vej ind i Atlas.",
+        "collectionDescription": "Vælg mellem guidede MTB-, e-MTB-, gravel- og landevejsture i Høje Atlas.",
+        "planning": "Fortæl om cykelstil, klatreerfaring og ønsket årstid. Vi drøfter forhold, højde, dagsetaper og støtte.",
+        "seoDescription": "Udforsk Høje Atlas på cykel fra Imlil: private MTB-, e-MTB-, gravel- og landevejsture med lokale guider."
+      }
+    },
+    "reviews": [
+      {
+        "title": "En uge, der overgik forventningerne",
+        "summary": "Chris roste planlægningen af Atlasugen fra Imlil, den opmærksomme guide, varierede stier og friske måltider undervejs."
+      },
+      {
+        "title": "Singletrack, landskab og gæstfrihed",
+        "summary": "Bengt fremhævede fleksibel planlægning, venlig guide og støtte, mindeværdige stier, bjerglandskab og lokal mad."
+      },
+      {
+        "title": "Tre dage med udsigter og landsbystier",
+        "summary": "Trail674128 beskrev en velorganiseret tredagstur med smukke landsbyer, bjergudsigter og venlig støtte fra Marrakech til afslutningen."
+      },
+      {
+        "title": "En velorganiseret uge i Atlas",
+        "summary": "Catherine roste den guidede mountainbikeuge og organiseringen fra ankomst i lufthavnen til afslutningen."
+      },
+      {
+        "title": "En mindeværdig elcykeltur i Ouirgane",
+        "summary": "Viktorija huskede udsigten i Ouirganedalen, den energiske lokale guide og historierne undervejs."
+      },
+      {
+        "title": "En varm velkomst i bjergene",
+        "summary": "Lisa satte pris på venlige lokale guider og muligheden for at lære om livet i bjerglandsbyerne, lokal mad og landbrug."
+      }
+    ],
+    "overview": {
+      "title": "Cykelture og cykelferier i Marokko",
+      "headline": "Et land skabt til cykling.",
+      "intro": "Fra singletrack i Høje Atlas til ørkenveje og veje langs Atlanterhavskysten: vælg en privat guidet cykelrejse gennem Marokkos landskaber.",
+      "paragraph1": "Mountainbike på gamle landsbystier, e-MTB til lange stigninger, gravel på afsides grusveje og landevejscykling over bjergpas: hver stil viser en ny side af Marokko.",
+      "paragraph2": "Vælg en dagstur fra Marrakech, en kort ferie eller en længere ekspedition. Vores team drøfter erfaring, datoer, terræn og behov for støtte.",
+      "seoDescription": "Sammenlign private MTB-, e-MTB-, gravel- og landevejsture i Marokko. Udforsk ni kollektioner og planlæg rejsen med lokale guider."
+    }
+  }
+}

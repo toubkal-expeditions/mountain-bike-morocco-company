@@ -1,0 +1,69 @@
+/* Shared enhancements: the footer and the two landing-page introductions.
+   Atlas landscape, category cards, tour statistics and overall layout remain intact. */
+#footer .footer.footer-premium{position:relative;background:radial-gradient(ellipse at 12% 0%,#263e30 0%,#192d23 40%,#14261e 84%);padding:43px 0 21px;border-top:1px solid #c3a26e}
+#footer .footer-premium .footer-grid{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.82fr) minmax(0,1fr) minmax(0,1.22fr);gap:clamp(19px,3vw,45px);padding:0 0 32px;border:0;border-bottom:1px solid #cbb2843b;align-items:start}
+#footer .footer-premium .footer-grid>*{min-width:0}
+#footer .footer-premium .footer-brand-col .brand{max-width:100%;display:inline-flex}
+#footer .footer-premium .brand img{width:min(228px,100%);height:auto;max-height:71px;object-fit:contain;object-position:left center}
+#footer .footer-premium .footer-brand-col h2{font-family:var(--serif);font-size:clamp(26px,2.45vw,37px);line-height:1.12;letter-spacing:-.03em;color:#fff9ec;font-weight:400;margin:16px 0 12px}
+#footer .footer-premium .footer-brand-col p{margin:0 0 20px;font-size:14px;line-height:1.7;color:#d0d9ce;max-width:310px}
+#footer .footer-premium .footer-plan-button{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:#dfb47b;border:1px solid #dfb47b;color:#1c2f23;padding:12px 15px;min-height:46px;font-size:13px;line-height:1.35;font-weight:700;border-radius:4px;max-width:100%}
+#footer .footer-premium .footer-plan-button:hover{background:#f1cea0;border-color:#f1cea0}
+#footer .footer-premium h3{font-family:var(--body);font-size:12px;line-height:1.4;letter-spacing:.115em;font-weight:700;color:#e8bf86;margin:5px 0 16px;text-transform:uppercase}
+#footer .footer-premium h3::after{content:"";display:block;width:28px;height:1px;margin-top:11px;background:#d8ac75}
+#footer .footer-premium .footer-col ul{list-style:none;padding:0;margin:0;display:grid;gap:5px}
+#footer .footer-premium .footer-col ul a{margin:0;padding:4px 0;color:#e0e6dc;font-size:14px;line-height:1.5;transition:color .18s;display:inline-block}
+#footer .footer-premium .footer-col ul a:hover{color:#f1ca92;text-decoration:underline;text-underline-offset:4px}
+#footer .footer-premium .footer-contact-details{font-style:normal;display:grid;gap:14px;margin:0;font-size:14px}
+#footer .footer-premium .footer-contact-details>a,#footer .footer-premium .footer-address{display:flex;align-items:flex-start;gap:9px;margin:0;line-height:1.45;font-size:14px;color:#e1e7de;min-width:0}
+#footer .footer-premium .footer-contact-details svg{width:18px;height:18px;margin-top:1px;flex-shrink:0;color:#e0b47b}
+#footer .footer-premium .footer-contact-details span{overflow-wrap:anywhere;min-width:0}
+#footer .footer-premium .footer-contact-details>a:hover{color:#f1c992}
+#footer .footer-premium a.footer-whatsapp-link{width:fit-content;align-items:center;gap:9px;border:1px solid #cfb38765;border-radius:4px;padding:10px 12px;background:#ffffff08;font-size:13px;max-width:100%}
+#footer .footer-premium a.footer-whatsapp-link:hover{border-color:#e8c18a;background:#ffffff13}
+#footer .footer-premium .footer-address{color:#c9d5c8;font-size:13px}
+#footer .footer-premium .footer-story-link{display:inline-flex;gap:7px;color:#e9c28b;margin:18px 0 0;padding-bottom:3px;border-bottom:1px solid #9d835e;font-size:13px;font-weight:700}
+#footer .footer-premium .copyright{font-size:12px;color:#bdccbf;margin-top:18px;line-height:1.5;padding-right:185px}
+#footer .footer-premium a:focus-visible{outline-color:#f1cca0;outline-offset:4px}
+
+/* The requested duration-led title is bold white sans-serif, never clipped. */
+#main .tour-page .expedition-title-block{width:min(1120px,100%)}
+#main .tour-page .expedition-title-block .tour-hero-title{font-family:var(--body);font-size:clamp(39px,4.95vw,74px);font-weight:700;line-height:1.06;letter-spacing:-.034em;color:#fff;max-width:1120px;text-wrap:balance;margin:0 0 14px}
+
+/* On the two catalogue landing pages, readable prose precedes the original listing. */
+#main .collection-introduction{background:#fffdf8;padding:clamp(30px,4vw,57px) 0;border-top:1px solid #d8bd8f;border-bottom:1px solid #e1d7c7}
+#main .collection-introduction-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,4vw,66px);align-items:center}
+#main .collection-introduction-copy{min-width:0}
+#main .collection-introduction-copy h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4vw,60px);line-height:1.05;letter-spacing:-.038em;color:#263e33;text-wrap:balance;margin:0 0 14px}
+#main .collection-introduction-copy h2::before{content:"";display:block;background:#b68a55;width:43px;height:2px;margin-bottom:17px}
+#main .collection-introduction-copy p{font-size:16px;line-height:1.72;color:#526156;margin:0 0 12px;max-width:740px}
+#main .collection-introduction-copy .collection-introduction-lead{font-size:clamp(17px,1.48vw,20px);line-height:1.55;color:#273c31;font-weight:600;margin-bottom:12px}
+#main .collection-introduction-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;padding-top:11px;margin-top:14px;border-top:1px solid #e1d4bf}
+#main .collection-introduction-links a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;line-height:1.45;color:#355344;padding:5px 0}
+#main .collection-introduction-links a .arrow{color:#a87642}
+#main .collection-introduction-links a:hover{color:#966237;text-decoration:underline;text-underline-offset:4px}
+#main .collection-introduction-figure{position:relative;margin:0;min-width:0;padding:0;background:#eee8db;border:1px solid #e0d6c3;border-radius:5px;overflow:hidden}
+#main .collection-introduction-figure img{display:block;width:100%;height:clamp(260px,26vw,360px);object-fit:cover;object-position:center}
+#main .collection-introduction-figure figcaption{padding:11px 14px;background:#f6f1e6;color:#586758;font-size:13px;line-height:1.45}
+@media(max-width:1100px){
+ #footer .footer-premium .footer-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px 45px}
+ #footer .footer-premium .footer-brand-col{grid-column:auto;grid-row:auto}
+}
+@media(max-width:760px){
+ #footer .footer.footer-premium{padding:30px 0 24px}
+ #footer .footer-premium .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px;padding-bottom:23px}
+ #footer .footer-premium .footer-brand-col,#footer .footer-premium .footer-contact-col{grid-column:1/-1}
+ #footer .footer-premium .footer-brand-col{padding-bottom:22px;border-bottom:1px solid #cbb28436}
+ #footer .footer-premium .footer-brand-col h2{font-size:31px;margin-top:13px}
+ #footer .footer-premium .brand img{width:195px;max-height:61px}
+ #footer .footer-premium h3{margin-bottom:10px;font-size:11px}
+ #footer .footer-premium .footer-col ul a{font-size:14px;min-height:30px;padding:4px 0}
+ #footer .footer-premium .footer-contact-col{padding-top:16px;border-top:1px solid #cbb28436}
+ #footer .footer-premium .copyright{padding-right:0;padding-bottom:46px}
+ #main .tour-page .expedition-title-block .tour-hero-title{font-size:clamp(32px,7.3vw,48px);line-height:1.09}
+ #main .collection-introduction-grid{grid-template-columns:1fr;gap:22px}
+ #main .collection-introduction-copy h2{font-size:clamp(36px,8vw,48px)}
+ #main .collection-introduction-copy p{font-size:16px}
+ #main .collection-introduction-figure img{height:clamp(210px,59vw,340px)}
+}
+@media(max-width:480px){#main .tour-page .expedition-title-block .tour-hero-title{font-size:clamp(30px,7.9vw,39px)}}

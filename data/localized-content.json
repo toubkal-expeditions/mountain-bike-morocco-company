@@ -1,0 +1,1234 @@
+{
+  "fr": {
+    "nav": {
+      "home": "Accueil",
+      "tours": "Circuits à vélo",
+      "destinations": "Destinations",
+      "guides": "Guides cyclistes",
+      "events": "Événements",
+      "about": "À propos",
+      "journal": "Journal",
+      "contact": "Préparer votre voyage",
+      "menu": "Menu",
+      "close": "Fermer",
+      "saved": "Circuits favoris",
+      "availability": "Vérifier les disponibilités",
+      "localTeam": "Parler à notre équipe locale",
+      "skip": "Aller au contenu",
+      "englishNotice": "Catalogue et articles actuellement en anglais",
+      "browse": "Découvrir",
+      "footerTitle": "Le Maroc à vélo, avec ceux qui le connaissent.",
+      "footerText": "Des voyages privés dans l’Atlas, le désert et sur la côte, organisés depuis Imlil.",
+      "rights": "Tous droits réservés.",
+      "mainNav": "Navigation principale",
+      "breadcrumb": "Fil d’Ariane",
+      "whatsapp": "WhatsApp"
+    },
+    "home": {
+      "seoTitle": "Voyages à vélo au Maroc : VTT, VTT électrique, gravel et route",
+      "seoDescription": "Découvrez le Maroc à vélo avec nos guides locaux : circuits privés dans le Haut Atlas, le désert et sur la côte, depuis Marrakech.",
+      "kicker": "Voyages à vélo privés · Maroc",
+      "title": "Le Maroc autrement, à vélo.",
+      "intro": "Des sentiers du Haut Atlas aux pistes du désert et aux routes de l’Atlantique, partez à la découverte du pays avec une équipe locale. Nous préparons votre itinéraire selon vos envies, votre rythme et votre niveau.",
+      "collectionsTitle": "Choisissez votre façon de rouler",
+      "collectionsIntro": "Quatre disciplines, des paysages extraordinaires et des itinéraires adaptés à votre groupe.",
+      "disciplines": [
+        [
+          "VTT",
+          "Sentiers naturels, villages amazighs et descentes au cœur de l’Atlas."
+        ],
+        [
+          "VTT électrique",
+          "Explorez davantage de vallées et de cols grâce à l’assistance électrique."
+        ],
+        [
+          "Gravel",
+          "Des pistes isolées, des routes tranquilles et de grands espaces."
+        ],
+        [
+          "Vélo de route",
+          "Cols de montagne, longues ascensions et routes panoramiques."
+        ]
+      ],
+      "regionsTitle": "Des montagnes à l’océan",
+      "regionsIntro": "Chaque région offre un terrain, des paysages et une manière différente de découvrir le Maroc.",
+      "regions": [
+        [
+          "Haut Atlas",
+          "Des vallées profondes, des villages traditionnels et des sentiers de montagne."
+        ],
+        [
+          "Agafay et le désert",
+          "Des pistes pierreuses, des paysages ouverts et des horizons lumineux près de Marrakech."
+        ],
+        [
+          "Côte atlantique",
+          "Des routes côtières, des paysages d’arganiers et une autre cadence de voyage."
+        ]
+      ],
+      "teamTitle": "Une aventure préparée avec vous",
+      "teamText": "Basés à Imlil, nous connaissons les vallées et les sentiers du Haut Atlas. Nous élaborons votre séjour selon vos dates, votre expérience et le type de terrain qui vous attire.",
+      "benefits": [
+        [
+          "Itinéraires personnalisés",
+          "Des sorties d’une journée aux expéditions de plusieurs jours."
+        ],
+        [
+          "Organisation locale",
+          "Discussez avec nous des guides, des transferts, des vélos et de l’hébergement."
+        ],
+        [
+          "Votre groupe, votre rythme",
+          "Des étapes pensées en fonction du niveau et des attentes de chacun."
+        ]
+      ],
+      "ctaTitle": "Votre prochain voyage commence ici.",
+      "ctaText": "Parlez-nous de votre projet : dates, nombre de cyclistes, discipline et paysages que vous rêvez de découvrir. Nous vous aiderons à choisir un itinéraire."
+    },
+    "contact": {
+      "seoTitle": "Préparer votre voyage à vélo au Maroc",
+      "seoDescription": "Contactez notre équipe locale à Imlil pour organiser un voyage privé en VTT, VTT électrique, gravel ou vélo de route au Maroc.",
+      "kicker": "Organiser votre séjour",
+      "title": "Préparons votre aventure au Maroc.",
+      "intro": "Échangez directement avec notre équipe locale. Nous vous aiderons à définir un itinéraire selon vos dates, la taille de votre groupe et vos préférences.",
+      "heading": "Parlez-nous de votre projet",
+      "explanation": "Remplissez le formulaire afin que nous puissions étudier les disponibilités et vous proposer un séjour adapté. Les champs marqués d’un astérisque sont obligatoires.",
+      "details": [
+        "Téléphone et WhatsApp",
+        "Adresse e-mail",
+        "Notre base dans le Haut Atlas"
+      ],
+      "stepsTitle": "De votre demande au départ",
+      "steps": [
+        [
+          "Partagez vos envies",
+          "Indiquez vos dates, votre niveau et les paysages qui vous attirent."
+        ],
+        [
+          "Étudions les possibilités",
+          "Nous échangeons sur les étapes, l’hébergement, la location de vélos et l’assistance."
+        ],
+        [
+          "Confirmez votre séjour",
+          "Vérifiez les disponibilités, le programme et les prestations avant de réserver."
+        ]
+      ],
+      "questionsTitle": "Questions fréquentes",
+      "questions": [
+        [
+          "Dois-je déjà avoir choisi un itinéraire ?",
+          "Non. Nous pouvons vous aider à décider en fonction de votre niveau et de la saison."
+        ],
+        [
+          "Puis-je voyager avec mon groupe ?",
+          "Oui. Nous discutons de voyages privés adaptés aux clubs, amis et familles."
+        ],
+        [
+          "Le formulaire confirme-t-il ma réservation ?",
+          "Non. Aucun paiement n’est demandé ici. Le programme et le prix doivent être confirmés avec notre équipe."
+        ]
+      ],
+      "cta": "Découvrir les circuits en anglais"
+    },
+    "form": {
+      "heading": "Parlez-nous de votre voyage",
+      "compactHeading": "Préparez votre aventure au Maroc",
+      "intro": "Indiquez vos préférences pour un itinéraire et un devis personnalisés. Les champs * sont obligatoires.",
+      "name": "Nom complet",
+      "namePlaceholder": "Votre nom complet",
+      "email": "Adresse e-mail",
+      "date": "Date de départ",
+      "group": "Taille du groupe",
+      "chooseGroup": "Choisir le nombre de cyclistes",
+      "groupLabels": [
+        "1 cycliste",
+        "2 cyclistes",
+        "3–4 cyclistes",
+        "5–8 cyclistes",
+        "9 cyclistes ou plus"
+      ],
+      "cycling": "Discipline",
+      "chooseStyle": "Choisir une discipline",
+      "cyclingLabels": [
+        "VTT",
+        "VTT électrique",
+        "Gravel",
+        "Vélo de route",
+        "Circuit mixte",
+        "À déterminer"
+      ],
+      "destination": "Destination souhaitée",
+      "destinationPlaceholder": "Ex. Haut Atlas, Agafay",
+      "tour": "Nom du circuit ou de l’événement (facultatif)",
+      "tourPlaceholder": "Votre circuit ou événement",
+      "message": "Votre message",
+      "messagePlaceholder": "Décrivez votre groupe, votre expérience, vos besoins en location de vélos et vos questions.",
+      "send": "Envoyer la demande",
+      "sending": "Envoi en cours…",
+      "success": "Merci. Votre demande a été envoyée.",
+      "successText": "Notre équipe vous répondra au sujet de votre voyage.",
+      "error": "Nous n’avons pas pu confirmer l’envoi.",
+      "errorText": "Vos informations sont conservées dans le formulaire. Réessayez ou contactez-nous directement.",
+      "privacy": "Aucun paiement n’est effectué. Vos coordonnées servent à répondre à votre demande ; la réservation n’est pas encore confirmée.",
+      "alternatives": "Vous préférez nous contacter directement ?",
+      "emailUs": "Écrivez-nous",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "es": {
+    "nav": {
+      "home": "Inicio",
+      "tours": "Rutas en bicicleta",
+      "destinations": "Destinos",
+      "guides": "Guías ciclistas",
+      "events": "Eventos",
+      "about": "Nosotros",
+      "journal": "Revista",
+      "contact": "Planifica tu viaje",
+      "menu": "Menú",
+      "close": "Cerrar",
+      "saved": "Rutas guardadas",
+      "availability": "Consultar disponibilidad",
+      "localTeam": "Habla con nuestro equipo local",
+      "skip": "Saltar al contenido",
+      "englishNotice": "Catálogo y artículos disponibles actualmente en inglés",
+      "browse": "Descubrir",
+      "footerTitle": "Marruecos en bicicleta, con quienes mejor lo conocen.",
+      "footerText": "Viajes privados por el Atlas, el desierto y la costa, organizados desde Imlil.",
+      "rights": "Todos los derechos reservados.",
+      "mainNav": "Navegación principal",
+      "breadcrumb": "Ruta de navegación",
+      "whatsapp": "WhatsApp"
+    },
+    "home": {
+      "seoTitle": "Viajes en bicicleta por Marruecos: MTB, e-MTB, gravel y carretera",
+      "seoDescription": "Descubre Marruecos sobre dos ruedas con guías locales. Rutas privadas por el Alto Atlas, el desierto y la costa desde Marrakech.",
+      "kicker": "Viajes privados en bicicleta · Marruecos",
+      "title": "Descubre otro Marruecos sobre dos ruedas.",
+      "intro": "Desde los senderos del Alto Atlas hasta las pistas del desierto y las carreteras del Atlántico, explora el país con un equipo local. Preparamos el itinerario según tus preferencias, ritmo y experiencia.",
+      "collectionsTitle": "Elige tu forma de pedalear",
+      "collectionsIntro": "Cuatro disciplinas, paisajes extraordinarios y rutas adaptadas a tu grupo.",
+      "disciplines": [
+        [
+          "Bicicleta de montaña",
+          "Senderos naturales, pueblos amaziges y descensos en el Atlas."
+        ],
+        [
+          "MTB eléctrica",
+          "Explora más valles y puertos con la ayuda del motor eléctrico."
+        ],
+        [
+          "Gravel",
+          "Pistas remotas, carreteras tranquilas y amplios horizontes."
+        ],
+        [
+          "Ciclismo de carretera",
+          "Puertos de montaña, ascensos y carreteras panorámicas."
+        ]
+      ],
+      "regionsTitle": "De las montañas al océano",
+      "regionsIntro": "Cada región ofrece un terreno distinto y una nueva forma de descubrir Marruecos.",
+      "regions": [
+        [
+          "Alto Atlas",
+          "Valles profundos, pueblos tradicionales y senderos de montaña."
+        ],
+        [
+          "Agafay y el desierto",
+          "Pistas pedregosas y paisajes abiertos en los alrededores de Marrakech."
+        ],
+        [
+          "Costa atlántica",
+          "Carreteras costeras, bosques de argán y otro ritmo de viaje."
+        ]
+      ],
+      "teamTitle": "Una aventura diseñada contigo",
+      "teamText": "Nuestro equipo, con base en Imlil, conoce los valles y senderos del Alto Atlas. Organizamos el viaje según tus fechas, experiencia y terreno preferido.",
+      "benefits": [
+        [
+          "Rutas a medida",
+          "Desde escapadas de un día hasta expediciones de varios días."
+        ],
+        [
+          "Organización local",
+          "Comenta con nosotros guías, traslados, bicicletas y alojamiento."
+        ],
+        [
+          "Tu grupo, tu ritmo",
+          "Etapas pensadas según la experiencia y los objetivos de cada participante."
+        ]
+      ],
+      "ctaTitle": "Tu próximo viaje empieza aquí.",
+      "ctaText": "Cuéntanos tus fechas, el número de ciclistas, la modalidad y los paisajes que quieres descubrir. Te ayudaremos a elegir una ruta."
+    },
+    "contact": {
+      "seoTitle": "Planifica tu viaje en bicicleta por Marruecos",
+      "seoDescription": "Contacta con nuestro equipo local de Imlil para organizar un viaje privado en MTB, e-MTB, gravel o carretera por Marruecos.",
+      "kicker": "Planificación de viajes privados",
+      "title": "Diseñemos tu aventura en Marruecos.",
+      "intro": "Habla directamente con nuestro equipo local. Te ayudaremos a definir un itinerario según tus fechas, el tamaño de tu grupo y tus preferencias.",
+      "heading": "Cuéntanos tu proyecto",
+      "explanation": "Completa el formulario para que podamos consultar las posibilidades y preparar una propuesta adaptada. Los campos con * son obligatorios.",
+      "details": [
+        "Teléfono y WhatsApp",
+        "Correo electrónico",
+        "Nuestra base en el Alto Atlas"
+      ],
+      "stepsTitle": "De la consulta al viaje",
+      "steps": [
+        [
+          "Comparte tus ideas",
+          "Indica tus fechas, experiencia y paisajes favoritos."
+        ],
+        [
+          "Valoremos las opciones",
+          "Hablaremos de etapas, alojamiento, alquiler de bicicletas y asistencia."
+        ],
+        [
+          "Confirma el viaje",
+          "Acuerda disponibilidad, itinerario y servicios antes de reservar."
+        ]
+      ],
+      "questionsTitle": "Preguntas frecuentes",
+      "questions": [
+        [
+          "¿Debo haber elegido una ruta?",
+          "No. Podemos ayudarte a elegir según tu experiencia, fechas y preferencias."
+        ],
+        [
+          "¿Puedo viajar con mi grupo?",
+          "Sí. Podemos preparar viajes privados para clubes, amigos y familias."
+        ],
+        [
+          "¿El formulario confirma mi reserva?",
+          "No. No se cobra ningún pago aquí. El itinerario y el precio deben confirmarse con el equipo."
+        ]
+      ],
+      "cta": "Explorar rutas en inglés"
+    },
+    "form": {
+      "heading": "Cuéntanos cómo quieres viajar",
+      "compactHeading": "Prepara tu aventura en Marruecos",
+      "intro": "Indica tus preferencias para un itinerario y presupuesto personalizados. Los campos * son obligatorios.",
+      "name": "Nombre completo",
+      "namePlaceholder": "Tu nombre completo",
+      "email": "Correo electrónico",
+      "date": "Fecha de salida",
+      "group": "Tamaño del grupo",
+      "chooseGroup": "Selecciona el tamaño del grupo",
+      "groupLabels": [
+        "1 ciclista",
+        "2 ciclistas",
+        "3–4 ciclistas",
+        "5–8 ciclistas",
+        "9 o más ciclistas"
+      ],
+      "cycling": "Modalidad de ciclismo",
+      "chooseStyle": "Selecciona una modalidad",
+      "cyclingLabels": [
+        "Bicicleta de montaña",
+        "MTB eléctrica",
+        "Gravel",
+        "Ciclismo de carretera",
+        "Ruta mixta",
+        "Por decidir"
+      ],
+      "destination": "Destino preferido",
+      "destinationPlaceholder": "Ej. Alto Atlas, Agafay",
+      "tour": "Nombre de la ruta o evento (opcional)",
+      "tourPlaceholder": "Tu ruta o evento",
+      "message": "Tu mensaje",
+      "messagePlaceholder": "Cuéntanos sobre tu grupo, experiencia, alquiler de bicicletas y preguntas.",
+      "send": "Enviar solicitud",
+      "sending": "Enviando solicitud…",
+      "success": "Gracias. Tu solicitud se ha enviado.",
+      "successText": "Nuestro equipo se pondrá en contacto contigo sobre tu viaje.",
+      "error": "No hemos podido confirmar el envío.",
+      "errorText": "Tus datos siguen en el formulario. Inténtalo de nuevo o contacta directamente con nosotros.",
+      "privacy": "No se realiza ningún pago. Tus datos se usan para responder a tu consulta; la reserva aún no está confirmada.",
+      "alternatives": "¿Prefieres contactarnos directamente?",
+      "emailUs": "Escríbenos",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "it": {
+    "nav": {
+      "home": "Home",
+      "tours": "Viaggi in bicicletta",
+      "destinations": "Destinazioni",
+      "guides": "Guide ciclistiche",
+      "events": "Eventi",
+      "about": "Chi siamo",
+      "journal": "Diario",
+      "contact": "Organizza il tuo viaggio",
+      "menu": "Menu",
+      "close": "Chiudi",
+      "saved": "Viaggi salvati",
+      "availability": "Verifica disponibilità",
+      "localTeam": "Parla con il nostro team locale",
+      "skip": "Vai al contenuto",
+      "englishNotice": "Catalogo e articoli attualmente disponibili in inglese",
+      "browse": "Scopri",
+      "footerTitle": "Il Marocco in bicicletta, con chi lo conosce davvero.",
+      "footerText": "Viaggi privati nell’Atlante, nel deserto e lungo la costa, organizzati da Imlil.",
+      "rights": "Tutti i diritti riservati.",
+      "mainNav": "Navigazione principale",
+      "breadcrumb": "Percorso di navigazione",
+      "whatsapp": "WhatsApp"
+    },
+    "home": {
+      "seoTitle": "Viaggi in bici in Marocco: MTB, e-MTB, gravel e strada",
+      "seoDescription": "Scopri il Marocco in bicicletta con guide locali: viaggi privati nell’Alto Atlante, nel deserto e lungo la costa, da Marrakech.",
+      "kicker": "Viaggi privati in bicicletta · Marocco",
+      "title": "Scopri un altro Marocco, pedalando.",
+      "intro": "Dai sentieri dell’Alto Atlante alle piste del deserto e alle strade dell’Atlantico, esplora il paese con un team locale. Prepariamo il percorso secondo i tuoi desideri, il tuo ritmo e la tua esperienza.",
+      "collectionsTitle": "Scegli il tuo modo di pedalare",
+      "collectionsIntro": "Quattro discipline, paesaggi straordinari e itinerari adatti al tuo gruppo.",
+      "disciplines": [
+        [
+          "Mountain bike",
+          "Sentieri naturali, villaggi amazigh e discese nel cuore dell’Atlante."
+        ],
+        [
+          "E-MTB",
+          "Esplora più valli e valichi con l’assistenza elettrica."
+        ],
+        [
+          "Gravel",
+          "Piste remote, strade tranquille e orizzonti sconfinati."
+        ],
+        [
+          "Bici da strada",
+          "Valichi di montagna, salite e strade panoramiche."
+        ]
+      ],
+      "regionsTitle": "Dalle montagne all’oceano",
+      "regionsIntro": "Ogni regione offre un terreno diverso e un nuovo modo di conoscere il Marocco.",
+      "regions": [
+        [
+          "Alto Atlante",
+          "Valli profonde, villaggi tradizionali e sentieri di montagna."
+        ],
+        [
+          "Agafay e il deserto",
+          "Piste rocciose e spazi aperti nei dintorni di Marrakech."
+        ],
+        [
+          "Costa atlantica",
+          "Strade costiere, paesaggi di argan e un diverso ritmo di viaggio."
+        ]
+      ],
+      "teamTitle": "Un’avventura costruita insieme",
+      "teamText": "Il nostro team, con base a Imlil, conosce le valli e i sentieri dell’Alto Atlante. Organizziamo il viaggio secondo le tue date, la tua esperienza e il tuo terreno preferito.",
+      "benefits": [
+        [
+          "Itinerari su misura",
+          "Dalle escursioni giornaliere alle spedizioni di più giorni."
+        ],
+        [
+          "Organizzazione locale",
+          "Parliamo insieme di guide, trasferimenti, biciclette e alloggi."
+        ],
+        [
+          "Il tuo gruppo, il tuo ritmo",
+          "Tappe pensate in base al livello e agli obiettivi di ogni partecipante."
+        ]
+      ],
+      "ctaTitle": "Il tuo prossimo viaggio inizia qui.",
+      "ctaText": "Raccontaci le date, il numero di ciclisti, la disciplina e i paesaggi che desideri scoprire. Ti aiuteremo a scegliere un percorso."
+    },
+    "contact": {
+      "seoTitle": "Organizza il tuo viaggio in bicicletta in Marocco",
+      "seoDescription": "Contatta il nostro team locale a Imlil per un viaggio privato in MTB, e-MTB, gravel o bici da strada in Marocco.",
+      "kicker": "Organizzazione di viaggi privati",
+      "title": "Prepariamo la tua avventura in Marocco.",
+      "intro": "Parla direttamente con il nostro team locale. Ti aiuteremo a definire un itinerario in base alle date, al numero di partecipanti e alle tue preferenze.",
+      "heading": "Raccontaci il tuo progetto",
+      "explanation": "Compila il modulo per permetterci di verificare le disponibilità e preparare una proposta personalizzata. I campi con * sono obbligatori.",
+      "details": [
+        "Telefono e WhatsApp",
+        "Indirizzo e-mail",
+        "La nostra base nell’Alto Atlante"
+      ],
+      "stepsTitle": "Dalla richiesta alla partenza",
+      "steps": [
+        [
+          "Condividi le tue idee",
+          "Indica date, esperienza e paesaggi che ti interessano."
+        ],
+        [
+          "Valutiamo le possibilità",
+          "Parleremo di tappe, alloggi, noleggio biciclette e assistenza."
+        ],
+        [
+          "Conferma il viaggio",
+          "Concorda disponibilità, itinerario e servizi prima della prenotazione."
+        ]
+      ],
+      "questionsTitle": "Domande frequenti",
+      "questions": [
+        [
+          "Devo aver già scelto un itinerario?",
+          "No. Possiamo aiutarti a scegliere in base alla stagione, al livello e alle preferenze."
+        ],
+        [
+          "Posso viaggiare con il mio gruppo?",
+          "Sì. Possiamo organizzare viaggi privati per club, amici e famiglie."
+        ],
+        [
+          "Il modulo conferma la prenotazione?",
+          "No. Qui non viene richiesto alcun pagamento. Programma e prezzo devono essere confermati con il team."
+        ]
+      ],
+      "cta": "Esplora i viaggi in inglese"
+    },
+    "form": {
+      "heading": "Raccontaci il tuo viaggio",
+      "compactHeading": "Prepara la tua avventura in Marocco",
+      "intro": "Indica le tue preferenze per un itinerario e un preventivo personalizzati. I campi * sono obbligatori.",
+      "name": "Nome completo",
+      "namePlaceholder": "Il tuo nome completo",
+      "email": "Indirizzo e-mail",
+      "date": "Data di partenza",
+      "group": "Numero di partecipanti",
+      "chooseGroup": "Scegli il numero di ciclisti",
+      "groupLabels": [
+        "1 ciclista",
+        "2 ciclisti",
+        "3–4 ciclisti",
+        "5–8 ciclisti",
+        "9 o più ciclisti"
+      ],
+      "cycling": "Disciplina",
+      "chooseStyle": "Scegli una disciplina",
+      "cyclingLabels": [
+        "Mountain bike",
+        "E-MTB",
+        "Gravel",
+        "Bici da strada",
+        "Percorso misto",
+        "Da decidere"
+      ],
+      "destination": "Destinazione preferita",
+      "destinationPlaceholder": "Es. Alto Atlante, Agafay",
+      "tour": "Nome del viaggio o evento (facoltativo)",
+      "tourPlaceholder": "Il tuo viaggio o evento",
+      "message": "Il tuo messaggio",
+      "messagePlaceholder": "Raccontaci del gruppo, della tua esperienza, del noleggio bici e delle tue domande.",
+      "send": "Invia la richiesta",
+      "sending": "Invio in corso…",
+      "success": "Grazie. La tua richiesta è stata inviata.",
+      "successText": "Il nostro team ti contatterà per il tuo viaggio.",
+      "error": "Non siamo riusciti a confermare l’invio.",
+      "errorText": "I tuoi dati sono ancora nel modulo. Riprova o contattaci direttamente.",
+      "privacy": "Non viene effettuato alcun pagamento. Utilizziamo i dati per rispondere alla richiesta; la prenotazione non è ancora confermata.",
+      "alternatives": "Preferisci contattarci direttamente?",
+      "emailUs": "Scrivici",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "de": {
+    "nav": {
+      "home": "Startseite",
+      "tours": "Radreisen",
+      "destinations": "Reiseziele",
+      "guides": "Radreiseführer",
+      "events": "Veranstaltungen",
+      "about": "Über uns",
+      "journal": "Journal",
+      "contact": "Reise planen",
+      "menu": "Menü",
+      "close": "Schließen",
+      "saved": "Gespeicherte Touren",
+      "availability": "Verfügbarkeit anfragen",
+      "localTeam": "Kontakt zum lokalen Team",
+      "skip": "Zum Inhalt springen",
+      "englishNotice": "Katalog und Artikel derzeit auf Englisch verfügbar",
+      "browse": "Entdecken",
+      "footerTitle": "Marokko auf zwei Rädern – mit Menschen, die das Land kennen.",
+      "footerText": "Private Radreisen durch den Atlas, die Wüste und entlang der Küste, organisiert von Imlil aus.",
+      "rights": "Alle Rechte vorbehalten.",
+      "mainNav": "Hauptnavigation",
+      "breadcrumb": "Brotkrümelnavigation",
+      "whatsapp": "WhatsApp"
+    },
+    "home": {
+      "seoTitle": "Radreisen in Marokko: MTB, E-MTB, Gravel und Rennrad",
+      "seoDescription": "Entdecken Sie Marokko mit lokalen Guides auf privaten Radreisen durch den Hohen Atlas, die Wüste und entlang der Küste ab Marrakesch.",
+      "kicker": "Private Radreisen · Marokko",
+      "title": "Marokko auf zwei Rädern neu entdecken.",
+      "intro": "Von den Trails des Hohen Atlas bis zu den Wüstenpisten und Atlantikstraßen: Erleben Sie das Land mit einem lokalen Team. Wir planen Ihre Route passend zu Ihren Wünschen, Ihrem Tempo und Ihrer Erfahrung.",
+      "collectionsTitle": "Wählen Sie Ihre Art zu radeln",
+      "collectionsIntro": "Vier Disziplinen, beeindruckende Landschaften und Routen, die zu Ihrer Gruppe passen.",
+      "disciplines": [
+        [
+          "Mountainbike",
+          "Naturtrails, Amazigh-Dörfer und Abfahrten mitten im Atlas."
+        ],
+        [
+          "E-Mountainbike",
+          "Entdecken Sie mit elektrischer Unterstützung mehr Täler und Bergpässe."
+        ],
+        [
+          "Gravelbike",
+          "Abgelegene Pisten, ruhige Straßen und weite Horizonte."
+        ],
+        [
+          "Rennrad",
+          "Bergpässe, lange Anstiege und aussichtsreiche Straßen."
+        ]
+      ],
+      "regionsTitle": "Von den Bergen bis zum Ozean",
+      "regionsIntro": "Jede Region bietet anderes Gelände und eine neue Perspektive auf Marokko.",
+      "regions": [
+        [
+          "Hoher Atlas",
+          "Tiefe Täler, traditionelle Dörfer und Bergtrails."
+        ],
+        [
+          "Agafay und die Wüste",
+          "Steinige Pisten und weite Landschaften in der Nähe von Marrakesch."
+        ],
+        [
+          "Atlantikküste",
+          "Küstenstraßen, Arganlandschaften und ein anderer Reiserhythmus."
+        ]
+      ],
+      "teamTitle": "Ein Abenteuer, gemeinsam geplant",
+      "teamText": "Unser Team in Imlil kennt die Täler und Trails des Hohen Atlas. Wir organisieren Ihre Reise nach Ihren Terminen, Ihrer Erfahrung und Ihrem bevorzugten Gelände.",
+      "benefits": [
+        [
+          "Individuelle Routen",
+          "Von Tagestouren bis zu mehrtägigen Expeditionen."
+        ],
+        [
+          "Lokale Organisation",
+          "Besprechen Sie mit uns Guides, Transfers, Fahrräder und Unterkünfte."
+        ],
+        [
+          "Ihre Gruppe, Ihr Tempo",
+          "Etappen nach Erfahrung und Wünschen aller Teilnehmenden."
+        ]
+      ],
+      "ctaTitle": "Hier beginnt Ihre nächste Reise.",
+      "ctaText": "Teilen Sie uns Ihre Reisedaten, Gruppengröße, Disziplin und Wunschlandschaften mit. Wir helfen Ihnen, eine passende Route auszuwählen."
+    },
+    "contact": {
+      "seoTitle": "Planen Sie Ihre Radreise in Marokko",
+      "seoDescription": "Kontaktieren Sie unser lokales Team in Imlil für private MTB-, E-MTB-, Gravel- und Rennradreisen in Marokko.",
+      "kicker": "Individuelle Reiseplanung",
+      "title": "Planen wir Ihr Abenteuer in Marokko.",
+      "intro": "Sprechen Sie direkt mit unserem lokalen Team. Wir helfen Ihnen, eine Route passend zu Ihren Reisedaten, Ihrer Gruppengröße und Ihren Wünschen zusammenzustellen.",
+      "heading": "Erzählen Sie uns von Ihrer Reise",
+      "explanation": "Füllen Sie das Formular aus, damit wir die Möglichkeiten prüfen und Ihnen ein individuelles Angebot machen können. Mit * gekennzeichnete Felder sind Pflichtfelder.",
+      "details": [
+        "Telefon und WhatsApp",
+        "E-Mail-Adresse",
+        "Unser Standort im Hohen Atlas"
+      ],
+      "stepsTitle": "Von der Anfrage zur Reise",
+      "steps": [
+        [
+          "Teilen Sie Ihre Wünsche mit",
+          "Nennen Sie Termine, Erfahrung und bevorzugte Landschaften."
+        ],
+        [
+          "Besprechen wir die Möglichkeiten",
+          "Wir besprechen Etappen, Unterkünfte, Fahrradverleih und Unterstützung."
+        ],
+        [
+          "Bestätigen Sie Ihre Reise",
+          "Klären Sie Verfügbarkeit, Reiseverlauf und Leistungen vor der Buchung."
+        ]
+      ],
+      "questionsTitle": "Häufige Fragen",
+      "questions": [
+        [
+          "Muss ich bereits eine Route ausgewählt haben?",
+          "Nein. Wir helfen bei der Auswahl nach Erfahrung, Jahreszeit und Wünschen."
+        ],
+        [
+          "Kann ich mit meiner eigenen Gruppe reisen?",
+          "Ja. Wir können private Reisen für Vereine, Freunde und Familien organisieren."
+        ],
+        [
+          "Bestätigt das Formular meine Buchung?",
+          "Nein. Hier erfolgt keine Zahlung. Reiseverlauf und Preis müssen mit unserem Team bestätigt werden."
+        ]
+      ],
+      "cta": "Touren auf Englisch entdecken"
+    },
+    "form": {
+      "heading": "Erzählen Sie uns von Ihrer Reise",
+      "compactHeading": "Planen Sie Ihr Marokko-Abenteuer",
+      "intro": "Nennen Sie Ihre Wünsche für eine individuelle Route und ein Angebot. Felder mit * sind Pflichtfelder.",
+      "name": "Vollständiger Name",
+      "namePlaceholder": "Ihr vollständiger Name",
+      "email": "E-Mail-Adresse",
+      "date": "Abreisedatum",
+      "group": "Gruppengröße",
+      "chooseGroup": "Gruppengröße auswählen",
+      "groupLabels": [
+        "1 Person",
+        "2 Personen",
+        "3–4 Personen",
+        "5–8 Personen",
+        "9 oder mehr Personen"
+      ],
+      "cycling": "Radsportart",
+      "chooseStyle": "Radsportart auswählen",
+      "cyclingLabels": [
+        "Mountainbike",
+        "E-Mountainbike",
+        "Gravelbike",
+        "Rennrad",
+        "Gemischte Radtour",
+        "Noch offen"
+      ],
+      "destination": "Bevorzugtes Reiseziel",
+      "destinationPlaceholder": "Z. B. Hoher Atlas, Agafay",
+      "tour": "Name der Tour oder Veranstaltung (optional)",
+      "tourPlaceholder": "Ihre Tour oder Veranstaltung",
+      "message": "Ihre Nachricht",
+      "messagePlaceholder": "Erzählen Sie uns von Ihrer Gruppe, Erfahrung, Fahrradverleih und Ihren Fragen.",
+      "send": "Anfrage senden",
+      "sending": "Anfrage wird gesendet…",
+      "success": "Vielen Dank. Ihre Anfrage wurde gesendet.",
+      "successText": "Unser Team meldet sich bezüglich Ihrer Reise.",
+      "error": "Die Übermittlung konnte nicht bestätigt werden.",
+      "errorText": "Ihre Angaben stehen weiterhin im Formular. Versuchen Sie es erneut oder kontaktieren Sie uns direkt.",
+      "privacy": "Es erfolgt keine Zahlung. Ihre Angaben dienen der Beantwortung Ihrer Anfrage; Ihre Buchung ist noch nicht bestätigt.",
+      "alternatives": "Möchten Sie uns direkt kontaktieren?",
+      "emailUs": "E-Mail schreiben",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "nl": {
+    "nav": {
+      "home": "Home",
+      "tours": "Fietstochten",
+      "destinations": "Bestemmingen",
+      "guides": "Fietsgidsen",
+      "events": "Evenementen",
+      "about": "Over ons",
+      "journal": "Journal",
+      "contact": "Plan je reis",
+      "menu": "Menu",
+      "close": "Sluiten",
+      "saved": "Opgeslagen routes",
+      "availability": "Beschikbaarheid aanvragen",
+      "localTeam": "Neem contact op met ons lokale team",
+      "skip": "Naar de inhoud",
+      "englishNotice": "Catalogus en artikelen momenteel in het Engels",
+      "browse": "Ontdek",
+      "footerTitle": "Marokko op de fiets, met mensen die het land kennen.",
+      "footerText": "Privéreizen door het Atlasgebergte, de woestijn en langs de kust, georganiseerd vanuit Imlil.",
+      "rights": "Alle rechten voorbehouden.",
+      "mainNav": "Hoofdnavigatie",
+      "breadcrumb": "Broodkruimelpad",
+      "whatsapp": "WhatsApp"
+    },
+    "home": {
+      "seoTitle": "Fietsvakanties in Marokko: MTB, e-MTB, gravel en racefiets",
+      "seoDescription": "Ontdek Marokko met lokale gidsen tijdens privéfietstochten door de Hoge Atlas, de woestijn en langs de kust vanuit Marrakesh.",
+      "kicker": "Privéfietsvakanties · Marokko",
+      "title": "Ontdek een ander Marokko op de fiets.",
+      "intro": "Van de trails in de Hoge Atlas tot de woestijnpistes en wegen langs de Atlantische Oceaan: ontdek het land met een lokaal team. We plannen je route op basis van je wensen, tempo en ervaring.",
+      "collectionsTitle": "Kies jouw manier van fietsen",
+      "collectionsIntro": "Vier disciplines, bijzondere landschappen en routes die bij je groep passen.",
+      "disciplines": [
+        [
+          "Mountainbike",
+          "Natuurlijke singletracks, Amazigh-dorpen en afdalingen in de Atlas."
+        ],
+        [
+          "Elektrische mountainbike",
+          "Verken meer valleien en bergpassen met elektrische ondersteuning."
+        ],
+        [
+          "Gravelbike",
+          "Afgelegen pistes, rustige wegen en weidse landschappen."
+        ],
+        [
+          "Racefiets",
+          "Bergpassen, lange beklimmingen en panoramische wegen."
+        ]
+      ],
+      "regionsTitle": "Van de bergen naar de oceaan",
+      "regionsIntro": "Elke regio heeft een ander terrein en een eigen manier om Marokko te ontdekken.",
+      "regions": [
+        [
+          "Hoge Atlas",
+          "Diepe valleien, traditionele dorpen en bergtrails."
+        ],
+        [
+          "Agafay en de woestijn",
+          "Steenachtige pistes en open landschappen bij Marrakesh."
+        ],
+        [
+          "Atlantische kust",
+          "Kustwegen, arganlandschappen en een ander reistempo."
+        ]
+      ],
+      "teamTitle": "Een avontuur dat we samen plannen",
+      "teamText": "Ons team in Imlil kent de valleien en trails van de Hoge Atlas. We organiseren je reis op basis van je data, ervaring en favoriete terrein.",
+      "benefits": [
+        [
+          "Persoonlijke routes",
+          "Van dagtochten tot meerdaagse expedities."
+        ],
+        [
+          "Lokale organisatie",
+          "Bespreek met ons gidsen, transfers, fietsen en verblijf."
+        ],
+        [
+          "Je groep, je tempo",
+          "Dagritten afgestemd op ieders niveau en wensen."
+        ]
+      ],
+      "ctaTitle": "Je volgende reis begint hier.",
+      "ctaText": "Vertel ons je reisdata, het aantal fietsers, je discipline en welke landschappen je wilt ontdekken. We helpen je een route te kiezen."
+    },
+    "contact": {
+      "seoTitle": "Plan je fietsvakantie in Marokko",
+      "seoDescription": "Neem contact op met ons lokale team in Imlil voor een privéreis met MTB, e-MTB, gravelbike of racefiets in Marokko.",
+      "kicker": "Persoonlijke reisplanning",
+      "title": "Laten we je Marokkaanse avontuur plannen.",
+      "intro": "Praat rechtstreeks met ons lokale team. We helpen je een route te maken op basis van je reisdata, groepsgrootte en voorkeuren.",
+      "heading": "Vertel ons over je reis",
+      "explanation": "Vul het formulier in zodat we de mogelijkheden kunnen bekijken en een voorstel op maat kunnen maken. Velden met * zijn verplicht.",
+      "details": [
+        "Telefoon en WhatsApp",
+        "E-mailadres",
+        "Onze uitvalsbasis in de Hoge Atlas"
+      ],
+      "stepsTitle": "Van aanvraag tot vertrek",
+      "steps": [
+        [
+          "Deel je ideeën",
+          "Geef je data, ervaring en favoriete landschappen door."
+        ],
+        [
+          "Bespreek de mogelijkheden",
+          "We bespreken etappes, verblijf, fietsverhuur en ondersteuning."
+        ],
+        [
+          "Bevestig je reis",
+          "Stem beschikbaarheid, route en voorzieningen af voordat je boekt."
+        ]
+      ],
+      "questionsTitle": "Veelgestelde vragen",
+      "questions": [
+        [
+          "Moet ik al een route hebben gekozen?",
+          "Nee. We helpen je kiezen op basis van ervaring, seizoen en voorkeuren."
+        ],
+        [
+          "Kan ik met mijn eigen groep reizen?",
+          "Ja. We kunnen privéreizen organiseren voor clubs, vrienden en gezinnen."
+        ],
+        [
+          "Is mijn boeking bevestigd na dit formulier?",
+          "Nee. Je betaalt hier niets. Route en prijs moeten met het team worden bevestigd."
+        ]
+      ],
+      "cta": "Bekijk de routes in het Engels"
+    },
+    "form": {
+      "heading": "Vertel ons over je reis",
+      "compactHeading": "Plan je avontuur in Marokko",
+      "intro": "Geef je voorkeuren door voor een persoonlijk reisplan en offerte. Velden met * zijn verplicht.",
+      "name": "Volledige naam",
+      "namePlaceholder": "Je volledige naam",
+      "email": "E-mailadres",
+      "date": "Vertrekdatum",
+      "group": "Groepsgrootte",
+      "chooseGroup": "Kies het aantal fietsers",
+      "groupLabels": [
+        "1 fietser",
+        "2 fietsers",
+        "3–4 fietsers",
+        "5–8 fietsers",
+        "9 of meer fietsers"
+      ],
+      "cycling": "Fietsdiscipline",
+      "chooseStyle": "Kies een discipline",
+      "cyclingLabels": [
+        "Mountainbike",
+        "Elektrische mountainbike",
+        "Gravelbike",
+        "Racefiets",
+        "Gemengde fietstocht",
+        "Nog niet gekozen"
+      ],
+      "destination": "Gewenste bestemming",
+      "destinationPlaceholder": "Bijv. Hoge Atlas, Agafay",
+      "tour": "Naam van de tocht of het evenement (optioneel)",
+      "tourPlaceholder": "Je tocht of evenement",
+      "message": "Je bericht",
+      "messagePlaceholder": "Vertel over je groep, fietservaring, fietsverhuur en vragen.",
+      "send": "Verstuur aanvraag",
+      "sending": "Aanvraag wordt verzonden…",
+      "success": "Bedankt. Je aanvraag is verzonden.",
+      "successText": "Ons team neemt contact met je op over je reis.",
+      "error": "We konden de verzending niet bevestigen.",
+      "errorText": "Je gegevens staan nog in het formulier. Probeer opnieuw of neem rechtstreeks contact op.",
+      "privacy": "Er vindt geen betaling plaats. Je gegevens worden gebruikt om je aanvraag te beantwoorden; je boeking is nog niet bevestigd.",
+      "alternatives": "Liever rechtstreeks contact?",
+      "emailUs": "Mail ons",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "no": {
+    "nav": {
+      "home": "Hjem",
+      "tours": "Sykkelturer",
+      "destinations": "Reisemål",
+      "guides": "Sykkelguider",
+      "events": "Arrangementer",
+      "about": "Om oss",
+      "journal": "Journal",
+      "contact": "Planlegg reisen",
+      "menu": "Meny",
+      "close": "Lukk",
+      "saved": "Lagrede turer",
+      "availability": "Sjekk tilgjengelighet",
+      "localTeam": "Snakk med vårt lokale team",
+      "skip": "Hopp til innholdet",
+      "englishNotice": "Turer og artikler er foreløpig tilgjengelige på engelsk",
+      "browse": "Utforsk",
+      "footerTitle": "Marokko på sykkel, med folk som kjenner landet.",
+      "footerText": "Private sykkelreiser i Atlasfjellene, ørkenen og langs kysten, organisert fra Imlil.",
+      "rights": "Alle rettigheter forbeholdt.",
+      "mainNav": "Hovednavigasjon",
+      "breadcrumb": "Brødsmulesti",
+      "whatsapp": "WhatsApp"
+    },
+    "home": {
+      "seoTitle": "Sykkelreiser i Marokko: terrengsykkel, el-MTB, gravel og landevei",
+      "seoDescription": "Opplev Marokko med lokale guider på private sykkelturer i Høye Atlas, ørkenen og langs kysten fra Marrakech.",
+      "kicker": "Private sykkelreiser · Marokko",
+      "title": "Oppdag et annet Marokko på sykkel.",
+      "intro": "Fra stiene i Høye Atlas til ørkenveiene og veiene ved Atlanterhavet: opplev landet med et lokalt team. Vi planlegger ruten etter dine ønsker, ditt tempo og din erfaring.",
+      "collectionsTitle": "Velg hvordan du vil sykle",
+      "collectionsIntro": "Fire sykkeldisipliner, fantastiske landskap og ruter tilpasset gruppen din.",
+      "disciplines": [
+        [
+          "Terrengsykkel",
+          "Naturlige stier, amazighlandsbyer og utforkjøringer i Atlasfjellene."
+        ],
+        [
+          "Elektrisk terrengsykkel",
+          "Utforsk flere daler og fjellpass med elektrisk hjelp."
+        ],
+        [
+          "Gravelsykkel",
+          "Avsidesliggende grusveier, rolige veier og åpne landskap."
+        ],
+        [
+          "Landeveissykling",
+          "Fjellpass, lange stigninger og flotte veier."
+        ]
+      ],
+      "regionsTitle": "Fra fjellene til havet",
+      "regionsIntro": "Hver region har sitt eget terreng og en ny måte å oppleve Marokko på.",
+      "regions": [
+        [
+          "Høye Atlas",
+          "Dype daler, tradisjonelle landsbyer og fjellstier."
+        ],
+        [
+          "Agafay og ørkenen",
+          "Steinete veier og åpne landskap nær Marrakech."
+        ],
+        [
+          "Atlanterhavskysten",
+          "Kystveier, arganlandskap og et roligere reisetempo."
+        ]
+      ],
+      "teamTitle": "Et eventyr vi planlegger sammen",
+      "teamText": "Teamet vårt i Imlil kjenner dalene og stiene i Høye Atlas. Vi organiserer reisen ut fra datoene, erfaringen og terrenget du foretrekker.",
+      "benefits": [
+        [
+          "Skreddersydde ruter",
+          "Fra dagsturer til flerdagers ekspedisjoner."
+        ],
+        [
+          "Lokal organisering",
+          "Snakk med oss om guider, transport, sykler og overnatting."
+        ],
+        [
+          "Din gruppe, ditt tempo",
+          "Etapper som tar hensyn til deltakernes nivå og ønsker."
+        ]
+      ],
+      "ctaTitle": "Din neste reise begynner her.",
+      "ctaText": "Fortell oss datoer, antall syklister, sykkeldisiplin og landskapene du vil oppleve. Vi hjelper deg med å velge rute."
+    },
+    "contact": {
+      "seoTitle": "Planlegg sykkelreisen din i Marokko",
+      "seoDescription": "Kontakt vårt lokale team i Imlil for en privat reise med terrengsykkel, el-MTB, gravel eller landeveissykkel i Marokko.",
+      "kicker": "Personlig reiseplanlegging",
+      "title": "La oss planlegge eventyret ditt i Marokko.",
+      "intro": "Snakk direkte med vårt lokale team. Vi hjelper deg med en rute tilpasset datoer, gruppestørrelse og ønsker.",
+      "heading": "Fortell oss om reisen din",
+      "explanation": "Fyll ut skjemaet slik at vi kan undersøke mulighetene og lage et personlig forslag. Felt merket med * er obligatoriske.",
+      "details": [
+        "Telefon og WhatsApp",
+        "E-postadresse",
+        "Vår base i Høye Atlas"
+      ],
+      "stepsTitle": "Fra forespørsel til avreise",
+      "steps": [
+        [
+          "Del ideene dine",
+          "Oppgi datoer, erfaring og landskap du liker."
+        ],
+        [
+          "Diskuter mulighetene",
+          "Vi snakker om etapper, overnatting, sykkelutleie og støtte."
+        ],
+        [
+          "Bekreft reisen",
+          "Avtal tilgjengelighet, rute og tjenester før du bestiller."
+        ]
+      ],
+      "questionsTitle": "Vanlige spørsmål",
+      "questions": [
+        [
+          "Må jeg ha valgt en rute allerede?",
+          "Nei. Vi kan hjelpe deg med å velge etter erfaring, årstid og ønsker."
+        ],
+        [
+          "Kan jeg reise med min egen gruppe?",
+          "Ja. Vi kan planlegge private reiser for klubber, venner og familier."
+        ],
+        [
+          "Bekrefter skjemaet bestillingen min?",
+          "Nei. Du betaler ikke noe her. Reiseplan og pris må bekreftes med teamet."
+        ]
+      ],
+      "cta": "Utforsk turene på engelsk"
+    },
+    "form": {
+      "heading": "Fortell oss om reisen din",
+      "compactHeading": "Planlegg ditt Marokko-eventyr",
+      "intro": "Oppgi ønskene dine for en personlig reiseplan og et tilbud. Felt merket * er obligatoriske.",
+      "name": "Fullt navn",
+      "namePlaceholder": "Ditt fulle navn",
+      "email": "E-postadresse",
+      "date": "Avreisedato",
+      "group": "Gruppestørrelse",
+      "chooseGroup": "Velg antall syklister",
+      "groupLabels": [
+        "1 syklist",
+        "2 syklister",
+        "3–4 syklister",
+        "5–8 syklister",
+        "9 eller flere syklister"
+      ],
+      "cycling": "Sykkeldisiplin",
+      "chooseStyle": "Velg sykkeldisiplin",
+      "cyclingLabels": [
+        "Terrengsykkel",
+        "Elektrisk terrengsykkel",
+        "Gravel",
+        "Landeveissykling",
+        "Blandet sykkeltur",
+        "Ikke bestemt"
+      ],
+      "destination": "Ønsket reisemål",
+      "destinationPlaceholder": "F.eks. Høye Atlas, Agafay",
+      "tour": "Navn på tur eller arrangement (valgfritt)",
+      "tourPlaceholder": "Din tur eller ditt arrangement",
+      "message": "Din melding",
+      "messagePlaceholder": "Fortell om gruppen din, sykkelerfaring, sykkelutleie og spørsmål.",
+      "send": "Send forespørsel",
+      "sending": "Sender forespørsel…",
+      "success": "Takk. Forespørselen din er sendt.",
+      "successText": "Teamet vårt kontakter deg om reisen.",
+      "error": "Vi kunne ikke bekrefte sendingen.",
+      "errorText": "Opplysningene dine står fortsatt i skjemaet. Prøv igjen eller kontakt oss direkte.",
+      "privacy": "Ingen betaling trekkes. Opplysningene brukes til å svare på forespørselen din; bestillingen er ikke bekreftet ennå.",
+      "alternatives": "Vil du heller kontakte oss direkte?",
+      "emailUs": "Send e-post",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "da": {
+    "nav": {
+      "home": "Forside",
+      "tours": "Cykelrejser",
+      "destinations": "Rejsemål",
+      "guides": "Cykelguider",
+      "events": "Arrangementer",
+      "about": "Om os",
+      "journal": "Journal",
+      "contact": "Planlæg din rejse",
+      "menu": "Menu",
+      "close": "Luk",
+      "saved": "Gemte ture",
+      "availability": "Tjek tilgængelighed",
+      "localTeam": "Tal med vores lokale team",
+      "skip": "Gå til indholdet",
+      "englishNotice": "Ture og artikler er foreløbigt tilgængelige på engelsk",
+      "browse": "Udforsk",
+      "footerTitle": "Marokko på cykel, med mennesker der kender landet.",
+      "footerText": "Private cykelrejser i Atlasbjergene, ørkenen og langs kysten, arrangeret fra Imlil.",
+      "rights": "Alle rettigheder forbeholdes.",
+      "mainNav": "Hovednavigation",
+      "breadcrumb": "Brødkrummesti",
+      "whatsapp": "WhatsApp"
+    },
+    "home": {
+      "seoTitle": "Cykelrejser i Marokko: MTB, el-MTB, gravel og landevej",
+      "seoDescription": "Oplev Marokko med lokale guider på private cykelture i Høje Atlas, ørkenen og langs kysten fra Marrakech.",
+      "kicker": "Private cykelrejser · Marokko",
+      "title": "Oplev et andet Marokko på cykel.",
+      "intro": "Fra sporene i Høje Atlas til ørkenvejene og vejene ved Atlanterhavet: oplev landet med et lokalt team. Vi planlægger din rute efter dine ønsker, dit tempo og din erfaring.",
+      "collectionsTitle": "Vælg din måde at cykle på",
+      "collectionsIntro": "Fire cykeldiscipliner, fantastiske landskaber og ruter tilpasset din gruppe.",
+      "disciplines": [
+        [
+          "Mountainbike",
+          "Naturlige spor, amazighlandsbyer og nedkørsler i Atlasbjergene."
+        ],
+        [
+          "Elektrisk mountainbike",
+          "Udforsk flere dale og bjergpas med elektrisk assistance."
+        ],
+        [
+          "Gravelcykel",
+          "Afsides grusveje, rolige veje og åbne landskaber."
+        ],
+        [
+          "Landevejscykling",
+          "Bjergpas, lange stigninger og smukke veje."
+        ]
+      ],
+      "regionsTitle": "Fra bjergene til havet",
+      "regionsIntro": "Hver region har sit eget terræn og en ny måde at opleve Marokko på.",
+      "regions": [
+        [
+          "Høje Atlas",
+          "Dybe dale, traditionelle landsbyer og bjergstier."
+        ],
+        [
+          "Agafay og ørkenen",
+          "Stenede spor og åbne landskaber nær Marrakech."
+        ],
+        [
+          "Atlanterhavskysten",
+          "Kystveje, arganlandskaber og et andet rejsetempo."
+        ]
+      ],
+      "teamTitle": "Et eventyr vi planlægger sammen",
+      "teamText": "Vores team i Imlil kender dalene og sporene i Høje Atlas. Vi organiserer rejsen efter dine datoer, din erfaring og dit foretrukne terræn.",
+      "benefits": [
+        [
+          "Skræddersyede ruter",
+          "Fra dagsture til ekspeditioner over flere dage."
+        ],
+        [
+          "Lokal organisering",
+          "Tal med os om guider, transport, cykler og overnatning."
+        ],
+        [
+          "Din gruppe, dit tempo",
+          "Etaper tilpasset deltagernes niveau og ønsker."
+        ]
+      ],
+      "ctaTitle": "Din næste rejse begynder her.",
+      "ctaText": "Fortæl os datoer, antal cyklister, disciplin og de landskaber, du vil opleve. Vi hjælper dig med at vælge en rute."
+    },
+    "contact": {
+      "seoTitle": "Planlæg din cykelrejse i Marokko",
+      "seoDescription": "Kontakt vores lokale team i Imlil om en privat rejse med mountainbike, el-MTB, gravelcykel eller landevejscykel i Marokko.",
+      "kicker": "Personlig rejseplanlægning",
+      "title": "Lad os planlægge dit eventyr i Marokko.",
+      "intro": "Tal direkte med vores lokale team. Vi hjælper dig med at finde en rute, der passer til dine datoer, gruppestørrelse og ønsker.",
+      "heading": "Fortæl os om din rejse",
+      "explanation": "Udfyld formularen, så vi kan undersøge mulighederne og udarbejde et personligt forslag. Felter med * er obligatoriske.",
+      "details": [
+        "Telefon og WhatsApp",
+        "E-mailadresse",
+        "Vores base i Høje Atlas"
+      ],
+      "stepsTitle": "Fra forespørgsel til afrejse",
+      "steps": [
+        [
+          "Del dine idéer",
+          "Angiv datoer, erfaring og de landskaber, du foretrækker."
+        ],
+        [
+          "Drøft mulighederne",
+          "Vi taler om etaper, overnatning, cykelleje og assistance."
+        ],
+        [
+          "Bekræft rejsen",
+          "Aftal tilgængelighed, rute og services, inden du bestiller."
+        ]
+      ],
+      "questionsTitle": "Ofte stillede spørgsmål",
+      "questions": [
+        [
+          "Skal jeg allerede have valgt en rute?",
+          "Nej. Vi kan hjælpe dig med at vælge ud fra erfaring, årstid og ønsker."
+        ],
+        [
+          "Kan jeg rejse med min egen gruppe?",
+          "Ja. Vi kan planlægge private rejser for klubber, venner og familier."
+        ],
+        [
+          "Bekræfter formularen min booking?",
+          "Nej. Du betaler ikke noget her. Rejseplan og pris skal bekræftes med teamet."
+        ]
+      ],
+      "cta": "Udforsk turene på engelsk"
+    },
+    "form": {
+      "heading": "Fortæl os om din rejse",
+      "compactHeading": "Planlæg dit eventyr i Marokko",
+      "intro": "Angiv dine ønsker til en personlig rejseplan og et tilbud. Felter med * er obligatoriske.",
+      "name": "Fulde navn",
+      "namePlaceholder": "Dit fulde navn",
+      "email": "E-mailadresse",
+      "date": "Afrejsedato",
+      "group": "Gruppestørrelse",
+      "chooseGroup": "Vælg antal cyklister",
+      "groupLabels": [
+        "1 cyklist",
+        "2 cyklister",
+        "3–4 cyklister",
+        "5–8 cyklister",
+        "9 eller flere cyklister"
+      ],
+      "cycling": "Cykeldisciplin",
+      "chooseStyle": "Vælg cykeldisciplin",
+      "cyclingLabels": [
+        "Mountainbike",
+        "Elektrisk mountainbike",
+        "Gravel",
+        "Landevejscykling",
+        "Blandet cykeltur",
+        "Ikke besluttet"
+      ],
+      "destination": "Ønsket rejsemål",
+      "destinationPlaceholder": "F.eks. Høje Atlas, Agafay",
+      "tour": "Navn på tur eller arrangement (valgfrit)",
+      "tourPlaceholder": "Din tur eller dit arrangement",
+      "message": "Din besked",
+      "messagePlaceholder": "Fortæl om din gruppe, cykelerfaring, cykelleje og spørgsmål.",
+      "send": "Send forespørgsel",
+      "sending": "Sender forespørgsel…",
+      "success": "Tak. Din forespørgsel er sendt.",
+      "successText": "Vores team kontakter dig om din rejse.",
+      "error": "Vi kunne ikke bekræfte afsendelsen.",
+      "errorText": "Dine oplysninger står stadig i formularen. Prøv igen eller kontakt os direkte.",
+      "privacy": "Der trækkes ingen betaling. Oplysningerne bruges til at besvare din forespørgsel; din booking er endnu ikke bekræftet.",
+      "alternatives": "Vil du hellere kontakte os direkte?",
+      "emailUs": "Send e-mail",
+      "whatsapp": "WhatsApp"
+    }
+  }
+}

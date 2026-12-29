@@ -1,0 +1,225 @@
+/* Mountain Bike Morocco — compact editorial luxury, shared across the site. */
+:root{
+ --mbm-cream:#f7f4ed;
+ --mbm-ivory:#fffdfa;
+ --mbm-deep:#1d362d;
+ --mbm-forest:#254337;
+ --mbm-gold:#c6a16d;
+ --mbm-bronze:#9a7044;
+ --mbm-divider:linear-gradient(90deg,transparent 0%,#b99b6c55 15%,#b5905b 50%,#b99b6c55 85%,transparent 100%);
+ --mbm-header-height:104px;
+ --mbm-tour-nav-height:59px;
+}
+html{scroll-padding-top:calc(var(--mbm-header-height) + 14px)}
+body{color:#24382d;line-height:1.65;font-family:var(--body);-webkit-font-smoothing:antialiased}
+main h1,main h2,main h3,footer h3{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;line-height:1.08}
+main h1{line-height:1.02}
+main p{line-height:1.68}
+main .eyebrow,main .home-kicker{letter-spacing:.14em;font-size:10px;line-height:1.45}
+main .section-head h2,main .intro-center h2{font-size:clamp(35px,4.2vw,57px);line-height:1.06}
+main .subhero .wrap h1{font-size:clamp(42px,6.1vw,86px);line-height:1.02;max-width:1000px;text-wrap:balance}
+main .subhero p{line-height:1.62}
+main .luxury h2,main .contact-layout h2,main .story-copy h2{font-size:clamp(34px,4.2vw,59px);line-height:1.07}
+main .premium-tour-card.tour-card h3,main .premium-tour-card.home-journey-card h3{font-family:var(--serif);font-size:clamp(24px,2.35vw,34px);line-height:1.08;font-weight:400;letter-spacing:-.026em}
+main .premium-card-body>p{font-size:14px;letter-spacing:0;line-height:1.62}
+main .tour-v6 .tour-main-column h2,main .tour-v7 .tour-main-column #inclusions>h2{font-family:var(--serif);font-size:clamp(32px,3.2vw,45px);font-weight:400;line-height:1.1;letter-spacing:-.035em;margin-bottom:15px}
+main .tour-v6 .tour-main-column h3{font-weight:700;letter-spacing:-.01em}
+main .tour-v7 .expedition-inclusion-panel h3{font-family:var(--serif);font-weight:400}
+main .tour-v6 .tour-main-column p{line-height:1.68}
+main .expedition-title-block h1{letter-spacing:-.038em;text-wrap:balance}
+main .expedition-title-block p{line-height:1.62}
+main .home-page .home-hero h1{line-height:.94}
+main .home-page h2{font-size:clamp(36px,4.2vw,61px);line-height:1.06;letter-spacing:-.039em}
+main .home-page .home-heading h2{font-size:clamp(36px,4.2vw,59px);line-height:1.05}
+main .home-page .category-collection-heading h2{font-size:clamp(32px,3.5vw,50px);line-height:1.08}
+/* A fine champagne-gold section rule, rather than extra empty space. */
+main > section+section,main .home-page > section+section,main .tour-page > section+section,
+main .tour-page > .ride-detail-layout+section{border-top:1px solid transparent;border-image:var(--mbm-divider) 1}
+main .section,main .listing{padding-block:40px}
+main .section-tight{padding-block:30px}
+main .subhero{padding-block:43px 40px;min-height:280px}
+main .cta-band{padding-block:45px}
+main .section-head{margin-bottom:20px}
+main .intro-center{margin-bottom:24px}
+main .home-page .home-section{padding-block:42px}
+main .home-page .home-section-head{margin-bottom:25px}
+main .home-page .home-collection{padding-block:32px 37px;border-bottom:0}
+main .home-page .home-about-copy{padding-block:38px}
+main .home-page .home-cta-content{padding-block:48px}
+main .home-page .home-feature-grid{margin-top:23px;padding-top:21px;border-image:var(--mbm-divider) 1}
+main .detail-content:not(.tour-main-column) section+section{margin-top:20px;padding-top:20px;border-top:1px solid transparent;border-image:var(--mbm-divider) 1}
+main .tour-v6 .ride-detail-layout{padding-block:24px 30px}
+main .tour-v6 .tour-main-column .tour-section{padding-bottom:19px;margin-bottom:16px;border-bottom:1px solid transparent;border-image:var(--mbm-divider) 1;scroll-margin-top:calc(var(--mbm-tour-nav-height) + 9px)}
+main .tour-v6 .tour-main-column .tour-section:last-child{border:0;padding-bottom:0;margin-bottom:0}
+main .tour-v6 .tour-section-nav{top:var(--mbm-header-height)}
+main .tour-v6 .ride-booking-aside{top:calc(var(--mbm-header-height) + var(--mbm-tour-nav-height) + 13px);max-height:calc(100dvh - var(--mbm-header-height) - var(--mbm-tour-nav-height) - 24px);scroll-margin-top:calc(var(--mbm-tour-nav-height) + 10px)}
+main .expedition-end{padding-block:37px}
+main .story-copy{padding-block:40px}
+/* Local perspective: a cinematic photo, refined ivory copy, no visual clutter. */
+main .home-page .home-intro{background:#f8f5ee}
+main .home-page .luxury-local-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(27px,4.5vw,72px);align-items:center}
+.luxury-local-visual{position:relative;min-width:0;min-height:0;isolation:isolate;border-radius:2px;overflow:hidden;background:var(--mbm-deep)}
+.luxury-local-image{height:clamp(290px,29vw,420px);width:100%;object-fit:cover;object-position:50% 52%}
+.luxury-local-caption{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:25px 18px 14px;background:linear-gradient(transparent,#132b22cc);color:#fff9ee;font-size:11px;line-height:1.4}
+.luxury-local-caption span:first-child{font-family:var(--serif);font-size:22px}
+.luxury-local-caption span:last-child{letter-spacing:.12em;font-size:9px;text-transform:uppercase}
+main .home-page .luxury-local-copy .home-kicker{margin:0 0 14px}
+main .home-page .luxury-local-copy h2{font-size:clamp(39px,4.7vw,69px);line-height:.99}
+main .home-page .luxury-local-copy .home-lead{font-family:var(--serif);font-size:clamp(24px,2.1vw,30px);line-height:1.16;color:var(--mbm-deep);margin:18px 0 11px;max-width:530px}
+main .home-page .luxury-local-copy p{font-size:15px;line-height:1.69;margin:0 0 18px;max-width:560px}
+main .home-page .luxury-local-copy .home-action{min-height:47px;padding:11px 17px;border-radius:3px}
+main .home-page .home-feature{padding-right:14px}
+main .home-page .home-feature h3{font-size:25px;line-height:1.15;margin-bottom:7px}
+main .home-page .home-feature svg{width:29px;height:29px;margin-bottom:7px}
+main .home-page .home-feature p{font-size:13px;line-height:1.55}
+/* Every destination, in small circular photographic links. */
+main .home-page .home-destinations{background:#fffdf8}
+.luxury-destination-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:18px;align-items:start}
+.luxury-destination{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;color:var(--mbm-deep);padding:3px 1px}
+.luxury-destination-photo{width:min(100%,126px);aspect-ratio:1;display:block;border:1px solid #bfa176;border-radius:50%;padding:4px;transition:transform .25s,box-shadow .25s;background:#fffdf8}
+.luxury-destination-photo img{display:block;width:100%;height:100%;aspect-ratio:1;border-radius:50%;object-fit:cover}
+main .luxury-destination h3{font-family:var(--serif);font-size:clamp(17px,1.7vw,25px);line-height:1.08;letter-spacing:-.02em}
+.luxury-destination-arrow{font-size:15px;font-weight:700;color:#a17749;line-height:1}
+.luxury-destination:hover .luxury-destination-photo,.luxury-destination:focus-visible .luxury-destination-photo{transform:translateY(-3px);box-shadow:0 5px 14px #263b3020}
+.luxury-destination:hover h3{color:#9a7044}
+/* Six actual Tripadvisor review summaries — all visible. */
+main .home-page .home-reviews{background:#203a30;color:#fffaf1}
+main .home-page .home-reviews h2,main .home-page .home-reviews h3{color:#fff9ee}
+main .home-page .home-reviews .home-kicker,main .home-page .home-reviews h2 em{color:#e2bc86}
+main .home-page .home-reviews .home-heading>p{color:#dce2d9}
+main .home-page .home-reviews .home-action{min-height:46px;padding:11px 17px;border-radius:3px}
+.luxury-review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+main .home-page .luxury-review-card{background:#29453a;border:1px solid #c8ac7940;border-radius:4px;min-width:0;min-height:0;padding:21px 23px;box-shadow:0 8px 25px #102a1d14;display:flex;flex-direction:column}
+main .luxury-review-card .review-source{color:#e6cb9e;font-size:9px;letter-spacing:.1em;margin-bottom:13px}
+.review-source-dot{width:8px;height:8px;background:#debb7d;border-radius:50%;display:inline-block;box-shadow:0 0 0 3px #e0c49d21;flex-shrink:0}
+main .home-page .luxury-review-card h3{font-size:clamp(24px,2.3vw,32px);line-height:1.08;margin:0 0 12px}
+main .home-page .luxury-review-card p{font-size:14px;line-height:1.65;color:#e0e5de;margin:0 0 18px}
+main .luxury-review-card .review-person{border-top:1px solid #c8ae7d35;width:100%;padding-top:14px;margin-top:auto}
+main .luxury-review-card .review-initial{color:#f1d5a9;background:#344e40;border:1px solid #c8ae7d80;width:38px;height:38px;font-size:15px;font-family:var(--serif)}
+main .luxury-review-card .review-person strong{color:#fff7e6;font-weight:700;font-size:13px}
+main .luxury-review-card .review-person small{font-size:11px;color:#cbd4c8}
+/* Navbar: warm ivory, forest-green utility line, editorial mega menus. */
+#header.mbm-nav-shell{position:sticky;top:0;z-index:120;background:#fffdf8;color:var(--mbm-deep);border-bottom:1px solid #c7ab7a7d;box-shadow:0 3px 15px #172d2210;overflow:visible}
+.mbm-utility{background:#20362c;color:#f5eddb}
+.mbm-utility .wrap{height:28px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:10px;letter-spacing:.10em;text-transform:uppercase}
+.mbm-utility a{display:flex;align-items:center;gap:12px;text-transform:none;letter-spacing:.025em;color:#fff6e8}
+.mbm-utility a span{color:#e2bc86}
+.mbm-utility a:hover{color:#e2bc86}
+#header .mbm-nav-inner{height:75px;display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,1.6vw,26px);position:relative}
+.mbm-logo{flex:0 0 clamp(130px,13vw,185px);display:flex;align-items:center}
+.mbm-logo img{width:100%;height:57px;object-fit:contain}
+.mbm-nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.35vw,24px);font-size:12px;font-weight:700;letter-spacing:.015em;white-space:nowrap;flex:1}
+.mbm-nav>a:not(.mbm-plan),.mbm-group>button{color:#34483d;display:flex;align-items:center;justify-content:space-between;gap:5px;border:0;background:transparent;font:inherit;padding:25px 0;position:relative;cursor:pointer}
+.mbm-nav>a:not(.mbm-plan):after,.mbm-group>button:after{content:"";position:absolute;bottom:17px;left:0;right:0;height:1px;background:#aa8050;transform:scaleX(0);transition:transform .2s}
+.mbm-nav>a:hover:after,.mbm-nav>a[aria-current="page"]:after,.mbm-group>button:hover:after,.mbm-group>button[aria-expanded="true"]:after{transform:scaleX(1)}
+.mbm-nav>a[aria-current="page"],.mbm-group>button[aria-expanded="true"]{color:#a27849}
+.mbm-group>button[aria-expanded="true"] svg{transform:rotate(180deg)}
+.mbm-nav-actions{display:flex;align-items:center;gap:13px;flex-shrink:0}
+.mbm-saved{display:grid;place-items:center;position:relative;width:30px;height:38px;color:#254337}
+.mbm-saved>span{position:absolute;right:-3px;top:1px;background:#b38a57;color:white;border-radius:15px;font-size:9px;min-width:15px;padding:1px 3px;text-align:center}
+.mbm-plan{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:#254337;color:#fffaf0;padding:11px 16px;min-height:43px;border:1px solid #254337;border-radius:3px;font-size:12px;font-weight:700;white-space:nowrap;transition:background .2s}
+.mbm-plan span{color:#e0bf87;font-size:17px;font-weight:400}
+.mbm-plan:hover{background:#36594a}
+.mbm-toggle,.mbm-mobile-plan{display:none}
+.mbm-mega[hidden]{display:none!important}
+.mbm-mega{position:absolute;left:0;right:0;top:100%;display:grid;grid-template-columns:minmax(210px,.8fr) minmax(0,2.6fr);gap:20px;padding:19px;background:#fffdf8;border:1px solid #d5c5aa;box-shadow:0 22px 40px #142b2130;max-height:calc(100dvh - var(--mbm-header-height) - 16px);overflow:auto;white-space:normal}
+.mbm-mega-intro{position:relative;isolation:isolate;overflow:hidden;min-height:210px;color:#fff9ef;background:#20362c}
+.mbm-mega-intro>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.mbm-mega-intro:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#132b22ec,#19342b55);z-index:-1}
+.mbm-mega-intro>div{position:absolute;bottom:0;left:0;right:0;padding:18px}
+.mbm-mega-intro span{color:#e3c28f;text-transform:uppercase;font-size:9px;font-weight:700;letter-spacing:.12em}
+.mbm-mega-intro strong{font-family:var(--serif);font-weight:400;font-size:33px;line-height:1.06;display:block;margin:8px 0}
+.mbm-mega-intro p{font-size:12px;color:#e3e9df;line-height:1.5}
+.mbm-mega-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 10px;align-content:start}
+.mbm-mega-grid a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 12px;min-height:73px;border-bottom:1px solid #e3d9c8;transition:background .2s}
+.mbm-mega-grid a:hover{background:#f3efe4;color:#7d5a32}
+.mbm-mega-grid a strong,.mbm-mega-grid a small{display:block}
+.mbm-mega-grid a strong{font-size:13px;line-height:1.3;font-weight:700}
+.mbm-mega-grid a small{font-size:11px;line-height:1.45;font-weight:400;color:#6b776b;margin-top:5px}
+.mbm-menu-arrow{color:#aa8050;font-size:17px;flex-shrink:0}
+.mbm-float{position:fixed;right:20px;bottom:23px;z-index:80;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.mbm-top,.mbm-wa{border:1px solid #fff8e9b0;border-radius:50px;box-shadow:0 5px 18px #172c2124;cursor:pointer}
+.mbm-top{background:#fffdf6;width:43px;height:43px;font-size:21px;color:#254337}
+.mbm-top[hidden]{display:none}
+.mbm-wa{background:#20533d;color:#fffdf6;display:flex;align-items:center;gap:9px;padding:12px 17px;font-weight:700;font-size:12px;min-height:45px}
+.mbm-wa:hover{background:#2a6a4d}
+@media(max-width:1100px){
+ :root{--mbm-header-height:94px}
+ #header .mbm-nav-inner{height:65px}
+ .mbm-nav{display:none}
+ .mbm-nav.is-open{display:flex;position:absolute;top:100%;left:0;right:0;background:#fffdf8;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:14px 18px 22px;gap:0;max-height:calc(100dvh - var(--mbm-header-height) - 10px);overflow:auto;border:1px solid #d5c5aa;box-shadow:0 15px 27px #142b2129}
+ .mbm-nav>a:not(.mbm-plan),.mbm-group>button{padding:13px 2px;width:100%;font-size:14px;border-bottom:1px solid #e6ded1}
+ .mbm-nav>a:not(.mbm-plan):after,.mbm-group>button:after{display:none}
+ .mbm-mega{position:static;display:block;border:0;box-shadow:none;padding:7px 3px;max-height:none}
+ .mbm-mega-intro{display:none}
+ .mbm-mega-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mbm-mega-grid a{min-height:57px;padding:9px}
+ .mbm-toggle{display:flex;align-items:center;gap:7px;background:transparent;border:0;padding:4px;color:#254337;font-size:12px;font-weight:700}
+ .mbm-toggle span:first-child{font-size:24px;line-height:1}
+ .mbm-logo{flex-basis:155px}
+ .mbm-logo img{height:47px}
+ .mbm-nav .mbm-mobile-plan{display:flex;margin-top:15px}
+ .mbm-desktop-plan{display:none}
+ .luxury-destination-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 16px}
+ .luxury-destination-photo{width:min(100%,113px)}
+}
+@media(max-width:850px){
+ :root{--mbm-tour-nav-height:51px}
+ main .tour-v6 .ride-booking-aside{position:static;max-height:none;scroll-margin-top:calc(var(--mbm-tour-nav-height) + 10px)}
+ main .tour-v6 .ride-detail-layout{padding-block:19px 23px}
+ main .tour-v6 .tour-main-column .tour-section{padding-bottom:17px;margin-bottom:15px}
+ main .home-page .luxury-local-grid{grid-template-columns:1fr;gap:21px}
+ main .home-page .luxury-local-image{height:clamp(220px,48vw,390px)}
+ main .home-page .home-section{padding-block:32px}
+ main .home-page .home-collection{padding-block:27px 30px}
+ main .section,main .listing{padding-block:30px}
+ main .subhero{padding-block:34px}
+ .luxury-review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ body:has(.tour-page) .mbm-float{bottom:88px}
+}
+@media(max-width:600px){
+ :root{--mbm-header-height:82px}
+ .mbm-utility .wrap{height:24px;justify-content:flex-end;font-size:9px}
+ .mbm-utility .wrap>span{display:none}
+ #header .mbm-nav-inner{height:57px}
+ .mbm-logo{flex-basis:134px}
+ .mbm-logo img{height:43px}
+ .mbm-nav-actions{gap:8px}
+ main .home-page .home-section{padding-block:29px}
+ main .home-page .home-collection{padding-block:24px 28px}
+ main .home-page .home-section-head{margin-bottom:19px}
+ main .home-page .home-heading h2{font-size:clamp(34px,8.4vw,45px)}
+ main .home-page .category-collection-heading h2{font-size:clamp(31px,7.4vw,40px)}
+ main .home-page .luxury-local-copy h2{font-size:clamp(39px,10vw,52px)}
+ main .home-page .luxury-local-copy .home-lead{font-size:25px;margin-block:13px 10px}
+ main .home-page .luxury-local-copy p{font-size:14px;margin-bottom:14px}
+ .luxury-local-caption{padding:15px 12px 10px}
+ .luxury-local-caption span:first-child{font-size:18px}
+ .luxury-local-caption span:last-child{font-size:8px;letter-spacing:.05em}
+ main .home-page .home-feature-grid{margin-top:19px;padding-top:15px}
+ main .home-page .home-feature h3{font-size:23px}
+ .luxury-destination-grid{gap:14px 8px}
+ .luxury-destination-photo{width:min(100%,82px);padding:3px}
+ main .luxury-destination h3{font-family:var(--body);font-size:11px;line-height:1.4;letter-spacing:0;font-weight:700}
+ .luxury-destination{gap:6px}
+ .luxury-destination-arrow{font-size:12px}
+ .luxury-review-grid{grid-template-columns:1fr;gap:10px}
+ main .home-page .luxury-review-card{padding:17px 18px}
+ main .home-page .luxury-review-card h3{font-size:27px}
+ main .home-page .luxury-review-card p{margin-bottom:14px;font-size:14px}
+ main .home-page .home-about-copy{padding-block:28px}
+ main .home-page .home-cta-content{padding-block:37px}
+ main .section,main .listing{padding-block:26px}
+ main .section-tight{padding-block:22px}
+ main .subhero{padding-block:30px;min-height:246px}
+ main .cta-band{padding-block:32px}
+ .mbm-mega-grid{grid-template-columns:1fr}
+ .mbm-mega-grid a{min-height:0;padding:10px}
+ .mbm-float{right:12px;bottom:13px}
+ .mbm-wa{font-size:11px;padding:9px 12px;min-height:40px;gap:6px}
+ .mbm-wa svg{width:18px;height:18px}
+ .mbm-top{width:38px;height:38px;font-size:19px}
+ body:has(.tour-page) .mbm-float{bottom:86px}
+}
+@media(max-width:350px){.luxury-destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.mbm-logo{flex-basis:118px}.mbm-utility a{gap:7px}}
+@media(prefers-reduced-motion:reduce){.luxury-destination-photo,.mbm-nav a,.mbm-group>button{transition:none}}

@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { SavedProvider } from "@/components/saved-provider";
+import { destinations } from "@/data/catalog";
+import { siteUrl } from "@/lib/seo";
+import "@/app/globals.css";
+import "@/app/premium-tours.css";
+import "@/app/refinement.css";
+import "@/app/expedition.css";
+import "@/app/luxury-design.css";
+import "@/app/editorial-enhancement.css";
+import "@/app/hero-refinement.css";
+import "@/app/bike-identity.css";
+import "@/app/atlas-landscape.css";
+import "@/app/collection-premium.css";
+import "@/app/planning-seo.css";
+import "@/app/language-editions.css";
+
+export const metadata:Metadata={
+  metadataBase:new URL(siteUrl),
+  title:{default:"Mountain Bike Morocco | Private Cycling Adventures",template:"%s | Mountain Bike Morocco"},
+  description:"Discover Morocco by mountain bike, E-MTB, road and gravel. Private guided cycling journeys in the Atlas Mountains, desert and Atlantic coast.",
+  applicationName:"Mountain Bike Morocco",
+  icons:{icon:"/favicon.ico"},
+};
+export default function RootLayout({children}:{children:ReactNode}){
+  return <html lang="en"><body><SavedProvider><a className="skip" href="#main">Skip to content</a><Header destinations={destinations.map(({id,name})=>({id,name}))}/><main id="main" tabIndex={-1}>{children}</main><Footer/></SavedProvider></body></html>
+}
