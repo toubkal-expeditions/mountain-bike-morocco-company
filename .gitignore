@@ -18,3 +18,10 @@ node_modules/
 .next/
 .mbm-i18n-cache/
 .DS_Store
+
+.env*
+!.env.example
+node_modules/
+.next/
+.mbm-i18n-cache/
+.DS_Store
