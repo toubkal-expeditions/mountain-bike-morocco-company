@@ -1,5 +1,24 @@
-/* Deter long-press image saving and image dragging where the browser supports it.
-   Do not disable selection, zoom, scrolling, pointer events, or keyboard shortcuts. */
+/* MBM protection v2: editorial content is visibly unselectable from first paint.
+   Do not interfere with text entry, contacts, map tools or intentional downloads. */
+main#main, main#main * {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  -webkit-touch-callout: none;
+}
+main#main :is(form, input, textarea, select, [contenteditable]:not([contenteditable="false"]),
+  [role="textbox"], [role="combobox"], [role="searchbox"], [role="spinbutton"],
+  nav, address, .contact-channel, .localized-contact-details, a[href^="mailto:"],
+  a[href^="tel:"], a[href*="wa.me/"], a[href*="api.whatsapp.com/"], a[download],
+  .route-figure, .osm-canvas, .osm-tiles, [data-allow-copy]),
+main#main :is(form, input, textarea, select, [contenteditable]:not([contenteditable="false"]),
+  [role="textbox"], [role="combobox"], [role="searchbox"], [role="spinbutton"],
+  nav, address, .contact-channel, .localized-contact-details, a[href^="mailto:"],
+  a[href^="tel:"], a[href*="wa.me/"], a[href*="api.whatsapp.com/"], a[download],
+  .route-figure, .osm-canvas, .osm-tiles, [data-allow-copy]) * {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+  -webkit-touch-callout: default;
+}
 main#main img:not(.route-figure img, .osm-canvas img, .osm-tile, form img, nav img, [data-allow-copy], [data-allow-copy] img) {
   -webkit-touch-callout: none;
   -webkit-user-drag: none;
