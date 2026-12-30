@@ -1,4 +1,5 @@
-export const locales=[
+import apiLocalizedPaths from "./api-localized-paths.json";
+const allLocales=[
  {id:"en",flag:"🇬🇧",code:"EN",name:"English",lang:"en",og:"en_US"},
  {id:"fr",flag:"🇫🇷",code:"FR",name:"Français",lang:"fr",og:"fr_FR"},
  {id:"es",flag:"🇪🇸",code:"ES",name:"Español",lang:"es",og:"es_ES"},
@@ -8,6 +9,7 @@ export const locales=[
  {id:"no",flag:"🇳🇴",code:"NO",name:"Norsk",lang:"nb",og:"nb_NO"},
  {id:"da",flag:"🇩🇰",code:"DA",name:"Dansk",lang:"da",og:"da_DK"}
 ] as const;
+export const locales: ReadonlyArray<(typeof allLocales)[number]> = allLocales.filter(l=>l.id!=="no"&&l.id!=="da"&&l.id!=="nl");
 export type Locale=typeof locales[number]["id"];
 export type TranslatedLocale=Exclude<Locale,"en">;
 export const translatedLocales=locales.filter(l=>l.id!=="en");
@@ -18,7 +20,7 @@ export function tourIdForPath(path:string){return translatedTourIds.find(id=>pat
 export const destinationIds=["atlas-mountains","imlil-toubkal","toubkal","anti-atlas","marrakech","agafay-desert","sahara-desert","atlantic-coast"] as const;
 export function destinationIdForPath(path:string){return destinationIds.find(id=>path==="/destinations/"+id)}
 export const translatedGuidePaths=["/destinations/imlil"] as const;
-export const translatedPaths=["/","/contact","/cycling-trips","/destinations",...translatedGuidePaths,...destinationIds.map(id=>`/destinations/${id}` as const),...categoryIds.map(id=>`/cycling-trips/${id}` as const),...translatedTourIds.map(id=>`/cycling-trips/trip/${id}` as const)] as const;
+export const translatedPaths=[...new Set([...apiLocalizedPaths,"/","/contact","/cycling-trips","/destinations",...translatedGuidePaths,...destinationIds.map(id=>`/destinations/${id}` as const),...categoryIds.map(id=>`/cycling-trips/${id}` as const),...translatedTourIds.map(id=>`/cycling-trips/trip/${id}` as const)])];
 export function categoryIdForPath(path:string){return categoryIds.find(id=>path==="/cycling-trips/"+id)}
 export type TranslatedPath=typeof translatedPaths[number];
 export function isTranslatedPath(path:string):path is TranslatedPath{return (translatedPaths as readonly string[]).includes(path)}

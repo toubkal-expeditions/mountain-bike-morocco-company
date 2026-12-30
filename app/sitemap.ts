@@ -10,6 +10,6 @@ export default function sitemap():MetadataRoute.Sitemap{
   const english=[...paths].sort((a,b)=>a==="/"?-1:b==="/"?1:a.localeCompare(b,"en")).map(path=>{
    const languages=languageAlternates(path,siteUrl);return {url:siteUrl+path,...(languages?{alternates:{languages}}:{})};
   });
-  const international=translatedLocales.flatMap(locale=>translatedPaths.map(path=>({url:siteUrl+localePath(locale.id,path),alternates:{languages:languageAlternates(path,siteUrl)!}})));
+  const international=translatedLocales.flatMap(locale=>translatedPaths.filter(path=>path!=="/saved").map(path=>({url:siteUrl+localePath(locale.id,path),alternates:{languages:languageAlternates(path,siteUrl)!}})));
   return [...english,...international];
 }

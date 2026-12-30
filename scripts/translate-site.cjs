@@ -2,7 +2,7 @@
 "use strict";
 /*
  * Mountain Bike Morocco — offline-generated native language editions.
- * Only public English website content is sent to OpenAI. No runtime API calls.
+ * Public source strings are translated locally; no runtime translation API calls.
  * Source pages, public catalogues, booking route and environment files are not rewritten.
  */
 const fs=require("node:fs"), path=require("node:path"), crypto=require("node:crypto"), cp=require("node:child_process"), readline=require("node:readline/promises");
@@ -19,7 +19,7 @@ const config={
  timeoutMs:120000,
  budget:Number(option("--budget",0)),
 };
-const langs={fr:["French","fr","fr_FR"],es:["Spanish","es","es_ES"],it:["Italian","it","it_IT"],de:["German","de","de_DE"],nl:["Dutch","nl","nl_NL"],no:["Norwegian Bokmål","nb","nb_NO"],da:["Danish","da","da_DK"]};
+const langs={fr:["French","fr","fr_FR"],es:["Spanish","es","es_ES"],it:["Italian","it","it_IT"],de:["German","de","de_DE"]};
 const resolve=(p)=>path.join(root,p);
 const read=p=>fs.readFileSync(resolve(p),"utf8");
 const json=p=>JSON.parse(read(p));
@@ -299,7 +299,7 @@ function reportPlan(dicts){
  console.log("\nTranslation plan:");
  console.log("  English canonical pages: "+paths.length+" (+ saved journeys)");
  console.log("  Languages: "+Object.values(langs).map(l=>l[0]).join(", "));
- console.log("  New canonical localized URLs: "+paths.length*7);
+ console.log("  New canonical localized URLs: "+paths.length*Object.keys(langs).length);
  console.log("  Distinct public source strings: "+total.length.toLocaleString("en-US"));
  console.log("  Uncached translations: "+missing.toLocaleString("en-US")+", about "+operations+" API calls");
  console.log("  Approximate standard API cost remaining: $"+estimate.toFixed(2)+" (actual tokens/rates may vary; estimate only)");
@@ -528,7 +528,17 @@ function managedFiles(){
  if(old.includes('import apiLocalizedPaths from "./api-localized-paths.json";')){
   if(!old.includes("...apiLocalizedPaths"))fail("Previously generated locale manifest has been edited. No changes applied.");
  }else if(!old.includes("export const translatedPaths=["))fail("Locale route manifest changed. Request a merged update.");
- const updated=old.includes('import apiLocalizedPaths from "./api-localized-paths.json";')?old:'import apiLocalizedPaths from "./api-localized-paths.json";\n'+old.replace('export const translatedPaths=[','export const translatedPaths=[...new Set([...apiLocalizedPaths,').replace('...translatedTourIds.map(id=>`/cycling-trips/trip/${id}` as const)] as const;','...translatedTourIds.map(id=>`/cycling-trips/trip/${id}` as const)])];');
+ let updated=old.includes('import apiLocalizedPaths from "./api-localized-paths.json";')?old:'import apiLocalizedPaths from "./api-localized-paths.json";\n'+old.replace('export const translatedPaths=[','export const translatedPaths=[...new Set([...apiLocalizedPaths,').replace('...translatedTourIds.map(id=>`/cycling-trips/trip/${id}` as const)] as const;','...translatedTourIds.map(id=>`/cycling-trips/trip/${id}` as const)])];');
+ // Retain the previous locale union for existing manual content types, but expose
+ // only enabled languages to navigation, links, metadata and sitemap.
+ const activeMarker="const allLocales=[";
+ if(!updated.includes(activeMarker)){
+  const declaration="export const locales=[",tail='] as const;\nexport type Locale=typeof locales[number]["id"];';
+  if(updated.split(declaration).length!==2||updated.split(tail).length!==2)fail("Language list changed. Request a merged update; your translations are safe.");
+  updated=updated.replace(declaration,activeMarker).replace(tail,'] as const;\nexport const locales: ReadonlyArray<(typeof allLocales)[number]> = allLocales.filter(l=>l.id!=="no"&&l.id!=="da"&&l.id!=="nl");\nexport type Locale=typeof locales[number]["id"];');
+ }else if(updated.includes('allLocales.filter(l=>l.id!=="no"&&l.id!=="da")')){
+  updated=updated.replace('allLocales.filter(l=>l.id!=="no"&&l.id!=="da")','allLocales.filter(l=>l.id!=="no"&&l.id!=="da"&&l.id!=="nl")');
+ }else if(!updated.includes('allLocales.filter(l=>l.id!=="no"&&l.id!=="da"&&l.id!=="nl")'))fail("Enabled locale list was changed. Request a merged update.");
  if(!updated.includes("...apiLocalizedPaths")||!updated.includes("new Set("))fail("Could not merge translation path manifest.");
  if(ts.createSourceFile(localesPath,updated,ts.ScriptTarget.Latest,true).parseDiagnostics.length)fail("Local route manifest cannot be merged safely. No API calls were made.");
  files.push([localesPath,updated],["data/api-localized-paths.json",JSON.stringify(routePaths,null,2)+"\n"]);
@@ -542,6 +552,20 @@ function managedFiles(){
   if(!lay.includes("LocalizedRootLayout")&&!lay.includes("// MBM generated API edition"))fail("Custom layout file detected: "+pathLayout);
   files.push([pathPage,'// MBM generated API edition\nimport {page,pageMetadata,staticParams} from "@/generated-i18n/'+l+'/site";\nexport const dynamicParams=false;\nexport const generateStaticParams=staticParams;\nexport const generateMetadata=pageMetadata;\nexport default page;\n'],[pathLayout,'// MBM generated API edition\nexport {Layout as default,metadata} from "@/generated-i18n/'+l+'/site";\n']);
  }
+ for(const l of ["no","da","nl"]){
+  const rootDir="app/(international)/"+l,expected=[rootDir+"/[[...segments]]/page.tsx",rootDir+"/layout.tsx"];
+  if(exists(rootDir)){
+   if(fs.lstatSync(resolve(rootDir)).isSymbolicLink())fail("Refusing to remove symbolic link: "+rootDir);
+   const unexpected=walk(rootDir).filter(p=>!expected.includes(p));
+   if(unexpected.length)fail("Custom Dutch/Norwegian/Danish route files found: "+unexpected.join(", ")+". Request a merged update.");
+  }
+  for(const p of expected){
+   if(!exists(p))continue;
+   const contents=read(p),marker=p.endsWith("/layout.tsx")?"LocalizedRootLayout":"LocalizedPage";
+   if(!contents.includes(marker)&&!contents.includes("// MBM generated API edition"))fail("Custom route file detected: "+p+". Request a merged update.");
+   files.push([p,null]);
+  }
+ }
  for(const [p] of files)if(exists(p)&&fs.lstatSync(resolve(p)).isSymbolicLink())fail("Refusing to modify symbolic link: "+p);
  return files;
 }
@@ -549,6 +573,7 @@ function auditBuild(){
  const xml=read(".next/server/app/sitemap.xml.body"),locations=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1].replace(/&amp;/g,"&")).pathname.replace(/\/$/,"")||"/");
  const expected=new Set([...paths,...Object.keys(langs).flatMap(l=>paths.map(p=>"/"+l+(p==="/"?"":p)))]);
  const actual=new Set(locations);
+ if(/hreflang="(?:no|nb|da|nl)"/i.test(xml))fail("Removed language still appears in sitemap alternates.");
  if(actual.size!==expected.size||locations.length!==expected.size||[...expected].some(p=>!actual.has(p)))fail("Sitemap verification failed: expected "+expected.size+" canonical URLs.");
  let verified=0;
  for(const l of Object.keys(langs))for(const p of paths){
@@ -559,7 +584,8 @@ function auditBuild(){
   if(!html.includes('<html lang="'+langs[l][1]+'"')||!/<title>[^<]+<\/title>/.test(html)||!html.includes('name="description"')||!html.includes('rel="canonical"'))fail("Missing locale metadata: "+l+p);
   const canonical=html.match(/<link[^>]*rel="canonical"[^>]*href="([^"]+)"/)?.[1];
   if(!canonical||new URL(canonical).pathname.replace(/\/$/,"")!=="/"+l+(p==="/"?"":p))fail("Incorrect page canonical: "+l+p);
-  for(const code of ["en","fr","es","it","de","nl","nb","da","x-default"])if(!html.toLowerCase().includes('hreflang="'+code+'"'))fail("Missing language alternate: "+l+p+" "+code);
+  for(const code of ["en",...Object.values(langs).map(l=>l[1]),"x-default"])if(!html.toLowerCase().includes('hreflang="'+code+'"'))fail("Missing language alternate: "+l+p+" "+code);
+  if(/hreflang="(?:no|nb|da|nl)"/i.test(html))fail("Removed language still appears in metadata: "+l+p);
   verified++;
  }
  console.log("✓ Sitemap and metadata verified: "+actual.size+" canonical URLs; "+verified+" localized pre-rendered pages (contact pages rendered on demand).");
@@ -571,7 +597,7 @@ function stageAndActivate(dicts){
  if(exists(stage))fail("Staging directory already exists: "+stage);
  const oldDir="generated-i18n";
  if(exists(oldDir)&&!exists(oldDir+"/.mbm-owner"))fail("generated-i18n is not a managed directory. No files changed.");
- console.log("\nCreating seven full Next.js editions from original English pages and components…");
+ console.log("\nCreating four full Next.js editions from original English pages and components…");
  try{
   write(stage+"/.mbm-owner","Mountain Bike Morocco API localization\n");
   for(const locale of Object.keys(langs)){
@@ -589,10 +615,10 @@ function stageAndActivate(dicts){
  try{
   if(exists(oldDir)){fs.renameSync(resolve(oldDir),resolve(backup+"/previous-generated-i18n"));movedOld=true}
   fs.renameSync(resolve(stage),resolve(oldDir));activated=true;
-  for(const [p,s] of changes)write(p,s);
+  for(const [p,s] of changes){if(s===null)fs.rmSync(resolve(p),{force:true});else write(p,s)}
   if(!mock||cli.has("--check"))runNpm(["run","typecheck"],"Checking all generated Next.js and TypeScript routes");
   if(!mock||cli.has("--build")){runNpm(["run","build"],"Building the complete multilingual website");auditBuild()}
-  console.log("\n✓ Generated all "+(paths.length*7)+" localized canonical pages plus saved journeys in seven languages.");
+  console.log("\n✓ Generated all "+(paths.length*Object.keys(langs).length)+" localized canonical pages plus saved journeys in four languages.");
   console.log("✓ Original English pages, assets, original data, route metrics, booking API and environment file unchanged.");
   console.log("✓ Backup: "+backup);
   console.log("Review translated content and run npm run dev to preview. No API is called by your published website.");
@@ -757,6 +783,7 @@ async function importLocalBatch(key,state,job,record,dicts){
   else if(resp?.status_code===200)billed+=row.worst;
   // A complete response with no usage charges a conservative estimate; failed
   // rows normally are not billed, except where the API reports actual usage.
+  if(!dicts[row.locale])continue; // Removed locales are not imported or published.
   if(!result){missingResponses++;continue}
   if(resp?.status_code!==200||!body||body.status!=="completed"){badRequests++;if(errorNotes.size<5)errorNotes.add(batchSafe(result.error?.code||body?.error?.code||body?.incomplete_details?.reason||("HTTP "+(resp?.status_code||"unknown")),key));continue}
   let parsed;
@@ -779,7 +806,7 @@ async function importLocalBatch(key,state,job,record,dicts){
  }
  // Cache may have been saved in a previous interrupted import. Calculate
  // actual coverage after import, not merely the number of new writes today.
- const unresolved=manifest.reduce((n,r)=>n+r.keys.filter(k=>inventory.has(k)&&!dicts[r.locale].has(k)).length,0);
+ const unresolved=manifest.reduce((n,r)=>n+(dicts[r.locale]?r.keys.filter(k=>inventory.has(k)&&!dicts[r.locale].has(k)).length:0),0);
  const remaining=batchMissing(dicts);
  state.spent+=billed;state.history.push({localId:job.localId,batchId:job.batchId,status:record.status,estimatedBilled:billed,unresolved,completedAt:new Date().toISOString()});
  state.active=null;
@@ -838,9 +865,7 @@ const localModels={
  es:{repo:"Xenova/opus-mt-en-es"},
  it:{repo:"Xenova/opus-mt-en-it"},
  de:{repo:"Xenova/opus-mt-en-de"},
- nl:{repo:"Xenova/opus-mt-en-nl"},
- no:{repo:"Xenova/opus-mt-en-mul",prefix:">>nob<< "},
- da:{repo:"Xenova/opus-mt-en-da"}
+
 };
 function localSpec(locale,mode=option("--local-model","opus")){
  if(mode!=="m2m100")return localModels[locale];
@@ -849,7 +874,7 @@ function localSpec(locale,mode=option("--local-model","opus")){
 function localMissing(dicts){return Object.keys(langs).reduce((n,l)=>n+[...inventory.keys()].filter(k=>!dicts[l].has(k)).length,0)}
 function offlinePlan(dicts){
  console.log("\nFree local translation plan:");
- console.log("  English pages: "+paths.length+" · new localized pages: "+paths.length*7);
+ console.log("  English pages: "+paths.length+" · new localized pages: "+paths.length*Object.keys(langs).length);
  console.log("  Languages: "+Object.values(langs).map(l=>l[0]).join(", "));
  console.log("  Distinct public source strings: "+inventory.size.toLocaleString("en-US"));
  for(const l of Object.keys(langs)){
@@ -1124,7 +1149,7 @@ async function translateOffline(dicts){
  await pass(mode);
  if(mode==="opus"&&localMissing(dicts)){
   console.log("\nTrying a second free local model (M2M100) on only the unresolved strings. No previously saved translations are overwritten.");
-  console.log("This may require downloading additional model weights. Norwegian fallback uses generic Norwegian and needs Bokmål review.");
+  console.log("This may require downloading additional model weights.");
   await pass("m2m100");
  }
  const missing=localMissing(dicts);
@@ -1133,7 +1158,7 @@ async function translateOffline(dicts){
   console.log("Unresolved entries: "+offlineReviewPath+". Run the same command to retry; optional alternate model: --offline --local-model=m2m100.");
   fail("Not activating incomplete editions; your existing website remains unchanged.");
  }
- console.log("\n✓ Complete dictionary coverage in all seven languages. No paid translation API was called.");
+ console.log("\n✓ Complete dictionary coverage in all four languages. No paid translation API was called.");
  console.log("Machine translations are drafts: review tour descriptions, facts and SEO wording before publishing. Phrasing review: "+offlineReviewPath);
  return true;
 }

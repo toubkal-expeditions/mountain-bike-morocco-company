@@ -1,4 +1,5 @@
 "use client";
+import { CyclingMenuIcon } from "@/components/localized-cycling-menu-icon";
 import Link from "next/link";
 import {useEffect,useRef,useState} from "react";
 import {usePathname} from "next/navigation";
@@ -64,13 +65,14 @@ export function Header({destinations}:{destinations:Pick<Destination,"id"|"name"
     <Link className="mbm-logo" href="/" aria-label="Mountain Bike Morocco home" onClick={close}><Photo src={pic("mountain-bike-morocco-logo")} alt="Mountain Bike Morocco" priority sizes="200px"/></Link>
     <nav id="mbm-nav" className={mobile?"mbm-nav is-open":"mbm-nav"} aria-label="Main navigation">
      <Link href="/" aria-current={pathname==="/"?"page":undefined} onClick={close}>Home</Link>
-     {groups.map((g,i)=><div className="mbm-group" key={g.name}>
+     {groups.filter(g => g.name !== "MTB Guides").map((g, i) => <div className="mbm-group" key={g.name}>
       <button type="button" aria-expanded={open===g.name} aria-controls={"mbm-mega-"+i} onClick={()=>setOpen(v=>v===g.name?null:g.name)}>{g.name}<Chevron/></button>
-      <div id={"mbm-mega-"+i} className="mbm-mega" hidden={open!==g.name}>
+      <div id={"mbm-mega-"+i} className="mbm-mega" data-mbm-menu={g.name === "Destinations" ? "destinations" : undefined} hidden={open!==g.name}>
        <div className="mbm-mega-intro"><Photo src={g.image} alt="" sizes="300px"/><div><span>Mountain Bike Morocco</span><strong>{g.name}</strong><p>{g.intro}</p></div></div>
-       <div className="mbm-mega-grid">{g.items.map(item=><Link key={item.href} href={item.href} onClick={close}><span><strong>{item.name}</strong><small>{item.desc}</small></span><span className="mbm-menu-arrow" aria-hidden="true">↗</span></Link>)}</div>
+       <div className="mbm-mega-grid">{g.items.map(item=><Link key={item.href} href={item.href} onClick={close}><CyclingMenuIcon path={item.href}/><span><strong>{item.name}</strong><small>{item.desc}</small></span><span className="mbm-menu-arrow" aria-hidden="true">↗</span></Link>)}</div>
       </div>
      </div>)}
+     <Link href="/guides" aria-current={pathname === "/guides" ? "page" : undefined} onClick={close}>MTB Guides</Link>
      <Link href="/events" aria-current={pathname==="/events"?"page":undefined} onClick={close}>Events</Link><Link href="/about" aria-current={pathname==="/about"?"page":undefined} onClick={close}>About</Link><Link href="/journal" aria-current={pathname==="/journal"?"page":undefined} onClick={close}>Journal</Link>
      <Link className="mbm-plan mbm-mobile-plan" href="/contact" onClick={close}>Plan your trip <span aria-hidden="true">↗</span></Link>
     </nav>

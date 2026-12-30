@@ -1,3 +1,4 @@
+import { FooterAssociations } from "@/components/localized-associations";
 import type {Metadata} from "next";
 import type {ReactNode} from "react";
 import Link from "next/link";
@@ -41,7 +42,7 @@ function LocalizedFooter({locale}:{locale:TranslatedLocale}){
 }
 export function LocalizedRootLayout({locale,children}:{locale:TranslatedLocale;children:ReactNode}){
  const info=locales.find(l=>l.id===locale)!,{nav}=localeCopy(locale);
- return <html lang={info.lang}><body><SavedProvider><a className="skip" href="#main">{nav.skip}</a><LocalizedHeader locale={locale} copy={nav}/><main id="main" tabIndex={-1}>{children}</main><LocalizedFooter locale={locale}/></SavedProvider></body></html>;
+ return <html lang={info.lang}><body><SavedProvider><a className="skip" href="#main">{nav.skip}</a><LocalizedHeader locale={locale} copy={nav}/><main id="main" tabIndex={-1}>{children}</main><FooterAssociations/><LocalizedFooter locale={locale}/></SavedProvider></body></html>;
 }
 export type LocalizedParams={params:Promise<{segments?:string[]}>};
 export function localizedStaticParams(){return translatedPaths.map(path=>({segments:path.split("/").filter(Boolean)}))}

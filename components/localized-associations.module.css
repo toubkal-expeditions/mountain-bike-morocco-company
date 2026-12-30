@@ -1,0 +1,125 @@
+/* Mountain Bike Morocco — premium association band with original website brand colours. */
+.band {
+  color: #263a31;
+  background: #f6f3ea;
+  border-top: 1px solid #d4c8b2;
+  padding: clamp(34px, 4vw, 58px) 0 clamp(30px, 3.5vw, 48px);
+}
+.inner {
+  width: min(var(--max, 1320px), calc(100% - 104px));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: clamp(215px, 19.5vw, 275px) minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(30px, 4vw, 58px);
+}
+.headingRow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  gap: 13px;
+  padding: 8px 30px 8px 0;
+  border-right: 1px solid #d8cdb8;
+}
+.headingRow::before {
+  content: "";
+  width: 38px;
+  height: 2px;
+  background: #aa8050;
+}
+.band .heading {
+  font: 400 clamp(31px, 2.9vw, 42px)/1.02 var(--serif, Georgia, serif);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+  color: #263a31;
+  margin: 0;
+}
+.grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  gap: 10px 19px;
+}
+.cell {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.band .wordmark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  max-width: 100%;
+  padding: 9px 3px;
+  color: var(--brand-colour, #405048);
+  text-align: center;
+  font: 700 clamp(16px, 1.55vw, 23px)/1.15 var(--body, Arial, sans-serif);
+  text-decoration: none;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+  transition: text-decoration-color .18s ease;
+}
+.band .wordmark:hover, .band .wordmark:focus-visible {
+  text-decoration: underline;
+}
+.band .wordmark:focus-visible {
+  outline: 2px solid #997247;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.band .tripadvisor { font-weight: 700; letter-spacing: -.045em; }
+.band .pinkbike { font-weight: 700; font-style: italic; letter-spacing: -.045em; }
+.band .lonely {
+  font: 400 clamp(18px, 1.8vw, 26px)/1 var(--serif, Georgia, serif);
+  letter-spacing: -.03em;
+}
+.band .kayak { letter-spacing: .14em; font-size: clamp(16px, 1.45vw, 21px); }
+.band .nomadic { font-weight: 400; letter-spacing: -.035em; }
+.band .radavist {
+  font: italic 400 clamp(19px, 1.85vw, 27px)/1 var(--serif, Georgia, serif);
+  letter-spacing: -.035em;
+}
+.band .rockshox { font-size: clamp(19px, 1.4vw, 20px); font-weight: 700; letter-spacing: -.035em; }
+.band .scott, .band .sram { font-style: italic; font-weight: 700; letter-spacing: .015em; }
+.band .shimano { font-weight: 700; font-size: clamp(16px, 1.45vw, 21px); letter-spacing: -.055em; }
+@media (max-width: 1150px) {
+  .inner { grid-template-columns: minmax(0, 1fr); row-gap: 24px; width: min(1040px, calc(100% - 64px)); }
+  .headingRow { align-items: center; border: 0; padding: 0; gap: 11px; }
+  .band .heading { text-align: center; font-size: clamp(29px, 4vw, 38px); }
+  .grid { gap: 3px 19px; }
+}
+@media (max-width: 760px) {
+  .band { padding: 31px 0 25px; }
+  .inner { width: calc(100% - 40px); row-gap: 19px; }
+  .headingRow { gap: 10px; }
+  .band .heading { font-size: 31px; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; max-width: 420px; width: 100%; margin-inline: auto; }
+  .band .wordmark { min-height: 44px; font-size: 19px; padding: 8px 2px; }
+  .band .lonely, .band .radavist { font-size: 22px; }
+  .band .rockshox { font-size: 19px; }
+  .band .shimano { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .band .wordmark { transition: none; }
+}
+
+/* The brand colours are carried over from the original Mountain Bike Morocco site. */
+.band .tripadvisor { --brand-colour: #39754b; }
+.band .pinkbike { --brand-colour: #20251f; }
+.band .lonely { --brand-colour: #294f91; }
+.band .kayak { --brand-colour: #1769aa; }
+.band .nomadic { --brand-colour: #30352e; }
+.band .radavist { --brand-colour: #222222; }
+.band .rockshox { --brand-colour: #bf542f; }
+.band .scott { --brand-colour: #1d292c; }
+.band .shimano { --brand-colour: #075ca9; }
+.band .sram { --brand-colour: #a8342d; }

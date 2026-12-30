@@ -195,3 +195,402 @@
  .migration-dark-card{padding:18px}
 }
 @media(prefers-reduced-motion:reduce){.migration-guide-card-image img{transition:none}}
+
+/* MBM premium guide collection — only the guide landing page. */
+#main .migration-guides-index .guide-editorial-intro {
+  padding: clamp(28px, 3.8vw, 52px) 0;
+  background: #fffdf8;
+  border-bottom: 1px solid #e1d9c8;
+}
+#main .migration-guides-index .guide-editorial-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  align-items: start;
+  gap: clamp(25px, 5.5vw, 80px);
+}
+#main .migration-guides-index .guide-editorial-layout h2 {
+  font-family: var(--serif);
+  font-size: clamp(34px, 4vw, 54px);
+  line-height: 1.06;
+  color: #263b31;
+  text-wrap: balance;
+  margin: 0;
+}
+#main .migration-guides-index .guide-editorial-layout h2::before {
+  display: block;
+  content: "";
+  width: 42px;
+  height: 2px;
+  background: #aa8050;
+  margin-bottom: 19px;
+}
+#main .migration-guides-index .guide-editorial-copy {
+  padding-top: 4px;
+}
+#main .migration-guides-index .guide-editorial-copy p {
+  font-size: clamp(15px, 1.2vw, 17px);
+  line-height: 1.7;
+  color: #56665c;
+  margin: 0 0 13px;
+}
+#main .migration-guides-index .guide-editorial-copy p:last-child { margin-bottom: 0; }
+#main .migration-guides-index .migration-guide-index {
+  background: #f6f3ea;
+  padding: clamp(28px, 3.8vw, 48px) 0;
+}
+#main .migration-guides-index .migration-guide-topic {
+  padding: clamp(24px, 3.3vw, 43px) 0;
+  border-bottom-color: #dcd2bf;
+}
+#main .migration-guides-index .migration-guide-topic:first-child { padding-top: 0; }
+#main .migration-guides-index .migration-guide-topic:last-child { padding-bottom: 0; }
+#main .migration-guides-index .migration-guide-topic > .brand-kicker { display: none; }
+#main .migration-guides-index .migration-guide-topic > h2 {
+  color: #263b31;
+  font-family: var(--serif);
+  font-size: clamp(32px, 3.5vw, 48px);
+  margin: 0;
+  letter-spacing: -.035em;
+  line-height: 1.07;
+}
+#main .migration-guides-index .migration-guide-grid {
+  gap: clamp(15px, 1.65vw, 24px);
+  margin: 19px 0 0;
+  align-items: stretch;
+}
+#main .migration-guides-index .migration-guide-card {
+  background: #fffdf8;
+  border: 1px solid #e0d7c7;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px #24362908;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+#main .migration-guides-index .migration-guide-card:hover,
+#main .migration-guides-index .migration-guide-card:focus-within {
+  border-color: #bda37c;
+  box-shadow: 0 9px 28px #24362912;
+}
+#main .migration-guides-index .migration-guide-card-image {
+  display: block;
+  height: auto;
+  aspect-ratio: 1.55;
+  background: #d9dfd3;
+}
+#main .migration-guides-index .migration-guide-card-image img {
+  position: absolute;
+  inset: 0;
+}
+#main .migration-guides-index .migration-guide-card-image > span {
+  top: 15px;
+  left: 15px;
+  background: #fffdf5f5;
+  color: #274337;
+  border: 1px solid #fffdf8;
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: .04em;
+  max-width: calc(100% - 30px);
+}
+#main .migration-guides-index .migration-guide-card > div {
+  padding: clamp(18px, 1.9vw, 25px);
+}
+#main .migration-guides-index .migration-guide-card h3 {
+  color: #26382e;
+  font-family: var(--serif);
+  font-size: clamp(25px, 2.25vw, 33px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -.025em;
+  margin: 0 0 12px;
+}
+#main .migration-guides-index .migration-guide-card p {
+  font-size: clamp(14px, 1.13vw, 16px);
+  line-height: 1.65;
+  color: #5a655c;
+  margin: 0 0 20px;
+}
+#main .migration-guides-index .migration-guide-card .brand-text-link {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  color: #2b4639;
+  margin-top: auto;
+  padding: 14px 0 1px;
+  border: 0;
+  border-top: 1px solid #e2d8c7;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+#main .migration-guides-index .migration-guide-card .brand-text-link svg {
+  color: #a17742;
+  flex-shrink: 0;
+}
+#main .migration-guides-index .migration-guide-card .brand-text-link:hover { color: #8c653b; }
+@media(max-width: 760px) {
+  #main .migration-guides-index .guide-editorial-layout { grid-template-columns: minmax(0,1fr); gap: 19px; }
+  #main .migration-guides-index .guide-editorial-layout h2 { font-size: clamp(33px,6.8vw,44px); }
+  #main .migration-guides-index .guide-editorial-layout h2::before { margin-bottom: 13px; }
+  #main .migration-guides-index .guide-editorial-copy { padding: 0; }
+}
+@media(max-width: 580px) {
+  #main .migration-guides-index .migration-guide-grid { gap: 14px; }
+  #main .migration-guides-index .migration-guide-card h3 { font-size: 28px; }
+  #main .migration-guides-index .migration-guide-card p { font-size: 15px; }
+}
+@media(prefers-reduced-motion: reduce) {
+  #main .migration-guides-index .migration-guide-card { transition: none; }
+}
+
+/* MBM guide editorial chapters, unique descriptions and matching event enquiries */
+#main .migration-guide .collection-cover-content{min-height:clamp(490px,44vw,650px)}
+#main .migration-guide .collection-cover-copy{max-width:min(1120px,100%);padding-top:45px}
+#main .migration-guide .collection-cover h1{font-size:clamp(44px,5vw,75px);line-height:1.04;max-width:990px}
+#main .migration-guide .collection-cover::after{
+ background:linear-gradient(90deg,#12271ee3 0%,#132a218f 49%,#18302620 100%),linear-gradient(0deg,#10271ee8 0%,#17312638 72%,transparent);
+}
+#main .migration-guide .guide-premium-main{
+ background:#f5f1e7;padding:clamp(26px,4vw,58px) 0;
+ border-top:1px solid #cda77a;
+}
+#main .migration-guide .guide-premium-layout{
+ display:grid;grid-template-columns:minmax(195px,245px) minmax(0,1fr);
+ gap:clamp(21px,3.3vw,46px);align-items:start;
+}
+#main .migration-guide .guide-chapter-aside{
+ min-width:0;align-self:start;
+}
+#main .migration-guide .guide-chapter-panel,#main .migration-guide .guide-chapter-mobile{
+ background:#fffdfa;border:1px solid #ddcfb9;border-radius:10px;
+ box-shadow:0 6px 18px #20372b06;overflow:hidden;
+}
+#main .migration-guide .guide-chapter-panel h2,#main .migration-guide .guide-chapter-mobile>summary{
+ margin:0;padding:21px 17px;background:#233f32;color:#fff8e9;
+ font-family:var(--serif);font-size:clamp(25px,2vw,30px);font-weight:400;
+ letter-spacing:-.025em;line-height:1.15;
+}
+#main .migration-guide .guide-chapter-panel nav,#main .migration-guide .guide-chapter-mobile nav{padding:6px 15px 11px;display:grid}
+#main .migration-guide .guide-chapter-aside nav a{
+ padding:11px 3px;display:flex;gap:12px;align-items:center;justify-content:space-between;
+ font-size:13px;line-height:1.45;color:#3c5143;font-weight:600;
+ border-bottom:1px solid #e8dfd0;overflow-wrap:anywhere;
+}
+#main .migration-guide .guide-chapter-aside nav a:last-child{border:0}
+#main .migration-guide .guide-chapter-aside nav a span{color:#a26b3e;font-size:13px;flex-shrink:0}
+#main .migration-guide .guide-chapter-aside nav a:hover{color:#a84827}
+#main .migration-guide .guide-chapter-aside nav a:focus-visible{outline:2px solid #98613c;outline-offset:2px;border-radius:3px}
+#main .migration-guide .guide-chapter-mobile{display:none}
+@media(min-width:1021px) and (min-height:800px){
+ #main .migration-guide .guide-chapter-aside{position:sticky;top:calc(var(--mbm-header-height,104px) + 20px);max-height:calc(100dvh - var(--mbm-header-height,104px) - 40px);overflow:auto;scrollbar-width:thin;scrollbar-color:#b7a07f transparent}
+}
+#main .migration-guide .guide-premium-content{display:grid;gap:clamp(15px,2vw,24px);min-width:0}
+#main .migration-guide .guide-premium-content .migration-guide-section{
+ background:#fffdf8;border:1px solid #e1d7c6;border-radius:12px;
+ padding:clamp(22px,3.2vw,40px);min-width:0;
+ box-shadow:0 5px 20px #15342605;scroll-margin-top:24px;
+}
+#main .migration-guide .guide-premium-content .migration-guide-section>.wrap{max-width:none;width:100%;margin:0;padding:0;min-width:0}
+#main .migration-guide .guide-premium-content .migration-guide-section.migration-sand{background:#fbf8ef}
+#main .migration-guide .guide-premium-content .migration-guide-section.migration-band{background:#254135;border-color:#254135}
+#main .migration-guide .guide-premium-content .migration-guide-heading{max-width:760px;margin-bottom:18px}
+#main .migration-guide .guide-premium-content .migration-guide-heading h2,#main .migration-guide .guide-premium-content .migration-split h2{
+ font-family:var(--serif);font-size:clamp(30px,3vw,46px);font-weight:400;line-height:1.1;
+ letter-spacing:-.032em;text-wrap:balance;margin:0 0 18px;color:#263f33;
+}
+#main .migration-guide .guide-premium-content .migration-guide-heading h2::before,
+#main .migration-guide .guide-premium-content .migration-split h2::before{
+ content:"";display:block;background:#b98752;width:40px;height:2px;margin-bottom:16px;
+}
+#main .migration-guide .guide-premium-content .migration-band h2{color:#fff8e8}
+#main .migration-guide .guide-premium-content .migration-prose>p,
+#main .migration-guide .guide-premium-content .migration-prose>ul,
+#main .migration-guide .guide-premium-content .migration-prose>ol{
+ font-size:clamp(16px,1.27vw,18px);line-height:1.72;color:#4c5d52;max-width:77ch;
+}
+#main .migration-guide .guide-premium-content .migration-band .migration-prose>p,
+#main .migration-guide .guide-premium-content .migration-band .migration-prose>ul,
+#main .migration-guide .guide-premium-content .migration-band .migration-prose>ol{color:#e8ede3}
+#main .migration-guide .guide-premium-content .migration-prose>h3{font-size:clamp(25px,2.25vw,34px);margin-top:24px}
+#main .migration-guide .guide-premium-content .migration-split{gap:clamp(19px,3vw,35px);grid-template-columns:minmax(0,1fr) minmax(0,.88fr);align-items:start}
+#main .migration-guide .guide-premium-content .migration-picture{
+ border-radius:9px;margin:16px 0 20px;box-shadow:0 5px 18px #1b33270e;
+}
+#main .migration-guide .guide-premium-content .migration-picture img{object-position:50% 48%}
+#main .migration-guide .guide-premium-content .migration-split .migration-picture{margin:0}
+#main .migration-guide .guide-premium-content .migration-split .migration-picture img{height:clamp(290px,28vw,430px)}
+#main .migration-guide .guide-premium-content .migration-photo-grid{gap:12px}
+#main .migration-guide .guide-premium-content .migration-photo-grid .migration-picture{margin:0}
+#main .migration-guide .guide-premium-content .migration-feature-grid{
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,228px),1fr));gap:15px;margin-block:21px;
+}
+#main .migration-guide .guide-premium-content .migration-feature-card{
+ border:1px solid #ded2be;border-radius:9px;box-shadow:0 3px 12px #1c362706;
+}
+#main .migration-guide .guide-premium-content .migration-feature-photo{height:auto;aspect-ratio:1.6}
+#main .migration-guide .guide-premium-content .migration-feature-body{padding:19px;gap:1px}
+#main .migration-guide .guide-premium-content .migration-feature-card h3{font-size:clamp(24px,2.2vw,31px);color:#263e32}
+#main .migration-guide .guide-premium-content .migration-feature-card p{
+ color:#536357;font-size:15px;line-height:1.64;
+}
+#main .migration-guide .guide-premium-content .migration-feature-card.no-image{border-top:3px solid #b68a58}
+#main .migration-guide .guide-premium-content .migration-feature-card .brand-text-link{color:#244335;border-top:1px solid #e2d8c8;padding-top:12px;width:100%;margin-top:auto}
+#main .migration-guide .guide-premium-content .tour-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-block:22px}
+#main .migration-guide .guide-premium-content .migration-facts{border-radius:7px}
+#main .migration-guide .guide-premium-content .migration-table-scroll{border-radius:8px}
+#main .migration-guide .guide-premium-content .migration-faq-list{border:0;display:grid;gap:9px;margin:18px 0}
+#main .migration-guide .guide-premium-content .migration-faq{
+ border:1px solid #ded4c5;border-radius:8px;background:#fffefa;
+}
+#main .migration-guide .guide-premium-content .migration-faq[open]{border-color:#bd955f;background:#fffaf0;box-shadow:inset 3px 0 #ad542d}
+#main .migration-guide .guide-premium-content .migration-faq summary{font-size:16px;color:#284437;padding:15px 17px;gap:12px}
+#main .migration-guide .guide-premium-content .migration-faq summary span{
+ width:30px;height:30px;display:grid;place-items:center;border-radius:50%;
+ background:#f2e7d7;color:#9e542d;flex-shrink:0;
+}
+#main .migration-guide .guide-premium-content .migration-faq[open] summary span{background:#a84827;color:#fffdf8}
+#main .migration-guide .guide-premium-content .migration-faq-answer{padding:0 17px 16px}
+#main .migration-guide .guide-premium-content .migration-faq-answer p{font-size:15px}
+#main .migration-guide .guide-premium-content .migration-link-row{gap:13px;flex-wrap:wrap}
+#main .migration-guide .guide-premium-content .migration-list li{margin-block:8px}
+#main .migration-guide .migration-related .migration-guide-card{border-radius:11px;border-color:#ded3c1;box-shadow:0 5px 16px #1c312707}
+#main .migration-guide .migration-related .migration-guide-card h3{font-size:clamp(25px,2.6vw,34px)}
+#main .migration-guide .migration-related .migration-guide-card p{font-size:15px}
+#main .migration-guides-index .guide-topic-description{
+ font-size:clamp(16px,1.3vw,18px);line-height:1.65;color:#59685c;
+ max-width:850px;margin:12px 0 18px;
+}
+#main .migration-guides-index .migration-guide-card p{font-size:16px;line-height:1.65}
+@media(max-width:1020px){
+ #main .migration-guide .guide-premium-layout{grid-template-columns:minmax(0,1fr);gap:17px}
+ #main .migration-guide .guide-chapter-panel{display:none}
+ #main .migration-guide .guide-chapter-mobile{display:block}
+ #main .migration-guide .guide-chapter-mobile>summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none;padding:16px 21px}
+ #main .migration-guide .guide-chapter-mobile>summary::after{content:"+";font-family:var(--body);font-size:25px;margin-left:15px;color:#e7c79a}
+ #main .migration-guide .guide-chapter-mobile[open]>summary::after{content:"−"}
+ #main .migration-guide .guide-chapter-mobile>summary::-webkit-details-marker{display:none}
+ #main .migration-guide .guide-chapter-mobile nav{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+}
+@media(max-width:740px){
+ #main .migration-guide .collection-cover-content{min-height:440px}
+ #main .migration-guide .collection-cover h1{font-size:clamp(37px,7.6vw,57px)}
+ #main .migration-guide .guide-premium-content .migration-guide-section{padding:21px 17px}
+ #main .migration-guide .guide-premium-content .migration-split{grid-template-columns:minmax(0,1fr)}
+ #main .migration-guide .guide-premium-content .migration-split.reverse>div,
+ #main .migration-guide .guide-premium-content .migration-split.reverse .migration-picture{grid-column:auto;grid-row:auto}
+ #main .migration-guide .guide-premium-content .migration-split .migration-picture img{height:clamp(240px,51vw,360px)}
+}
+@media(max-width:560px){
+ #main .migration-guide .guide-chapter-mobile nav{grid-template-columns:minmax(0,1fr)}
+ #main .migration-guide .guide-premium-content .migration-feature-grid,
+ #main .migration-guide .guide-premium-content .tour-grid{grid-template-columns:minmax(0,1fr)}
+ #main .migration-guide .guide-premium-content .migration-guide-section{padding:19px 15px}
+ #main .migration-guide .guide-premium-content .migration-guide-heading h2,#main .migration-guide .guide-premium-content .migration-split h2{font-size:31px}
+ #main .migration-guide .guide-premium-content .migration-photo-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+/* The event enquiry takes the same full-size, terracotta and scrollbar-free tour-card design. */
+#main .migration-event .migration-event-layout{grid-template-columns:minmax(0,1fr) minmax(360px,420px);gap:clamp(24px,3.1vw,46px);align-items:start}
+#main .migration-event .ride-booking-aside[data-booking-page-scroll="true"]{
+ position:relative;top:auto;inset-block-start:auto;align-self:stretch;max-height:none;height:auto;min-height:0;
+ overflow:visible;overscroll-behavior:auto;scroll-padding:0;padding:2px 3px 4px;
+ scroll-margin-top:24px;
+}
+#main .migration-event .ride-booking-sticky-panel{display:flow-root;position:relative;top:auto;min-width:0;overflow:visible}
+#main .migration-event .ride-booking-card{
+ --booking-card-inset:clamp(16px,1.6vw,23px);
+ padding:0 var(--booking-card-inset) var(--booking-card-inset);
+ max-height:none;overflow:visible;background:#fffefa;border:1px solid #d9dcce;border-radius:10px;
+ box-shadow:0 6px 18px #20392c0c;
+}
+#main .migration-event .ride-booking-heading{
+ margin:0 calc(-1 * var(--booking-card-inset)) 0;
+ padding:clamp(19px,2vw,26px) var(--booking-card-inset) 22px;background:linear-gradient(135deg,#ad4824 0%,#9d3b1e 100%);
+ color:#fffdf7;border:0;border-radius:9px 9px 0 0;
+}
+#main .migration-event .ride-booking-heading .brand-kicker{color:#fff0d6;margin-bottom:10px}
+#main .migration-event .ride-booking-heading .brand-kicker::before{background:#ffdaaa}
+#main .migration-event .ride-booking-heading h2{color:#fffdf7;font-size:clamp(30px,2.7vw,36px);line-height:1.12;letter-spacing:-.035em;margin:0}
+#main .migration-event .ride-booking-heading p{color:#fff3e6;font-size:14px;line-height:1.55;margin:8px 0 0}
+#main .migration-event .ride-booking-tour{margin:12px 0 7px;padding:8px;gap:11px}
+#main .migration-event .ride-booking-tour img{width:62px;height:51px;object-fit:cover;border-radius:4px;flex-shrink:0}
+#main .migration-event .ride-booking-tour strong{font-size:14px;overflow-wrap:anywhere;line-height:1.35}
+#main .migration-event .ride-booking-tour span{font-size:12px}
+#main .migration-event .ride-booking-card .enquiry-direct{padding-top:7px}
+#main .migration-event .ride-booking-card .enquiry-direct .direct-form-intro{display:none}
+#main .migration-event .ride-booking-card .enquiry-direct .control{font-size:13px;line-height:1.45;gap:5px}
+#main .migration-event .ride-booking-card .enquiry-direct .control :is(input,select,textarea){
+ font-size:15px;min-height:45px;padding:10px 11px;max-width:100%;box-sizing:border-box;
+}
+#main .migration-event .ride-booking-card .enquiry-direct .control textarea{height:auto;min-height:110px;resize:vertical}
+#main .migration-event .ride-booking-card .direct-form-actions{position:static;bottom:auto;z-index:auto;padding:0;background:transparent;box-shadow:none;margin-top:15px}
+#main .migration-event .ride-booking-card>.brand-text-link{display:flex;margin-top:13px}
+#main .migration-event .ride-booking-sticky-panel>.migration-dark-card{margin-top:12px;border-radius:9px}
+@media(min-width:851px) and (min-height:601px){
+ #main .migration-event .ride-booking-sticky-panel{position:sticky;top:var(--booking-panel-offset,calc(var(--mbm-header-height,104px) + 12px))}
+}
+@media(min-width:851px) and (max-width:1050px){
+ #main .migration-event .migration-event-layout{grid-template-columns:minmax(0,1fr) minmax(320px,355px);gap:22px}
+}
+@media(max-width:850px){
+ #main .migration-event .migration-event-layout{grid-template-columns:minmax(0,1fr)}
+ #main .migration-event .ride-booking-aside[data-booking-page-scroll="true"]{align-self:start}
+}
+@media(max-width:620px){
+ #main .migration-event .ride-booking-card .enquiry-direct .control :is(input,select,textarea){font-size:16px;min-height:47px}
+}
+
+#main .migration-guide .guide-premium-content .migration-band .migration-prose>h3,
+#main .migration-guide .guide-premium-content .migration-band .migration-prose>h4{color:#fff8e8}
+#main .migration-guide .guide-premium-content .migration-band .migration-prose>p a,
+#main .migration-guide .guide-premium-content .migration-band .migration-prose>.migration-list a{color:#f3d19d}
+
+/* MBM full-width guide reading layout and premium event preparation */
+#main .migration-guide .guide-premium-layout{
+ grid-template-columns:minmax(0,1fr);max-width:1180px;gap:0;
+}
+#main .migration-guide .guide-premium-content{width:100%;min-width:0}
+@media(min-width:1150px){
+ #main .migration-guide .guide-premium-content .tour-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+#main .migration-event #event-preparation{
+ border-bottom:1px solid #d9ccb8;padding-bottom:29px;
+}
+#main .migration-event #event-preparation .event-preparation-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:13px;
+ list-style:none;margin:20px 0 0;padding:0;
+}
+#main .migration-event #event-preparation .event-preparation-card{
+ background:#fffefa;border:1px solid #ded2be;border-radius:10px;
+ box-shadow:0 4px 15px #1b312708;padding:19px;
+ min-width:0;list-style:none;
+}
+#main .migration-event #event-preparation .event-preparation-card-head{
+ display:flex;align-items:center;gap:11px;min-width:0;
+ padding-bottom:13px;margin-bottom:12px;border-bottom:1px solid #e6dccb;
+}
+#main .migration-event #event-preparation .event-preparation-icon{
+ width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;
+ color:#a9522d;background:#f2e7d7;border:1px solid #e3ceb3;border-radius:50%;
+}
+#main .migration-event #event-preparation .event-preparation-icon svg{width:22px;height:22px}
+#main .migration-event #event-preparation .event-preparation-card h3{
+ font-family:var(--serif);font-size:clamp(23px,2vw,28px);font-weight:400;
+ color:#253f32;line-height:1.13;margin:0;overflow-wrap:anywhere;
+}
+#main .migration-event #event-preparation .event-preparation-card p{
+ font-size:15px;line-height:1.68;color:#536156;margin:0;overflow-wrap:anywhere;
+}
+#main .migration-event #event-preparation .event-preparation-card p a{
+ color:#8c532e;text-decoration:underline;text-underline-offset:3px;
+}
+@media(max-width:600px){
+ #main .migration-event #event-preparation .event-preparation-grid{grid-template-columns:minmax(0,1fr);gap:11px}
+ #main .migration-event #event-preparation .event-preparation-card{padding:17px}
+ #main .migration-event #event-preparation .event-preparation-card h3{font-size:25px}
+}
+

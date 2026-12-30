@@ -1,5 +1,6 @@
-import {LocalizedPage,localizedMetadata,localizedStaticParams,type LocalizedParams} from "@/components/localized-site";
+// MBM generated API edition
+import {page,pageMetadata,staticParams} from "@/generated-i18n/it/site";
 export const dynamicParams=false;
-export function generateStaticParams(){return localizedStaticParams()}
-export async function generateMetadata(props:LocalizedParams){return localizedMetadata("it",props)}
-export default function Page({params}:LocalizedParams){return <LocalizedPage locale="it" params={params}/>}
+export const generateStaticParams=staticParams;
+export const generateMetadata=pageMetadata;
+export default page;
