@@ -1,3 +1,4 @@
+import { ContentProtection } from "@/components/content-protection";
 import { FooterAssociations } from "@/components/localized-associations";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -27,5 +28,5 @@ export const metadata:Metadata={
   icons:{icon:"/favicon.ico"},
 };
 export default function RootLayout({children}:{children:ReactNode}){
-  return <html lang="en"><body><SavedProvider><a className="skip" href="#main">Skip to content</a><Header destinations={destinations.map(({id,name})=>({id,name}))}/><main id="main" tabIndex={-1}>{children}</main><FooterAssociations/><Footer/></SavedProvider></body></html>
+  return <html lang="en"><body><SavedProvider><a className="skip" href="#main">Skip to content</a><Header destinations={destinations.map(({id,name})=>({id,name}))}/><main id="main" tabIndex={-1}>{children}</main><ContentProtection/><FooterAssociations/><Footer/></SavedProvider></body></html>
 }

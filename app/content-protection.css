@@ -1,0 +1,6 @@
+/* Deter long-press image saving and image dragging where the browser supports it.
+   Do not disable selection, zoom, scrolling, pointer events, or keyboard shortcuts. */
+main#main img:not(.route-figure img, .osm-canvas img, .osm-tile, form img, nav img, [data-allow-copy], [data-allow-copy] img) {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}

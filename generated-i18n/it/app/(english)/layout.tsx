@@ -1,3 +1,4 @@
+import { ContentProtection } from "@/components/content-protection";
 import { FooterAssociations } from "@/components/localized-associations";
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/it/translation";
 import type { Metadata } from "next";
@@ -29,5 +30,5 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: {
     children: ReactNode;
 }) {
-    return <html lang="it"><body><SavedProvider><a className="skip" href={MBMH("#main")}>{MBMT("Skip to content")}</a><Header destinations={destinations.map(({ id, name }) => ({ id, name }))}/><main id="main" tabIndex={-1}>{MBMT(children)}</main><FooterAssociations/><Footer /></SavedProvider></body></html>;
+    return <html lang="it"><body><SavedProvider><a className="skip" href={MBMH("#main")}>{MBMT("Skip to content")}</a><Header destinations={destinations.map(({ id, name }) => ({ id, name }))}/><main id="main" tabIndex={-1}>{MBMT(children)}</main><ContentProtection/><FooterAssociations/><Footer /></SavedProvider></body></html>;
 }
