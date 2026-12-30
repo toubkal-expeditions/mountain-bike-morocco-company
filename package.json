@@ -5,7 +5,7 @@
   "description": "Premium cycling experiences in Morocco — Next.js App Router and TypeScript",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "npm run typecheck && node scripts/check-catalog.mjs"
