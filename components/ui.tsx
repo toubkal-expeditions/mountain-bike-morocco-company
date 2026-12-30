@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type { ReactNode } from "react";
 import imageSizes from "@/data/image-sizes.json";
 import { whatsapp } from "@/data/site";

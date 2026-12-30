@@ -1,6 +1,6 @@
 import {GuideChapterLayout} from "@/components/guide-chapter-layout";
 import {guideCardDescription} from "@/data/guide-editorial-copy";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type {ReactNode} from "react";
 import {Photo,Arrow} from "./ui";
 import {CollectionHero} from "./collection-hero";

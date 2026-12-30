@@ -1,6 +1,6 @@
 "use client";
 import {useMemo,useState} from "react";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type {Article} from "@/data/types";
 import {contactUrl} from "@/data/site";
 import {articlePath} from "@/data/content-links";

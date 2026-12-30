@@ -4,7 +4,7 @@ import {guideCardDescription,guideTopicDescription} from "@/data/guide-editorial
 import {TourBookingAside} from "@/components/tour-booking-aside";
 import { GuideCollectionIntroduction } from "@/components/guide-collection-introduction";
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/fr/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type { ReactNode } from "react";
 import { Photo, Arrow } from "@/generated-i18n/fr/components/ui";
 import { CollectionHero } from "@/generated-i18n/fr/components/collection-hero";

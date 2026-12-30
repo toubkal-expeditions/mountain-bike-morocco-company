@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {CollectionHero} from "@/components/collection-hero";
 import {BrandHeading,BrandButton,BrandTextLink,BrandClosing,BrandIcon} from "@/components/brand-editorial";
 import {Photo,Arrow} from "@/components/ui";

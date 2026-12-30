@@ -3,7 +3,7 @@ import {GuideChapterLayout} from "@/components/guide-chapter-layout";
 import {guideCardDescription,guideTopicDescription} from "@/data/guide-editorial-copy";
 import {TourBookingAside} from "@/components/tour-booking-aside";
 import { GuideCollectionIntroduction } from "@/components/guide-collection-introduction";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type {ReactNode} from "react";
 import {Photo,Arrow} from "./ui";
 import {CollectionHero} from "./collection-hero";

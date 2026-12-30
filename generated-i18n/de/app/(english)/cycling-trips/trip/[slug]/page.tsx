@@ -1,6 +1,6 @@
 import {TourBookingAside} from "@/components/tour-booking-aside";
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/de/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { tours, aliases, tourById, summarize } from "@/data/catalog";
 import { company, contactUrl, styleName, tourUrl, whatsapp, categoryUrl } from "@/data/site";

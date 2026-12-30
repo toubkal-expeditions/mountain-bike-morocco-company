@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type {TourSummary,Destination,CyclingStyle,Article} from "@/data/types";
 import {categoryUrl,destinationUrl,durationShort,styleName,tourUrl} from "@/data/site";
 import {Arrow,Photo,TextLink} from "./ui";

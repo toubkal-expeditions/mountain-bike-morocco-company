@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {categoryCollection} from "@/data/category-collections";
 import {categoryLocale,type LocalizedCatalogueCopy,type LocalizedCategoryId} from "@/data/category-locales";
 import {categoryIds,locales,localePath,type TranslatedLocale} from "@/data/locales";

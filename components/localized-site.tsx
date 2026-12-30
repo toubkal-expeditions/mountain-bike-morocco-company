@@ -1,7 +1,7 @@
 import { FooterAssociations } from "@/components/localized-associations";
 import type {Metadata} from "next";
 import type {ReactNode} from "react";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {notFound} from "next/navigation";
 import {company,cyclingStyles,pic,whatsapp,categoryUrl} from "@/data/site";
 import {localeCopy} from "@/data/locale-copy";

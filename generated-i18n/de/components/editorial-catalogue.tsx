@@ -1,7 +1,7 @@
 "use client";
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/de/translation";
 import { useMemo, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type { Article } from "@/data/types";
 import { contactUrl } from "@/data/site";
 import { articlePath } from "@/data/content-links";

@@ -1,5 +1,5 @@
 import {TourBookingAside} from "@/components/tour-booking-aside";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {notFound} from "next/navigation";
 import {tours,tourById,summarize} from "@/data/catalog";
 import {type TranslatedLocale,localePath} from "@/data/locales";

@@ -1,5 +1,5 @@
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/it/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type { ReactNode } from "react";
 import { Arrow, Photo } from "@/generated-i18n/it/components/ui";
 import { pic, whatsapp } from "@/data/site";

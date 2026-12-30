@@ -1,5 +1,5 @@
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/es/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { journal } from "@/data/catalog";
 import { articlePath } from "@/data/content-links";
 import { EditorialCatalogue } from "@/generated-i18n/es/components/editorial-catalogue";

@@ -1,5 +1,5 @@
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/es/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { HeroFacts, type HeroFact } from "@/generated-i18n/es/components/hero-facts";
 import { Photo, Arrow } from "@/generated-i18n/es/components/ui";
 type Crumb = {

@@ -1,7 +1,7 @@
 "use client";
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/fr/translation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { tourUrl, styleName, durationShort, categoryUrl } from "@/data/site";
 import type { TourSummary } from "@/data/types";
 import { Arrow, Photo } from "@/generated-i18n/fr/components/ui";

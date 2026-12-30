@@ -1,6 +1,6 @@
 "use client";
 import {useState,useEffect,useRef} from "react";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {heroSlides} from "@/data/home";
 import {categoryUrl} from "@/data/site";
 import {HeroFacts,type HeroFact} from "./hero-facts";

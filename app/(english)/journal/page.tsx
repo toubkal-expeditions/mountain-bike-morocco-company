@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {journal} from "@/data/catalog";
 import {articlePath} from "@/data/content-links";
 import {EditorialCatalogue} from "@/components/editorial-catalogue";

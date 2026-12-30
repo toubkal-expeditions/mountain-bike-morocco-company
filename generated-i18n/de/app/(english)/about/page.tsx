@@ -1,5 +1,5 @@
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/de/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { CollectionHero } from "@/generated-i18n/de/components/collection-hero";
 import { BrandHeading, BrandButton, BrandTextLink, BrandClosing, BrandIcon } from "@/generated-i18n/de/components/brand-editorial";
 import { Photo, Arrow } from "@/generated-i18n/de/components/ui";

@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {usePathname} from "next/navigation";
 import {useEffect,useRef,useState} from "react";
 import {company,pic,whatsapp} from "@/data/site";

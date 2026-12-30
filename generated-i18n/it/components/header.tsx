@@ -1,7 +1,7 @@
 "use client";
 import { CyclingMenuIcon } from "@/components/localized-cycling-menu-icon";
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/it/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { company, cyclingStyles, categoryUrl, destinationUrl, pic, whatsapp } from "@/data/site";

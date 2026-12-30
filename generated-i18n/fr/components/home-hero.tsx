@@ -1,7 +1,7 @@
 "use client";
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/fr/translation";
 import { useState, useEffect, useRef } from "react";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { heroSlides } from "@/data/home";
 import { categoryUrl } from "@/data/site";
 import { HeroFacts, type HeroFact } from "@/generated-i18n/fr/components/hero-facts";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {HeroFacts,type HeroFact} from "./hero-facts";
 import {Photo,Arrow} from "./ui";
 

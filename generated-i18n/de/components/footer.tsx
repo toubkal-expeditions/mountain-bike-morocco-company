@@ -1,5 +1,5 @@
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/de/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { company, cyclingStyles, categoryUrl, destinationUrl, pic, whatsapp } from "@/data/site";
 import { destinations } from "@/data/catalog";
 import { Photo } from "@/generated-i18n/de/components/ui";

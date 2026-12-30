@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import {company,cyclingStyles,categoryUrl,destinationUrl,pic,whatsapp} from "@/data/site";
 import {destinations} from "@/data/catalog";
 import {Photo} from "./ui";

@@ -1,5 +1,5 @@
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/it/translation";
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import { Photo, Arrow } from "@/generated-i18n/it/components/ui";
 import { CollectionHero } from "@/generated-i18n/it/components/collection-hero";
 import { CollectionIntroduction } from "@/generated-i18n/it/components/collection-introduction";

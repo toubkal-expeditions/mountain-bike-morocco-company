@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/no-prefetch-link";
 import type {ReactNode} from "react";
 import {Photo,Arrow} from "@/components/ui";
 import {HomeHero} from "@/components/home-hero";
