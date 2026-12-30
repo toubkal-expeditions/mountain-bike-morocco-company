@@ -1,3 +1,4 @@
+import {bookingEnquiryHtml} from "@/lib/booking-email";
 import {createHash} from "node:crypto";
 
 export const runtime="nodejs";
@@ -93,7 +94,7 @@ export async function POST(request:Request){
   "Destination: "+(fields.destination||"Open to ideas"),
   "Tour: "+(fields.tour||"Custom itinerary"),"","Message:",fields.message
  ].join("\n");
- const mail={from,to:[to],reply_to:fields.email,subject:"New cycling tour enquiry | Mountain Bike Morocco",text};
+ const mail={from,to:[to],reply_to:fields.email,subject:"New cycling tour enquiry | Mountain Bike Morocco",text,html:bookingEnquiryHtml(fields)};
  // Identical retries within Resend's idempotency window share one email.
  const idempotency="mbm-enquiry/"+createHash("sha256").update(JSON.stringify(mail)).digest("hex");
  try{
