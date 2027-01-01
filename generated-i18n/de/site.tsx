@@ -27,7 +27,7 @@ type Props={params:Promise<{segments?:string[]}>;searchParams:Promise<Record<str
 type P={default:(props:any)=>ReactNode|Promise<ReactNode>;metadata?:Metadata;generateMetadata?:(props:any)=>Metadata|Promise<Metadata>};
 const pages=new Set<string>(paths);
 const locale="de" as const;
-export const metadata:Metadata={metadataBase:new URL(siteUrl),applicationName:"Mountain Bike Morocco",icons:{icon:"/favicon.ico"}};
+export const metadata:Metadata={metadataBase:new URL(siteUrl),applicationName:"Mountain Bike Morocco",icons:{icon:[{url:"/favicon-96x96.png",sizes:"96x96",type:"image/png"}],apple:[{url:"/apple-touch-icon.png",sizes:"180x180",type:"image/png"}]},manifest:"/site.webmanifest"};
 export function staticParams(){return paths.map(p=>({segments:p.split("/").filter(Boolean)}))}
 function choose(segments:string[]):{module:P;params:Record<string,string>;path:string}{
  const p="/"+segments.join("/");

@@ -25,7 +25,7 @@ export const metadata:Metadata={
   title:{default:"Mountain Bike Morocco | Private Cycling Adventures",template:"%s | Mountain Bike Morocco"},
   description:"Discover Morocco by mountain bike, E-MTB, road and gravel. Private guided cycling journeys in the Atlas Mountains, desert and Atlantic coast.",
   applicationName:"Mountain Bike Morocco",
-  icons:{icon:"/favicon.ico"},
+  icons:{icon:[{url:"/favicon-96x96.png",sizes:"96x96",type:"image/png"}],apple:[{url:"/apple-touch-icon.png",sizes:"180x180",type:"image/png"}]},manifest:"/site.webmanifest",
 };
 export default function RootLayout({children}:{children:ReactNode}){
   return <html lang="en"><body><SavedProvider><a className="skip" href="#main">Skip to content</a><Header destinations={destinations.map(({id,name})=>({id,name}))}/><main id="main" tabIndex={-1}>{children}</main><ContentProtection/><FooterAssociations/><Footer/></SavedProvider></body></html>
