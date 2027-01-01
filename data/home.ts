@@ -32,19 +32,19 @@ export const collections=[
   id:"mtb",anchor:"mountain-bike-tours",label:"Mountain bike & enduro",title:"The mountains",accent:"are calling.",
   description:"Wild singletrack, ancient village trails and spectacular High Atlas descents. From day rides to week-long mountain expeditions.",
   image:pic("singletrack-mtb-atlas-mountains"),alt:"Mountain bikers on rocky natural singletrack in Morocco",cta:"All Mountain Bike Tours",
-  ids:["atlas-mountains-cycling-tour-6-day","atlas-singletrack-mountain-bike-tour-6-day","anti-atlas-mountain-bike-tour-8-day","2-day-atlas-mountains-mtb-tour","atlas-biking-expedition-3-day","imlil-enduro-biking-day-tour","8-day-atlas-mountains-mtb-tour","8-day-luxury-mountain-bike-morocco","7-day-hike-and-bike-morocco","hike-bike-toubkal-agafay-8-day","enduro-3-day-atlas-descent"],
+  ids:["atlas-mountains-cycling-tour-6-day","atlas-singletrack-mountain-bike-tour-6-day","anti-atlas-mountain-bike-tour-8-day","atlas-cycling-journey-8-day","2-day-atlas-mountains-mtb-tour","atlas-biking-expedition-3-day","imlil-enduro-biking-day-tour","8-day-atlas-mountains-mtb-tour","8-day-luxury-mountain-bike-morocco","7-day-hike-and-bike-morocco","hike-bike-toubkal-agafay-8-day","enduro-3-day-atlas-descent"],
  },
  {
   id:"e-mtb",anchor:"e-mtb-tours",label:"Electric mountain biking",title:"Further into",accent:"the wild.",
   description:"Electric-assisted rides through remote valleys and mountain villages. Explore more with itineraries adapted to your group.",
   image:pic("e-mtb-tour-from-marrakech"),alt:"Electric mountain bikers riding a track above a Moroccan village",cta:"All E-MTB Tours",
-  ids:["atlas-mountains-e-bike-tour-4-day","emtb-day-tours-from-marrakech-day-tour","atlas-and-desert-emtb-tour-8-day","6-day-ebike-tour-atlas-mountains","5-day-atlas-villages-by-ebike"],
+  ids:["atlas-mountains-e-bike-tour-4-day","emtb-day-tours-from-marrakech-day-tour","atlas-and-desert-emtb-tour-8-day","6-day-ebike-tour-atlas-mountains","5-day-atlas-villages-by-ebike","atlas-mountains-e-bike-adventure-5-day"],
  },
  {
   id:"gravel",anchor:"gravel-tours",label:"Gravel adventures",title:"Where the",accent:"tarmac ends.",
   description:"Quiet roads, remote tracks and open landscapes. Connect the Atlas, southern Morocco and the Atlantic on a gravel adventure.",
   image:pic("gravel-bike-adventure-morocco-tour"),alt:"Gravel riders following a track across the mountains",cta:"All Gravel Tours",
-  ids:["atlas-to-desert-gravel-adventure-ride-5-day","south-morocco-gravel-expedition-5-day","atlas-mountains-gravel-ride-4-day","marrakech-to-essaouira-gravel-bike-tour-5-day","anti-atlas-gravel-tour-tafraoute-to-legzira-5-day","6-day-gravel-bike-tour-marrakech-to-taroudant","8-day-gravel-cycling-tour-atlas-to-desert","11-day-morocco-gravel-cycling-tour","caravan-road-gravel-bike-tour-8-day"],
+  ids:["atlas-to-desert-gravel-adventure-ride-5-day","south-morocco-gravel-expedition-5-day","atlas-mountains-gravel-ride-4-day","morocco-gravel-cycling-atlas-to-essaouira-10-day","atlas-mountains-gravel-experience-3-day","marrakech-to-essaouira-gravel-bike-tour-5-day","anti-atlas-gravel-tour-tafraoute-to-legzira-5-day","6-day-gravel-bike-tour-marrakech-to-taroudant","8-day-gravel-cycling-tour-atlas-to-desert","11-day-morocco-gravel-cycling-tour","caravan-road-gravel-bike-tour-8-day"],
  },
  {
   id:"road",anchor:"road-cycling-tours",label:"Road cycling",title:"Every climb.",accent:"A new view.",

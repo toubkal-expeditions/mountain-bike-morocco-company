@@ -1,0 +1,53 @@
+/* Red scalloped seal with a folded white edge. No new request or card-size change. */
+.stack {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.stack > :global(.premium-card-stats) {
+  position: relative;
+  inset: auto;
+  pointer-events: auto;
+}
+.sticker {
+  position: relative;
+  display: block;
+  width: clamp(78px, 6.6vw, 96px);
+  aspect-ratio: 116 / 96;
+  margin: 0 0 6px 11px;
+  color: white;
+  filter: drop-shadow(0 3px 3px #17251f55);
+  transform: rotate(-4deg);
+}
+.seal {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.label {
+  position: absolute;
+  inset: 26% 11% 11%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  text-wrap: balance;
+  font-family: var(--body, Arial, sans-serif);
+  font-size: clamp(9px, .87vw, 12px);
+  color: #fff;
+  line-height: 1.02;
+  font-weight: 850;
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+.newSticker .label {
+  font-size: clamp(14px, 1.42vw, 20px);
+  letter-spacing: -.035em;
+}
+@media(max-width:700px) {
+  .sticker {width: 77px;margin:0 0 6px 9px;}
+  .label {font-size:10px;}
+  .newSticker .label {font-size:16px;}
+}

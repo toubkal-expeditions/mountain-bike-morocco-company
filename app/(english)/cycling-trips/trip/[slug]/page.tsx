@@ -34,8 +34,9 @@ export default async function TourPage({params}:Props){
  const photos=ridePhotos(t,tours),days=t.days||[];
  const type=styleName(t.categories[0]),wa=whatsapp("Hello Mountain Bike Morocco, I am interested in "+t.name+". Could you share availability and trip details?");
  const metrics=tourMetrics(t),difficulty=difficultyLabel(t.difficulty);
- const dayDistances=days.map(d=>stageMetrics(d).distance),knownDays=dayDistances.length>0&&dayDistances.every(Boolean);
- const rideMin=dayDistances.filter(r=>r&&r.min>0).length,rideMax=dayDistances.filter(r=>r&&r.max>0).length;
+ const dayRides=days.map(d=>{const r=stageMetrics(d).distance;return r?{min:r.min>0,max:r.max>0}:d.stats.includes("Planned cycling")?{min:true,max:true}:undefined});
+ const knownDays=dayRides.length>0&&dayRides.every(Boolean);
+ const rideMin=dayRides.filter(r=>r?.min).length,rideMax=dayRides.filter(r=>r?.max).length;
  const ridingDays=knownDays?(rideMin===rideMax?String(rideMin):rideMin+"–"+rideMax):"To confirm";
  const sections:TourSection[]=[{id:"overview",name:"Overview"},{id:"itinerary",name:"Itinerary"},{id:"route",name:"Route & climbing"},{id:"inclusions",name:"Included"},{id:"good-to-know",name:"Riding level"},...(t.faq?.length?[{id:"faq",name:"FAQs"}]:[]),{id:"book",name:"Booking"}];
  const related=tours.filter(x=>x.id!==t.id&&x.categories.includes(t.categories[0])).slice(0,3);

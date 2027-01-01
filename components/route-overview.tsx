@@ -11,7 +11,7 @@ function ElevationGain({days,metrics}:{days:TourDay[];metrics:TourMetrics}){
  const data=days.map(d=>stageMetrics(d).ascent),known=data.filter((r):r is RideRange=>!!r);
  const firstRide=data.findIndex(r=>r!==undefined&&r.max>0);
  const [selected,setSelected]=useState<number>(Math.max(0,firstRide)),gradient=useId();
- if(!known.length)return <div className="route-no-data"><RouteIcon kind="elevation"/><h3>Elevation to be confirmed</h3><p>Daily climbing figures have not been supplied for this route. Ask our team for a confirmed route file and elevation details.</p></div>;
+ if(!known.length||(firstRide<0&&data.some(r=>r===undefined)))return <div className="route-no-data"><RouteIcon kind="elevation"/><h3>Elevation to be confirmed</h3><p>Daily climbing figures have not been supplied for this route. Ask our team for a confirmed route file and elevation details.</p></div>;
  const maxGain=Math.max(1,...known.map(r=>r.max));
  const step=maxGain<=200?50:maxGain<=600?150:maxGain<=1600?400:maxGain<=3000?750:1000;
  const maxY=Math.ceil(maxGain/step)*step;

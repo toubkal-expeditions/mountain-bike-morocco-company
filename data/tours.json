@@ -1,5 +1,857 @@
 [
   {
+    "id": "atlas-cycling-journey-8-day",
+    "name": "Atlas Cycling Journey: Deep Valleys & Singletrack",
+    "categories": [
+      "mtb"
+    ],
+    "image": "/assets/images/oukaimeden-ski-resort-enduro-tour.webp",
+    "hero": "/assets/images/oukaimeden-ski-resort-enduro-tour.webp",
+    "description": "Discover the High Atlas on five memorable riding days, descending natural mountain trails, crossing remote passes and linking the villages of Imlil, Ouirgane and Amizmiz.",
+    "lead": "Discover the High Atlas on five memorable riding days, descending natural mountain trails, crossing remote passes and linking the villages of Imlil, Ouirgane and Amizmiz.",
+    "destination": "Imlil, Ouirgane & Amizmiz, High Atlas, Morocco",
+    "duration": "8 days / 7 nights",
+    "difficulty": "Challenging · technical singletrack",
+    "tourType": "Private guided mountain bike adventure",
+    "source": "https://mountain-bike-morocco.com/cycling-trips/trip/atlas-cycling-journey-8-day",
+    "overview": [
+      "Discover the High Atlas on five memorable riding days, descending natural mountain trails, crossing remote passes and linking the villages of Imlil, Ouirgane and Amizmiz.",
+      "Begin with a night in Marrakech, then ride in the Toubkal foothills. The itinerary crosses Tizi n’Addi, Tizi n’Tamatert and Tizi Mzik, passes through the Imnane and Azzaden valleys and finishes with two nights in the Amizmiz area. Return to Marrakech on day seven.",
+      "Especially suited to experienced mountain bikers with sound fitness and confidence on uneven natural trails. Expect loose rock, narrow descents, climbing and a hiking section. The final trail choices and bike transport arrangements depend on the group and local conditions.",
+      "Enjoy two nights in Marrakech, one in Imlil, two in Ouirgane and two near Amizmiz. Mountain accommodation, guided riding and support are planned together; the exact properties, services and route statistics will be confirmed in your personalised proposal.",
+      "Five cycling stages are scheduled on days 2–6. Daily mileage, ascent, descent and the highest riding point are not yet confirmed; request the detailed route plan when enquiring."
+    ],
+    "highlights": [
+      "Five days of high-mountain riding — A varied week of climbs, natural descents and village trails.",
+      "The Imnane and Azzaden valleys — Explore contrasting valleys, stone villages and traditional mountain landscapes.",
+      "Tizi Mzik crossing — Reach the pass on foot before a memorable descent into the Azzaden Valley.",
+      "Ouirgane and Amizmiz singletrack — Combine a shuttle-assisted descent with a point-to-point stage and a day of local riding.",
+      "Mountain hospitality — Stay in small local accommodations and enjoy Moroccan meals on the cycling days."
+    ],
+    "days": [
+      {
+        "day": "Day 01",
+        "title": "Arrival in Marrakech",
+        "place": "Marrakech airport – Medina",
+        "description": "Meet the local team and transfer to your riad. Take time to unpack, check your bike and explore the medina if your flight arrives early. Discuss the mountain stages and equipment with your guide before tomorrow’s departure.",
+        "stats": [
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
+        ],
+        "activities": [
+          "Airport pickup and bike preparation",
+          "Overnight in a Marrakech riad"
+        ],
+        "image": "/assets/images/migrated-marrakech-city-bike-tou.webp"
+      },
+      {
+        "day": "Day 02",
+        "title": "From Oukaïmeden to Imlil via the Imnane Valley",
+        "place": "Oukaïmeden – Tizi n’Addi – Tachedirt – Tizi n’Tamatert – Imlil",
+        "description": "A vehicle brings the group to the high slopes of Oukaïmeden. Pedal up the mountain track towards Tizi n’Addi, then follow the descent towards Tachedirt. Ride along the Imnane Valley, pause for lunch and climb towards Tizi n’Tamatert before riding the final trail into Imlil.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "High mountain access and natural trail descents",
+          "Breakfast, lunch and dinner on riding days",
+          "Riding distance and climbing to be confirmed",
+          "Overnight in Imlil"
+        ],
+        "image": "/assets/images/oukaimeden-ski-resort-enduro-tour.webp"
+      },
+      {
+        "day": "Day 03",
+        "title": "Cross Tizi Mzik and descend through Azzaden",
+        "place": "Imlil – Tizi Mzik – Azzaden – Tizi n’Tacht – Ouirgane",
+        "description": "Walk towards the Tizi Mzik pass for around two hours, with mule transport of suitable bikes arranged in advance. From the saddle, descend into the red-earth Azzaden Valley. A further climb on an old track takes you towards Tizi n’Tacht, before the trails through Tagadirt and on to Ouirgane.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Hiking section and mule assistance to be arranged",
+          "Breakfast, lunch and dinner on riding days",
+          "Riding distance and climbing to be confirmed",
+          "Overnight in Ouirgane"
+        ],
+        "image": "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp"
+      },
+      {
+        "day": "Day 04",
+        "title": "Assif Zegzawen trail descent",
+        "place": "Assif Zegzawen – Ouirgane",
+        "description": "Leave the lodge by vehicle to reach the start of today’s trail in the Assif Zegzawen area. Focus on descending and choosing smooth lines through the natural mountain terrain. Return to Ouirgane for a second evening in the same accommodation.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Vehicle uplift and guided singletrack",
+          "Breakfast, lunch and dinner on riding days",
+          "Riding distance and climbing to be confirmed",
+          "Overnight in Ouirgane"
+        ],
+        "image": "/assets/images/atlas-mountains-singletrack.webp"
+      },
+      {
+        "day": "Day 05",
+        "title": "Mountain trails from Ouirgane to Amizmiz",
+        "place": "Ouirgane – Amizmiz",
+        "description": "Say goodbye to the Ouirgane base and follow a connecting mountain trail towards Amizmiz. The day is about riding through the changing foothills, with the guide choosing the suitable lines between villages. Settle into your next mountain accommodation at the end of the ride.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Point-to-point riding and village trails",
+          "Breakfast, lunch and dinner on riding days",
+          "Riding distance and climbing to be confirmed",
+          "Overnight in the Amizmiz area"
+        ],
+        "image": "/assets/images/singletrack-mtb-atlas-mountains.webp"
+      },
+      {
+        "day": "Day 06",
+        "title": "Explore the Amizmiz trail network",
+        "place": "Amizmiz mountain area",
+        "description": "Spend your final cycling day on a guided exploration of the surrounding hills. Make the most of the varied local singletrack, with the route chosen to suit the group’s energy, technical experience and trail conditions. Enjoy another night in the mountains.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Local singletrack and technical riding",
+          "Breakfast, lunch and dinner on riding days",
+          "Riding distance and climbing to be confirmed",
+          "Overnight in the Amizmiz area"
+        ],
+        "image": "/assets/images/singletrack-biking-morocco.webp"
+      },
+      {
+        "day": "Day 07",
+        "title": "Return to Marrakech and time at leisure",
+        "place": "Amizmiz – Marrakech",
+        "description": "After breakfast, load the bikes and drive back to Marrakech. With the mountain riding complete, enjoy an unhurried afternoon in the city, visit the souks or simply relax at your accommodation. Choose your own evening meal in the medina.",
+        "stats": [
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
+        ],
+        "activities": [
+          "Breakfast",
+          "Return transfer and free afternoon",
+          "Overnight in a Marrakech riad"
+        ],
+        "image": "/assets/images/migrated-marrakech-city-bike-tou.webp"
+      },
+      {
+        "day": "Day 08",
+        "title": "Departure and airport transfer",
+        "place": "Marrakech – airport",
+        "description": "Enjoy breakfast and prepare your bike and luggage. Transfer to Marrakech airport according to your departure schedule. Your High Atlas mountain bike journey ends here.",
+        "stats": [
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
+        ],
+        "activities": [
+          "Breakfast",
+          "Airport transfer"
+        ],
+        "image": "/assets/images/migrated-marrakech-city-bike-tou.webp"
+      }
+    ],
+    "included": [
+      "Seven nights in riads and mountain accommodation, confirmed in the proposal",
+      "Breakfast, lunch and dinner on riding days",
+      "Drinking water and planned refreshments during riding stages",
+      "Local MTB guide and daily route briefings",
+      "Airport transfers, itinerary transport and agreed vehicle assistance",
+      "Luggage transfers and planned pass-crossing assistance"
+    ],
+    "excluded": [
+      "International flights and travel insurance",
+      "Bike and helmet rental unless agreed separately",
+      "Lunches and dinners in Marrakech",
+      "Personal expenses, tips and optional activities"
+    ],
+    "faq": [
+      {
+        "question": "How many days will we actually ride?",
+        "answer": "Five cycling stages are scheduled on days 2–6. Daily mileage, ascent, descent and the highest riding point are not yet confirmed; request the detailed route plan when enquiring."
+      },
+      {
+        "question": "Is this suitable for beginners?",
+        "answer": "Especially suited to experienced mountain bikers with sound fitness and confidence on uneven natural trails. Expect loose rock, narrow descents, climbing and a hiking section. The final trail choices and bike transport arrangements depend on the group and local conditions."
+      },
+      {
+        "question": "Can I use an electric mountain bike?",
+        "answer": "An e-MTB may be possible by prior agreement. Because the Tizi Mzik stage includes hiking and bike transport, discuss the weight, battery and transport logistics with us before booking. MTB and e-MTB rental can be quoted separately, subject to availability."
+      },
+      {
+        "question": "Where will we sleep?",
+        "answer": "Enjoy two nights in Marrakech, one in Imlil, two in Ouirgane and two near Amizmiz. Mountain accommodation, guided riding and support are planned together; the exact properties, services and route statistics will be confirmed in your personalised proposal."
+      },
+      {
+        "question": "When can we take this trip?",
+        "answer": "Ask for a private departure on your preferred dates. High passes depend on snow, weather and trail access, so the guide will review the mountain stages and suitable alternatives before travel."
+      },
+      {
+        "question": "How do I obtain a quote?",
+        "answer": "Send your preferred dates, group size, mountain biking experience and rental needs through the enquiry form. We will prepare a proposal confirming accommodation, support, meal arrangements and price."
+      }
+    ],
+    "gallery": [
+      "/assets/images/oukaimeden-ski-resort-enduro-tour.webp",
+      "/assets/images/toubkal-imlil-enduro-mtb-expedition.webp",
+      "/assets/images/singletrack-mtb-atlas-mountains.webp"
+    ]
+  },
+  {
+    "id": "morocco-gravel-cycling-atlas-to-essaouira-10-day",
+    "name": "Morocco Gravel Cycling: Atlas to Essaouira",
+    "categories": [
+      "gravel"
+    ],
+    "image": "/assets/images/gravel-cycling-morocco-expeditions.webp",
+    "hero": "/assets/images/gravel-cycling-morocco-expeditions.webp",
+    "description": "Ride approximately 500 km across eight stages from Marrakech to Essaouira, linking Agafay, Ouirgane, the Tizi n’Test crossing, Taroudant, argan country and the Atlantic coast.",
+    "lead": "Ride approximately 500 km across eight stages from Marrakech to Essaouira, linking Agafay, Ouirgane, the Tizi n’Test crossing, Taroudant, argan country and the Atlantic coast.",
+    "destination": "Marrakech, High Atlas, Souss Valley & Atlantic Coast, Morocco",
+    "duration": "10 days / 9 nights",
+    "difficulty": "Challenging",
+    "tourType": "Private guided gravel cycling",
+    "source": "https://mountain-bike-morocco.com/cycling-trips/trip/morocco-gravel-cycling-atlas-to-essaouira-10-day",
+    "overview": [
+      "Ride approximately 500 km across eight stages from Marrakech to Essaouira, linking Agafay, Ouirgane, the Tizi n’Test crossing, Taroudant, argan country and the Atlantic coast.",
+      "The route is intended as a point-to-point gravel holiday rather than a mountain bike singletrack expedition. It blends dirt roads, village pistes and paved connecting sections, with accommodation along the way and luggage carried by vehicle.",
+      "Designed for fit, experienced gravel riders comfortable covering 50–75 km on consecutive riding days. Expect sustained mountain climbs, changing surfaces, descents and exposure to wind on the coast. The guide can adapt the programme with the support vehicle when necessary.",
+      "The published stage estimates total 500 km. Elevation gain and exact GPS tracks have not been supplied, so these details will be confirmed with your final route. Distances can change with road access, weather and group ability."
+    ],
+    "highlights": [
+      "Eight gravel riding stages — A planned total of 500 km across varied mountain, valley and coastal terrain.",
+      "Agafay and the High Atlas — From dry desert hills to Ouirgane and the Tizi n’Test mountain crossing.",
+      "The Souss Valley and Taroudant — Discover the walled town, agricultural landscapes and argan country.",
+      "Imsouane and the Atlantic finish — Ride along the coast and finish in the historic port of Essaouira."
+    ],
+    "days": [
+      {
+        "day": "Day 01",
+        "title": "Arrival and preparation in Marrakech",
+        "place": "Marrakech airport – Marrakech",
+        "description": "Meet our team at Marrakech airport and transfer to your accommodation. Prepare your gravel bike and equipment, discuss the stages and practical support arrangements with the guide, and settle in before the first ride.",
+        "stats": [
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
+        ],
+        "activities": [
+          "Dinner",
+          "Airport transfer and gravel bike preparation",
+          "Overnight in Hotel or riad in Marrakech"
+        ]
+      },
+      {
+        "day": "Day 02",
+        "title": "Marrakech to the Agafay stone desert",
+        "place": "Marrakech – Agafay",
+        "description": "Begin the expedition on roads leaving Marrakech for the open countryside. Follow gravel pistes and quieter rural connections into Agafay, where dry hills and expansive views set the tone for the journey. Overnight in a camp or lodge.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance 50 km",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast, lunch and dinner",
+          "Climbing details to be confirmed",
+          "Overnight in Camp or lodge in Agafay"
+        ]
+      },
+      {
+        "day": "Day 03",
+        "title": "From Agafay into the Ouirgane Valley",
+        "place": "Agafay – Ouirgane",
+        "description": "Head south from the dry plateau through the High Atlas foothills. Ride past small mountain settlements, with the terrain becoming greener as you approach Ouirgane. Settle into your valley accommodation after the stage.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance 60 km",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast, lunch and dinner",
+          "Climbing details to be confirmed",
+          "Overnight in Local accommodation in Ouirgane"
+        ]
+      },
+      {
+        "day": "Day 04",
+        "title": "Asni and the Tizi n’Test foothills",
+        "place": "Ouirgane – Asni – Tizi n’Test foothills",
+        "description": "Continue through Asni and rural mountain communities towards the foothills of the Tizi n’Test crossing. Mixed-surface riding and gradual climbs prepare you for the higher pass stage tomorrow. The overnight base is confirmed in the mountain area.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance 55 km",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast, lunch and dinner",
+          "Climbing details to be confirmed",
+          "Overnight in Local accommodation in the High Atlas / Tizi n’Test area"
+        ]
+      },
+      {
+        "day": "Day 05",
+        "title": "Crossing the High Atlas at Tizi n’Test",
+        "place": "Tizi n’Test – High Atlas",
+        "description": "Tackle the principal mountain crossing on a mixture of paved road and rougher sections. Pace the longer climbs, regroup at agreed stops and enjoy the changing mountain panoramas. Vehicle support allows the guide to manage the stage around conditions and group fitness.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance 65 km",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast, lunch and dinner",
+          "Climbing details to be confirmed",
+          "Overnight in Local accommodation in the High Atlas / Tizi n’Test area"
+        ]
+      },
+      {
+        "day": "Day 06",
+        "title": "Descend into the Souss Valley to Taroudant",
+        "place": "Tizi n’Test – Souss Valley – Taroudant",
+        "description": "Leave the high mountain landscape and descend towards the warmer agricultural plain of the Souss Valley. Follow the planned gravel and quiet road connections to Taroudant, a historic town surrounded by earthen walls. Overnight in Taroudant.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance 70 km",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast, lunch and dinner",
+          "Climbing details to be confirmed",
+          "Overnight in Local accommodation in Taroudant"
+        ]
+      },
+      {
+        "day": "Day 07",
+        "title": "Through argan country towards the Atlantic",
+        "place": "Taroudant – Atlantic coastal region",
+        "description": "Ride west through rural communities, argan landscapes and tracks across the Souss region. Leave the mountain backdrop behind as the itinerary heads towards the Atlantic. The exact coastal overnight location is agreed before departure.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance 60 km",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast, lunch and dinner",
+          "Climbing details to be confirmed",
+          "Overnight in Local accommodation in the Atlantic coastal region"
+        ]
+      },
+      {
+        "day": "Day 08",
+        "title": "Atlantic tracks to Imsouane",
+        "place": "Atlantic coastal region – Imsouane",
+        "description": "Follow a mix of coastal pistes, countryside tracks and connecting roads to Imsouane. Sea views and rolling coastal terrain replace the high mountain passes; wind and surface conditions influence the final route. Spend the evening in Imsouane.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance 65 km",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast, lunch and dinner",
+          "Climbing details to be confirmed",
+          "Overnight in Local accommodation in Imsouane"
+        ]
+      },
+      {
+        "day": "Day 09",
+        "title": "Final Atlantic ride to Essaouira",
+        "place": "Imsouane – Essaouira",
+        "description": "Finish with the longest planned stage, following tracks and roads along the Atlantic landscape towards Essaouira. Ride past coastal bluffs and beach scenery before reaching the historic port. Enjoy your final evening beside the ocean.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance 75 km",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast, lunch and dinner",
+          "Climbing details to be confirmed",
+          "Overnight in Local accommodation in Essaouira"
+        ]
+      },
+      {
+        "day": "Day 10",
+        "title": "Essaouira and departure",
+        "place": "Essaouira – agreed departure point",
+        "description": "Enjoy breakfast and, if timing allows, a final look around Essaouira. The trip ends with the agreed onward transfer to Marrakech or another destination confirmed in your booking proposal. No cycling stage is scheduled today.",
+        "stats": [
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
+        ],
+        "activities": [
+          "Breakfast",
+          "Final transfer as agreed"
+        ]
+      }
+    ],
+    "included": [
+      "Nine nights of accommodation along the itinerary",
+      "Meals listed in the daily programme: dinner on arrival, three meals on cycling days and breakfast on departure",
+      "Local gravel cycling guide",
+      "Private itinerary transport and support vehicle on cycling stages",
+      "Luggage transport between overnight accommodations",
+      "Water and basic ride refreshments",
+      "Arrival transfer from Marrakech airport and final transfer from Essaouira as agreed",
+      "Route planning and technical assistance during the tour"
+    ],
+    "excluded": [
+      "International flights",
+      "Personal travel and cycling insurance",
+      "Gravel bike rental, helmet and other equipment unless specifically included in your quote",
+      "Personal cycling clothing, shoes and accessories",
+      "Tips and personal expenses",
+      "Drinks, additional activities and extra nights not included in the final proposal"
+    ],
+    "faq": [
+      {
+        "question": "How many cycling days are there?",
+        "answer": "The ten-day itinerary includes eight riding days, from day 2 to day 9. Days 1 and 10 are arrival and departure days, without scheduled cycling."
+      },
+      {
+        "question": "What riding level is suitable?",
+        "answer": "Designed for fit, experienced gravel riders comfortable covering 50–75 km on consecutive riding days. Expect sustained mountain climbs, changing surfaces, descents and exposure to wind on the coast. The guide can adapt the programme with the support vehicle when necessary."
+      },
+      {
+        "question": "Are the daily distances and elevation gains confirmed?",
+        "answer": "The published stage estimates total 500 km. Elevation gain and exact GPS tracks have not been supplied, so these details will be confirmed with your final route. Distances can change with road access, weather and group ability."
+      },
+      {
+        "question": "Where do we stay along the route?",
+        "answer": "Nine nights are scheduled: Marrakech, Agafay, Ouirgane, two nights in the Tizi n’Test mountain area, Taroudant, the Atlantic coastal region, Imsouane and Essaouira. Exact properties and the coastal stop are agreed in the final proposal."
+      },
+      {
+        "question": "Is there luggage and vehicle support?",
+        "answer": "The suggested supported itinerary includes luggage transport, a support vehicle and technical assistance. Confirm these arrangements, any shortened stages and the final transfer from Essaouira with the team before booking."
+      },
+      {
+        "question": "Can I rent a gravel bike or bring my own?",
+        "answer": "Yes. Gravel bike rental and helmets are available by request rather than automatically included. Discuss frame size, suitable tyres and gearing, and your preferred setup with our team."
+      },
+      {
+        "question": "How much does the tour cost?",
+        "answer": "Request a personalised quote for your group size, dates, bike hire and accommodation preferences. Prices and the final list of included services are confirmed in writing by our team before booking."
+      }
+    ],
+    "gallery": [
+      "/assets/images/gravel-cycling-morocco-expeditions.webp",
+      "/assets/images/gravel-bike-atlas-mountains.webp",
+      "/assets/images/atlantic-coast-cycling-tour-morocco.webp"
+    ]
+  },
+  {
+    "id": "atlas-mountains-e-bike-adventure-5-day",
+    "name": "Atlas Mountains E-Bike Adventure",
+    "categories": [
+      "e-mtb"
+    ],
+    "image": "/assets/images/ebike-team-high-atlas-valley-view.webp",
+    "hero": "/assets/images/ebike-team-high-atlas-valley-view.webp",
+    "description": "Five days of guided electric mountain biking from the Ourika Valley to the rocky Agafay Desert, through Imlil, high mountain passes, the Azzaden Valley, Ouirgane and Amizmiz.",
+    "lead": "Five days of guided electric mountain biking from the Ourika Valley to the rocky Agafay Desert, through Imlil, high mountain passes, the Azzaden Valley, Ouirgane and Amizmiz.",
+    "destination": "High Atlas Mountains, Imlil & Agafay Desert, Morocco",
+    "duration": "5 days / 4 nights",
+    "difficulty": "Beginner to intermediate",
+    "tourType": "Private guided electric mountain biking",
+    "source": "https://mountain-bike-morocco.com/cycling-trips/trip/atlas-mountains-e-bike-adventure-5-day",
+    "overview": [
+      "Five days of guided electric mountain biking from the Ourika Valley to the rocky Agafay Desert, through Imlil, high mountain passes, the Azzaden Valley, Ouirgane and Amizmiz.",
+      "This point-to-point journey combines a loop from Imlil with onward riding through the valleys of the western High Atlas. Expect a mix of mountain tracks, village paths, quieter paved roads, terraced fields and dry foothills. Overnight stays are arranged in local mountain accommodation, with hotel or guesthouse details agreed before booking.",
+      "For groups of 2–12 riders, with an adaptable route suitable for beginner to intermediate mountain bikers. Previous confidence riding a bicycle on uneven surfaces is recommended. Electric assistance helps with long climbs but does not replace handling skills; the guide adapts the route to the group and conditions.",
+      "Meet at your Marrakech accommodation at approximately 09:00 on day 1; the return transfer from Agafay reaches Marrakech around 17:00 on day 5, depending on the pace and conditions. A local guide, private transport and an accompanying support vehicle are included.",
+      "The itinerary does not specify daily kilometres or cumulative climbing. We will confirm distances, elevation gain and detailed tracks with you before departure."
+    ],
+    "highlights": [
+      "Five days on an electric mountain bike — A varied mountain-to-desert route with riding every day.",
+      "Toubkal and the high passes — Enjoy broad views from the Tamatert pass and cross into the Azzaden Valley.",
+      "Amazigh mountain villages — Discover the terraces, olive groves and local hospitality of the High Atlas.",
+      "Ouirgane, Amizmiz and Agafay — Finish with a transition from green valleys to rocky desert hills."
+    ],
+    "days": [
+      {
+        "day": "Day 01",
+        "title": "Ourika Valley to Asni, then Imlil",
+        "place": "Marrakech – Ourika – Tadmamt – Asni / Tahnaout – Imlil",
+        "description": "Leave Marrakech after breakfast at your accommodation and transfer to the Ourika Valley, where your first e-bike stage begins. Ascend towards the Tadmamt pass and pause for lunch, then descend towards Asni or Tahnaout according to the agreed route. Finish riding in the foothills and transfer to Imlil, where you settle into local mountain accommodation for the night.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Private transfer from Marrakech to Ourika",
+          "Lunch",
+          "Support vehicle transfer to Imlil after cycling",
+          "Cycling distance and climbing to be confirmed",
+          "Overnight in Local hotel or guesthouse in Imlil"
+        ]
+      },
+      {
+        "day": "Day 02",
+        "title": "Imlil and the Imenan Valley loop",
+        "place": "Imlil – Tizi n’Tamatert – Imenan Valley – Imlil",
+        "description": "After breakfast, work steadily up the switchbacks from Imlil to Tizi n’Tamatert, whose listed altitude is approximately 2,300 metres. Stop to admire the Toubkal massif and the surrounding high peaks. Depending on the group, descend on off-road tracks or a gentler route into the Imenan Valley, riding past terraced fields and traditional Amazigh villages before returning to Imlil.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed",
+          "High point 2,300 m"
+        ],
+        "activities": [
+          "Breakfast",
+          "Toubkal views from the mountain pass",
+          "Optional off-road descent according to ability",
+          "Cycling distance and climbing to be confirmed",
+          "Overnight in Local hotel or guesthouse in Imlil"
+        ]
+      },
+      {
+        "day": "Day 03",
+        "title": "Across Tizi n’Tacht to Ouirgane",
+        "place": "Imlil – Aït Mizane – Imi Oughlad – Tizi n’Tacht – Azzaden – Ouirgane",
+        "description": "Head out from Imlil through the Aït Mizane Valley towards Imi Oughlad. Climb to the Tizi n’Tacht pass, stopping for lunch with a view of the High Atlas. Descend towards the Azzaden Valley, with its changing rock colours, village trails and riverside scenery. Follow the valley down to Ouirgane, where a local overnight stay awaits.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Breakfast",
+          "Lunch",
+          "Mountain pass crossing and river valley descent",
+          "Cycling distance and climbing to be confirmed",
+          "Overnight in Local accommodation in Ouirgane"
+        ]
+      },
+      {
+        "day": "Day 04",
+        "title": "Ouirgane to Amizmiz via Tizi Ouzla",
+        "place": "Ouirgane – Tizi Ouzla – Amizmiz",
+        "description": "Leave Ouirgane through olive groves and ride towards Tizi Ouzla. Enter the Amizmiz Valley from the higher slopes, linking villages along gently flowing dirt tracks, cultivated fields and dry hillsides. It is a longer riding day through the foothills, with stops chosen to suit the group. Finish in Amizmiz and stay overnight locally.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Olive groves, village tracks and open foothills",
+          "Cycling distance and climbing to be confirmed",
+          "Overnight in Local accommodation in Amizmiz"
+        ]
+      },
+      {
+        "day": "Day 05",
+        "title": "Amizmiz to Agafay and back to Marrakech",
+        "place": "Amizmiz – Agafay Desert – Marrakech",
+        "description": "Begin the final stage with a climb on a paved road overlooking the Atlas Mountains. Visit a mountain village and pause for mint tea, then cross the open plateau for a field-side lunch. Ride on towards the rolling, stony landscape of Agafay, where the cycling adventure ends. Return by private vehicle to Marrakech in the late afternoon.",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "activities": [
+          "Lunch",
+          "Mint tea stop in a village",
+          "Return transfer to Marrakech at the end of the ride",
+          "Cycling distance and climbing to be confirmed"
+        ]
+      }
+    ],
+    "included": [
+      "Private transport from and back to your Marrakech accommodation",
+      "English-speaking cycling guide",
+      "Four nights in hotels or local guesthouses: two in Imlil, one in Ouirgane and one in Amizmiz",
+      "Meals during the cycling itinerary as agreed in the booking proposal",
+      "Support vehicle during the trip"
+    ],
+    "excluded": [
+      "International flights and Marrakech accommodation before or after the tour",
+      "Personal travel and cycling insurance",
+      "Tips, drinks and personal expenses",
+      "Full-suspension electric mountain bike and helmet rental, available separately",
+      "Entrance fees and optional extras unless specifically included in your quote"
+    ],
+    "faq": [
+      {
+        "question": "How many days will I ride?",
+        "answer": "The five-day plan has five riding stages. There are transfers before the first ride and after the last, plus a transfer to Imlil after day one. The final programme can be adapted to weather and group ability."
+      },
+      {
+        "question": "Is the tour suitable for beginners?",
+        "answer": "For groups of 2–12 riders, with an adaptable route suitable for beginner to intermediate mountain bikers. Previous confidence riding a bicycle on uneven surfaces is recommended. Electric assistance helps with long climbs but does not replace handling skills; the guide adapts the route to the group and conditions."
+      },
+      {
+        "question": "Where do we start and finish?",
+        "answer": "Meet at your Marrakech accommodation at approximately 09:00 on day 1; the return transfer from Agafay reaches Marrakech around 17:00 on day 5, depending on the pace and conditions. A local guide, private transport and an accompanying support vehicle are included."
+      },
+      {
+        "question": "What are the accommodation arrangements?",
+        "answer": "Four nights are arranged along the route, with the first two in Imlil, then Ouirgane and Amizmiz. Local Amazigh guesthouses or hotels are selected to suit the group; discuss any requested comfort upgrades with us before booking."
+      },
+      {
+        "question": "Are e-bikes and batteries included?",
+        "answer": "Full-suspension e-bike and helmet hire is available separately. Confirm your frame size, battery capacity, charging arrangements at the overnight stops and any battery transport requirements with the team before booking."
+      },
+      {
+        "question": "What should I pack?",
+        "answer": "Bring cycling shorts with padding, gloves, suitable shoes, breathable jersey, sunglasses, sun protection, water bottles or a hydration pack, rain layers and warm clothing for the mountain passes. A helmet is essential."
+      },
+      {
+        "question": "What are the daily distances and climbs?",
+        "answer": "The itinerary does not specify daily kilometres or cumulative climbing. We will confirm distances, elevation gain and detailed tracks with you before departure."
+      }
+    ],
+    "gallery": [
+      "/assets/images/ebike-team-high-atlas-valley-view.webp",
+      "/assets/images/ouirgane-valley-ebike-tour.webp",
+      "/assets/images/ebike-team-agafay-desert-track.webp"
+    ]
+  },
+  {
+    "id": "atlas-to-desert-mtb-expedition-9-day",
+    "name": "Atlas to Desert MTB Expedition",
+    "categories": [
+      "mtb"
+    ],
+    "image": "/assets/images/atlas-desert-mtb-tour-morocco.webp",
+    "hero": "/assets/images/atlas-to-desert-biking-tour.webp",
+    "description": "Nine days from Marrakech to the Sahara: six guided mountain biking stages through the High Atlas, kasbahs, Saghro and Draa oases, a night among the dunes and a day discovering Marrakech.",
+    "lead": "Nine days from Marrakech to the Sahara: six guided mountain biking stages through the High Atlas, kasbahs, Saghro and Draa oases, a night among the dunes and a day discovering Marrakech.",
+    "destination": "High Atlas, Dadès Valley, Jbel Saghro, Draa Valley & Sahara",
+    "duration": "9 days / 8 nights",
+    "difficulty": "Intermediate",
+    "tourType": "Private guided mountain biking",
+    "source": "https://mountain-bike-morocco.com/cycling-trips/trip/atlas-to-desert-mtb-expedition-9-day",
+    "overview": [
+      "Nine days from Marrakech to the Sahara: six guided mountain biking stages through the High Atlas, kasbahs, Saghro and Draa oases, a night among the dunes and a day discovering Marrakech.",
+      "Six riding stages link historic kasbahs, Amazigh villages, palm groves and the rocky volcanic landscapes of Jbel Saghro. Private vehicle transfers connect the riding sections; the desert night includes a short dromedary ride to camp.",
+      "Designed for 2–12 riders with previous off-road cycling experience. The planned itinerary can be adapted for the group and local conditions. Confirm equipment, dates and daily route details with our team before booking.",
+      "Daily cycling distances and elevation gains are not specified in the reference itinerary. We confirm these figures and the final tracks with your group before departure."
+    ],
+    "highlights": [
+      "High Atlas and Ounila Valley — Start riding at Telouet and follow historic village tracks to Aït Benhaddou.",
+      "Kasbahs and palm groves — Discover Aït Benhaddou, Skoura and the traditional architecture of southern Morocco.",
+      "Jbel Saghro mountain crossing — Cycle through the Dadès and over a Saghro pass towards N’Kob.",
+      "Sahara night and Draa oases — Ride via Zagora, reach a dune camp by dromedary and finish among the Draa palm groves.",
+      "A day in Marrakech — Finish with a guided cultural day in the Medina before your departure."
+    ],
+    "days": [
+      {
+        "day": "Day 01",
+        "title": "Arrival in Marrakech",
+        "place": "Marrakech airport – Medina",
+        "stats": [
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
+        ],
+        "description": "Meet our team on arrival at Marrakech airport. A private transfer takes you to your hotel or riad in the Medina. Settle in, prepare for the forthcoming cycling stages and enjoy the city at your own pace. No ride is scheduled today.",
+        "activities": [
+          "Airport welcome and transfer",
+          "Overnight in Marrakech hotel or riad"
+        ]
+      },
+      {
+        "day": "Day 02",
+        "title": "Telouet and the Ounila Valley",
+        "place": "Marrakech – Tizi n’Tichka – Telouet – Aït Benhaddou",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "description": "Travel by support vehicle from Marrakech across the Tizi n’Tichka pass to Telouet, where we visit the historic Glaoui kasbah. Start cycling at Telouet, following the Ounila Valley through small Amazigh settlements towards the fortified village of Aït Benhaddou. Spend the night near its earthen walls.",
+        "activities": [
+          "Kasbah Telouet visit",
+          "Mountain pass by vehicle; cycling starts at Telouet",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Aït Benhaddou"
+        ]
+      },
+      {
+        "day": "Day 03",
+        "title": "Aït Benhaddou to the Skoura oasis",
+        "place": "Aït Benhaddou – Ghassate – Skoura",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "description": "Spend the morning exploring the UNESCO-listed ksar of Aït Benhaddou, renowned for its traditional earthen architecture and film locations. Transfer a short distance to Ghassate, then ride dirt tracks across a stony desert into Skoura’s lush palm grove. Discover its irrigation landscapes and visit Kasbah Amridil.",
+        "activities": [
+          "UNESCO heritage visit",
+          "Kasbah Amridil visit",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Skoura"
+        ]
+      },
+      {
+        "day": "Day 04",
+        "title": "Valley of Roses and Dadès Gorge",
+        "place": "Skoura – Taslmante – Boutgherar – Kelaat M’Gouna – Aït Youl",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "description": "Leave Skoura along the remote Taslmante Valley towards Boutgherar and the Kelaat M’Gouna region. See the cave dwellings associated with local nomadic communities; tea with a family may be possible if they welcome a visit. Continue towards the Dadès Gorge and stay in Aït Youl.",
+        "activities": [
+          "Remote valleys and traditional villages",
+          "Local encounters subject to invitation",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Aït Youl"
+        ]
+      },
+      {
+        "day": "Day 05",
+        "title": "Crossing Jbel Saghro to N’Kob",
+        "place": "Dadès Valley – Tizi n’Tzazert – N’Kob",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed",
+          "High point 2,200 m"
+        ],
+        "description": "Ride from the Dadès Valley into the rugged Jbel Saghro mountains. Climb towards the Tizi n’Tzazert pass, approximately 2,200 metres according to the planned itinerary, before descending through rocky terrain towards N’Kob. Finish among the oasis town’s kasbahs and palm groves.",
+        "activities": [
+          "Mountain pass and rocky tracks",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in N’Kob"
+        ]
+      },
+      {
+        "day": "Day 06",
+        "title": "Draa Valley, Zagora and the dunes",
+        "place": "N’Kob – Zagora – Sahara camp",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "description": "Follow gravel tracks out of N’Kob through rocky landscapes, contrasting riverside cultivation with dry desert terrain. After lunch, pause in Zagora, once an important caravan town. Continue south by vehicle and exchange the bikes for a short dromedary ride into the dunes. Spend the night at a desert camp.",
+        "activities": [
+          "Lunch",
+          "Zagora stop and dromedary ride",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Desert camp among the dunes"
+        ]
+      },
+      {
+        "day": "Day 07",
+        "title": "Final oasis ride and return to Marrakech",
+        "place": "Draa Valley – Agdz – Ouarzazate – Marrakech",
+        "stats": [
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
+        ],
+        "description": "Enjoy the final cycling stage through the Draa Valley, linking oasis villages among date palms and fields towards Agdz. After lunch, leave the bicycles behind and travel by vehicle via Ouarzazate and the High Atlas to Marrakech. Return to your hotel or riad for the evening.",
+        "activities": [
+          "Lunch",
+          "Return transfer after the final ride",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Marrakech hotel or riad"
+        ]
+      },
+      {
+        "day": "Day 08",
+        "title": "Discover Marrakech without the bike",
+        "place": "Marrakech Medina",
+        "stats": [
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
+        ],
+        "description": "Leave the bikes behind for a guided day in Marrakech. Discover a historic palace, the Saadian Tombs, the exterior of the Koutoubia mosque and lively Jemaa el-Fna. Explore the Medina’s souks, with their spices, rugs, ceramics and leather workshops. Spend your final evening in the city.",
+        "activities": [
+          "Guided cultural visit",
+          "Overnight in Marrakech hotel or riad"
+        ]
+      },
+      {
+        "day": "Day 09",
+        "title": "Departure from Marrakech",
+        "place": "Marrakech – airport",
+        "stats": [
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
+        ],
+        "description": "Enjoy breakfast at the riad. If your flight schedule allows, return to the souks or enjoy a final stroll before your private airport transfer. The tour ends in Marrakech. No cycling is planned.",
+        "activities": [
+          "Breakfast",
+          "Transfer timed to your flight"
+        ]
+      }
+    ],
+    "included": [
+      "Arrival and departure airport transfers in Marrakech",
+      "Private transport for the itinerary and accompanying support vehicle",
+      "English-speaking cycling guide",
+      "Accommodation along the route in hotels, riads or local lodgings",
+      "One night in a desert camp with breakfast",
+      "Meals during the cycling journey as specified in the confirmed programme; Marrakech meals excluded except included breakfasts",
+      "Marrakech hotel or riad with breakfast; confirm coverage of all three scheduled Marrakech nights in your quote"
+    ],
+    "excluded": [
+      "International flights",
+      "Personal travel and cycling insurance",
+      "Tips, drinks and personal expenses",
+      "Meals in Marrakech other than included breakfasts",
+      "Entrance fees and optional extras unless confirmed in your quote",
+      "Full-suspension mountain bike and helmet rental, available separately"
+    ],
+    "faq": [
+      {
+        "question": "How many riding days are planned?",
+        "answer": "Six riding stages are scheduled, from day 2 through day 7. The arrival and departure days are non-riding days."
+      },
+      {
+        "question": "What level and group size is this tour for?",
+        "answer": "Designed for 2–12 riders with previous off-road cycling experience. The planned itinerary can be adapted for the group and local conditions. Confirm equipment, dates and daily route details with our team before booking."
+      },
+      {
+        "question": "Are daily distances and elevation gains available?",
+        "answer": "Daily cycling distances and elevation gains are not specified in the reference itinerary. We confirm these figures and the final tracks with your group before departure."
+      },
+      {
+        "question": "Will we ride deep sand dunes?",
+        "answer": "The desert camp is reached by vehicle and a short dromedary ride, rather than a planned bike ride across deep dunes. Other stages use mountain and oasis tracks."
+      },
+      {
+        "question": "What should I pack?",
+        "answer": "Bring padded cycling shorts, gloves, suitable shoes, sunglasses, sun protection, water bottles, breathable layers and a rain jacket. Pack warmer layers for mountain passes and desert evenings. A helmet is essential; confirm rental and sizing in advance."
+      },
+      {
+        "question": "Where does the journey start and finish?",
+        "answer": "The tour starts and finishes in Marrakech, with airport transfers arranged around the agreed travel details. The first riding stage begins in Telouet on day 2."
+      },
+      {
+        "question": "Can I rent a mountain bike?",
+        "answer": "Full-suspension mountain bike and helmet rental, available separately"
+      },
+      {
+        "question": "How are the Marrakech nights arranged?",
+        "answer": "The nine-day schedule places nights 1, 7 and 8 in Marrakech. Our team will confirm all eight overnight stays, including the three Marrakech nights, in the written booking proposal."
+      }
+    ],
+    "gallery": [
+      "/assets/images/atlas-to-desert-biking-tour.webp",
+      "/assets/images/mtb-morocco-saghro.webp",
+      "/assets/images/mtb-morocco-valley-of-the-draa-8.webp"
+    ]
+  },
+  {
     "id": "atlas-singletrack-mountain-bike-tour-6-day",
     "name": "Atlas Singletrack Mountain Bike Tour",
     "categories": [
@@ -7709,232 +8561,209 @@
     ],
     "image": "/assets/images/south-ebike-tourmorocco.webp",
     "hero": "/assets/images/south-morocco-cycling-tour.webp",
-    "description": "Discover the landscapes of southern Morocco on an eight-day private E-bike adventure through mountain scenery, traditional villages, open valleys and distinctive southern landscapes.",
-    "lead": "8 days of cycling through Atlas region and southern landscapes.",
-    "destination": "Southern Morocco",
+    "description": "Eight days exploring southern Morocco by electric mountain bike, with six riding stages from Telouet to the Draa Valley, Saghro mountain tracks and a night in a Sahara desert camp.",
+    "lead": "Eight days exploring southern Morocco by electric mountain bike, with six riding stages from Telouet to the Draa Valley, Saghro mountain tracks and a night in a Sahara desert camp.",
+    "destination": "High Atlas, Dadès Valley, Jbel Saghro, Draa Valley & Sahara",
     "duration": "8 days / 7 nights",
-    "difficulty": "Adapted to rider experience and confirmed route",
-    "tourType": "Private E-bike adventure",
+    "difficulty": "Intermediate",
+    "tourType": "Private guided electric mountain biking",
     "source": "https://mountain-bike-morocco.com/cycling-trips/trip/south-morocco-e-bike-tour-8-day",
     "overview": [
-      "The South Morocco E-Bike Tour is an eight-day private cycling journey designed to explore the varied landscapes beyond Marrakech and the Atlas region.",
-      "Travel through selected mountain and rural areas, discover traditional settlements and experience the distinctive scenery of southern Morocco along the way.",
-      "The final route, riding distances, elevation and overnight locations are confirmed during trip planning according to your experience, travel dates and actual riding conditions."
+      "Eight days exploring southern Morocco by electric mountain bike, with six riding stages from Telouet to the Draa Valley, Saghro mountain tracks and a night in a Sahara desert camp.",
+      "Six riding stages link historic kasbahs, Amazigh villages, palm groves and the rocky volcanic landscapes of Jbel Saghro. Private vehicle transfers connect the riding sections; the desert night includes a short dromedary ride to camp.",
+      "Designed for 2–12 riders with previous off-road cycling experience. The planned itinerary can be adapted for the group and local conditions. Confirm equipment, dates and daily route details with our team before booking.",
+      "Daily cycling distances and elevation gains are not specified in the reference itinerary. We confirm these figures and the final tracks with your group before departure."
     ],
     "highlights": [
-      "Discover Southern Morocco — Explore the changing landscapes of southern Morocco, from mountain scenery and rural valleys to open and dramatic desert environments.",
-      "Ride Through Traditional Villages — Discover rural settlements, traditional architecture and the landscapes surrounding communities along the proposed route.",
-      "Explore Valleys and Desert Scenery — Experience the contrast between mountain environments, dry valleys and the distinctive landscapes of southern Morocco.",
-      "Eight Days of E-Bike Adventure — Enjoy a multi-day private cycling experience with a route and riding stages discussed according to your group's ability."
+      "High Atlas and Ounila Valley — Start riding at Telouet and follow historic village tracks to Aït Benhaddou.",
+      "Kasbahs and palm groves — Discover Aït Benhaddou, Skoura and the traditional architecture of southern Morocco.",
+      "Jbel Saghro mountain crossing — Cycle through the Dadès and over a Saghro pass towards N’Kob.",
+      "Sahara night and Draa oases — Ride via Zagora, reach a dune camp by dromedary and finish among the Draa palm groves.",
+      "Electric mountain biking — Your guide helps plan assistance settings and charging for the agreed mountain stages."
     ],
     "days": [
       {
         "day": "Day 01",
-        "title": "Arrival in Marrakech and Tour Preparation",
-        "place": "Marrakech",
+        "title": "Arrival in Marrakech",
+        "place": "Marrakech airport – Medina",
         "stats": [
-          "Ride distance0 km",
-          "Elevation gain0 m"
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
         ],
-        "description": "Arrive in Marrakech and meet the local team. The first day is dedicated to preparing for your eight-day E-bike adventure through southern Morocco. Review the proposed route, discuss your cycling experience and check the available bicycles and equipment. The team will explain the planned stages and confirm the practical arrangements before departure. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
+        "description": "Meet our team on arrival at Marrakech airport. A private transfer takes you to your hotel or riad in the Medina. Settle in, prepare for the forthcoming cycling stages and enjoy the city at your own pace. No ride is scheduled today.",
         "activities": [
-          "Arrival and welcome in Marrakech",
-          "Meet the local cycling team",
-          "Review bicycle sizes and equipment",
-          "Discuss the proposed route and daily stages"
-        ],
-        "image": "/assets/images/southern-ebike-cycling-expeditions.webp"
+          "Airport welcome and transfer",
+          "Overnight in Marrakech hotel or riad"
+        ]
       },
       {
         "day": "Day 02",
-        "title": "Marrakech Towards the Atlas Mountains",
-        "place": "Marrakech – Atlas region",
+        "title": "Telouet and the Ounila Valley",
+        "place": "Marrakech – Tizi n’Tichka – Telouet – Aït Benhaddou",
         "stats": [
-          "Ride distance≈ 33–52 km",
-          "Elevation gain≈ 650–1300 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
         ],
-        "description": "Leave Marrakech and travel towards the Atlas Mountains. Begin discovering the mountain environment on a selected cycling route, with time to become familiar with the E-bike and its electric assistance. The route and riding distance are selected according to the confirmed itinerary, current conditions and the group's cycling experience. Settle into the rhythm of the route and use the first climb to find a steady pace. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+        "description": "Travel by support vehicle from Marrakech across the Tizi n’Tichka pass to Telouet, where we visit the historic Glaoui kasbah. Start cycling at Telouet, following the Ounila Valley through small Amazigh settlements towards the fortified village of Aït Benhaddou. Spend the night near its earthen walls.",
         "activities": [
-          "Travel towards the Atlas mountain region",
-          "Prepare and adjust the bicycles",
-          "Begin the mountain cycling journey",
-          "Enjoy views across the surrounding landscape"
-        ],
-        "image": "/assets/images/ebike-tour-atlas-mountains-morocco.webp"
+          "Kasbah Telouet visit",
+          "Mountain pass by vehicle; cycling starts at Telouet",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Aït Benhaddou"
+        ]
       },
       {
         "day": "Day 03",
-        "title": "Cycling Through Mountain Valleys and Villages",
-        "place": "Atlas Mountains",
+        "title": "Aït Benhaddou to the Skoura oasis",
+        "place": "Aït Benhaddou – Ghassate – Skoura",
         "stats": [
-          "Ride distance≈ 36–55 km",
-          "Elevation gain≈ 730–1380 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
         ],
-        "description": "Continue through the Atlas region, discovering mountain valleys and rural landscapes by E-bike. Depending on the route selected, the stage may include quiet roads, rural tracks and suitable mountain sections. Enjoy scenic stops and opportunities to discover traditional villages along the way. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+        "description": "Spend the morning exploring the UNESCO-listed ksar of Aït Benhaddou, renowned for its traditional earthen architecture and film locations. Transfer a short distance to Ghassate, then ride dirt tracks across a stony desert into Skoura’s lush palm grove. Discover its irrigation landscapes and visit Kasbah Amridil.",
         "activities": [
-          "Ride through selected mountain routes",
-          "Discover rural valleys and traditional villages",
-          "Enjoy scenic stops along the journey",
-          "Continue towards the next overnight location"
-        ],
-        "image": "/assets/images/ouirgane-valley-ebike-tour.webp"
+          "UNESCO heritage visit",
+          "Kasbah Amridil visit",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Skoura"
+        ]
       },
       {
         "day": "Day 04",
-        "title": "Journey Towards Southern Morocco",
-        "place": "Atlas region – Southern Morocco",
+        "title": "Valley of Roses and Dadès Gorge",
+        "place": "Skoura – Taslmante – Boutgherar – Kelaat M’Gouna – Aït Youl",
         "stats": [
-          "Ride distance≈ 30–49 km",
-          "Elevation gain≈ 570–1220 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
         ],
-        "description": "Continue the journey towards the landscapes of southern Morocco. The scenery gradually changes as the route moves away from the higher mountain environment towards more open valleys and drier landscapes. The exact cycling sections and any transfers depend on the final route and overnight arrangements. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+        "description": "Leave Skoura along the remote Taslmante Valley towards Boutgherar and the Kelaat M’Gouna region. See the cave dwellings associated with local nomadic communities; tea with a family may be possible if they welcome a visit. Continue towards the Dadès Gorge and stay in Aït Youl.",
         "activities": [
-          "Continue towards southern Morocco",
-          "Discover changing rural landscapes",
-          "Follow the confirmed cycling route",
-          "Overnight according to the final itinerary"
-        ],
-        "image": "/assets/images/south-morocco-cycling-expedition.webp"
+          "Remote valleys and traditional villages",
+          "Local encounters subject to invitation",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Aït Youl"
+        ]
       },
       {
         "day": "Day 05",
-        "title": "Explore Southern Valleys and Rural Landscapes",
-        "place": "Southern Morocco",
+        "title": "Crossing Jbel Saghro to N’Kob",
+        "place": "Dadès Valley – Tizi n’Tzazert – N’Kob",
         "stats": [
-          "Ride distance≈ 33–52 km",
-          "Elevation gain≈ 650–1300 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed",
+          "High point 2,200 m"
         ],
-        "description": "Discover the landscapes of southern Morocco on a selected E-bike stage. Depending on the confirmed programme, the route may include quiet rural roads, valley tracks and scenic sections through the countryside. Enjoy time to appreciate the changing scenery and the character of the region. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+        "description": "Ride from the Dadès Valley into the rugged Jbel Saghro mountains. Climb towards the Tizi n’Tzazert pass, approximately 2,200 metres according to the planned itinerary, before descending through rocky terrain towards N’Kob. Finish among the oasis town’s kasbahs and palm groves.",
         "activities": [
-          "Explore selected rural cycling routes",
-          "Discover southern valleys and open landscapes",
-          "Enjoy stops along the route",
-          "Continue to the agreed overnight location"
-        ],
-        "image": "/assets/images/atlas-desert-cycling-tour.webp"
+          "Mountain pass and rocky tracks",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in N’Kob"
+        ]
       },
       {
         "day": "Day 06",
-        "title": "Desert Landscapes and Traditional Settlements",
-        "place": "Southern Morocco",
+        "title": "Draa Valley, Zagora and the dunes",
+        "place": "N’Kob – Zagora – Sahara camp",
         "stats": [
-          "Ride distance≈ 36–55 km",
-          "Elevation gain≈ 730–1380 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
         ],
-        "description": "Continue through the distinctive landscapes of southern Morocco, where dry valleys, open terrain and traditional settlements create a different atmosphere from the Atlas stages. The exact riding route is selected according to surface conditions, weather and the group's experience. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+        "description": "Follow gravel tracks out of N’Kob through rocky landscapes, contrasting riverside cultivation with dry desert terrain. After lunch, pause in Zagora, once an important caravan town. Continue south by vehicle and exchange the bikes for a short dromedary ride into the dunes. Spend the night at a desert camp.",
         "activities": [
-          "Discover the region's open landscapes",
-          "Ride selected suitable tracks and roads",
-          "Explore traditional settlements along the route",
-          "Enjoy the scenery of southern Morocco"
-        ],
-        "image": "/assets/images/sahara-desert-ebike-expeditions.webp"
+          "Lunch",
+          "Zagora stop and dromedary ride",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Desert camp among the dunes"
+        ]
       },
       {
         "day": "Day 07",
-        "title": "Final Southern Morocco Cycling Experience",
-        "place": "Southern Morocco",
+        "title": "Final oasis ride and return to Marrakech",
+        "place": "Draa Valley – Agdz – Ouarzazate – Marrakech",
         "stats": [
-          "Ride distance≈ 30–49 km",
-          "Elevation gain≈ 570–1220 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
         ],
-        "description": "Enjoy another day exploring the landscapes of southern Morocco by E-bike. The final cycling stage can be adapted to the group's preferred pace and riding ability. Take time for scenic stops and enjoy the final part of this private journey before the return arrangements. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+        "description": "Enjoy the final cycling stage through the Draa Valley, linking oasis villages among date palms and fields towards Agdz. After lunch, leave the bicycles behind and travel by vehicle via Ouarzazate and the High Atlas to Marrakech. Return to your hotel or riad for the evening.",
         "activities": [
-          "Enjoy the final planned cycling stage",
-          "Explore selected countryside routes",
-          "Take time for photographs and scenic stops",
-          "Prepare for the return journey"
-        ],
-        "image": "/assets/images/south-ebike-tourmorocco.webp"
+          "Lunch",
+          "Return transfer after the final ride",
+          "Planned cycling; distance and climbing to be confirmed",
+          "Overnight in Marrakech hotel or riad"
+        ]
       },
       {
         "day": "Day 08",
-        "title": "Return Journey to Marrakech",
-        "place": "Southern Morocco – Marrakech",
+        "title": "Departure from Marrakech",
+        "place": "Marrakech – airport",
         "stats": [
-          "Ride distance≈ 33–52 km",
-          "Elevation gain≈ 650–1300 m"
+          "Ride distance 0 km",
+          "Elevation gain 0 m"
         ],
-        "description": "Enjoy breakfast and the final moments of your southern Morocco adventure. Depending on the confirmed programme, the day is dedicated to the return journey to Marrakech or your agreed onward arrangements. The eight-day private E-bike tour concludes according to the transfer plan confirmed before departure. Build toward the final scenic section, then regroup before the planned finish or transfer. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+        "description": "Enjoy breakfast at the riad. If your flight schedule allows, return to the souks or enjoy a final stroll before your private airport transfer. The tour ends in Marrakech. No cycling is planned.",
         "activities": [
-          "Breakfast and final preparations",
-          "Check-out from the accommodation",
-          "Return transfer according to the agreed plan",
-          "End of the eight-day journey"
-        ],
-        "image": "/assets/images/south-morocco-cycling-tours.webp"
+          "Breakfast",
+          "Transfer timed to your flight"
+        ]
       }
     ],
     "included": [
-      "Trip planning and route coordination",
-      "Local cycling guide as agreed in your itinerary",
-      "Accommodation specified in your final proposal",
-      "Meals explicitly listed in your confirmed itinerary",
-      "E-bike rental if specifically included",
-      "Helmet and cycling equipment arrangements as confirmed",
-      "Support vehicle and transfers specified in your proposal"
+      "Arrival and departure airport transfers in Marrakech",
+      "Private transport for the itinerary and accompanying support vehicle",
+      "English-speaking cycling guide",
+      "Accommodation along the route in hotels, riads or local lodgings",
+      "One night in a desert camp with breakfast",
+      "Meals during the cycling journey as specified in the confirmed programme; Marrakech meals excluded except included breakfasts",
+      "Two nights in Marrakech with breakfast"
     ],
     "excluded": [
       "International flights",
-      "Travel insurance and emergency assistance cover",
-      "E-bike rental unless agreed in your proposal",
-      "Personal cycling equipment and clothing",
-      "Meals and drinks not specified in the itinerary",
-      "Personal expenses and tips",
-      "Additional nights and transfers not included in your proposal"
+      "Personal travel and cycling insurance",
+      "Tips, drinks and personal expenses",
+      "Meals in Marrakech other than included breakfasts",
+      "Entrance fees and optional extras unless confirmed in your quote",
+      "Full-suspension electric mountain bike and helmet rental, available separately"
     ],
     "faq": [
       {
-        "question": "How long is the South Morocco E-Bike Tour?",
-        "answer": "The tour is planned over eight days and seven nights, starting in Marrakech and exploring selected mountain and southern Moroccan landscapes."
+        "question": "How many riding days are planned?",
+        "answer": "Six riding stages are scheduled, from day 2 through day 7. The arrival and departure days are non-riding days."
       },
       {
-        "question": "Where does the tour start?",
-        "answer": "The journey starts in Marrakech. Meeting arrangements, bicycle preparation and departure details are confirmed before the trip."
+        "question": "What level and group size is this tour for?",
+        "answer": "Designed for 2–12 riders with previous off-road cycling experience. The planned itinerary can be adapted for the group and local conditions. Confirm equipment, dates and daily route details with our team before booking."
       },
       {
-        "question": "Where does the tour finish?",
-        "answer": "The proposed journey returns to Marrakech on the eighth day. The exact return arrangements are confirmed in the final itinerary."
+        "question": "Are daily distances and elevation gains available?",
+        "answer": "Daily cycling distances and elevation gains are not specified in the reference itinerary. We confirm these figures and the final tracks with your group before departure."
       },
       {
-        "question": "Is this tour suitable for beginners?",
-        "answer": "Previous cycling experience is recommended. Suitability depends on the selected terrain, daily distances and each rider's experience and fitness."
+        "question": "Will we ride deep sand dunes?",
+        "answer": "The desert camp is reached by vehicle and a short dromedary ride, rather than a planned bike ride across deep dunes. Other stages use mountain and oasis tracks."
       },
       {
-        "question": "Are daily distances and elevation figures fixed?",
-        "answer": "No fixed distances or elevation figures are promised on this page. They depend on the selected route, confirmed overnight locations and actual riding conditions. The daily stages should be discussed and confirmed before booking."
+        "question": "What should I pack?",
+        "answer": "Bring padded cycling shorts, gloves, suitable shoes, sunglasses, sun protection, water bottles, breathable layers and a rain jacket. Pack warmer layers for mountain passes and desert evenings. A helmet is essential; confirm rental and sizing in advance."
       },
       {
-        "question": "Can I use an electric mountain bike?",
-        "answer": "The tour is designed around E-bike cycling. Bicycle model, frame size, battery capacity and availability must be confirmed for your travel dates before the booking is finalised."
+        "question": "Where does the journey start and finish?",
+        "answer": "The tour starts and finishes in Marrakech, with airport transfers arranged around the agreed travel details. The first riding stage begins in Telouet on day 2."
       },
       {
-        "question": "What type of terrain should I expect?",
-        "answer": "The journey may include selected paved roads, rural tracks and suitable off-road sections. Exact surfaces and technical demands depend on the route agreed for your tour."
-      },
-      {
-        "question": "What is included in the tour?",
-        "answer": "Inclusions depend on your confirmed proposal. Accommodation, guiding, bicycle rental, meals, transfers and support services should be clearly listed before you confirm your booking."
-      },
-      {
-        "question": "What is the best time to do this tour?",
-        "answer": "Spring and autumn are generally suitable periods for cycling in Morocco. Conditions vary between mountain and southern regions, so travel dates and the route should be considered together."
-      },
-      {
-        "question": "Can the itinerary be customised?",
-        "answer": "The private itinerary can be discussed around your travel dates, cycling experience, preferred riding style and practical requirements. The final route and services are agreed before booking."
+        "question": "Is the e-bike included and how is charging arranged?",
+        "answer": "Full-suspension e-bike hire with a helmet is quoted separately. Confirm your size, battery requirements and charging plan for the overnight stops, including the desert stage, with our team before departure."
       }
     ],
     "gallery": [
       "/assets/images/south-morocco-cycling-tour.webp",
-      "/assets/images/south-ebike-tourmorocco.webp",
-      "/assets/images/southern-ebike-cycling-expeditions.webp",
-      "/assets/images/ebike-tour-atlas-mountains-morocco.webp",
-      "/assets/images/ouirgane-valley-ebike-tour.webp",
-      "/assets/images/south-morocco-cycling-expedition.webp",
-      "/assets/images/atlas-desert-cycling-tour.webp",
-      "/assets/images/sahara-desert-ebike-expeditions.webp",
-      "/assets/images/south-morocco-cycling-tours.webp"
+      "/assets/images/saghro-morocco-e-bike-tour.webp",
+      "/assets/images/sahara-desert-ebike-expeditions.webp"
     ]
   },
   {
@@ -11244,99 +12073,109 @@
     ],
     "image": "/assets/images/gravel-biking-atlas-morocco.webp",
     "hero": "/assets/images/gravel-biking-atlas-morocco.webp",
-    "description": "3-day of gravel riding through the Asni, Taha and Ourika valleys, with Marrakech as your gateway to the High Atlas.",
-    "lead": "3 days · guided gravel cycling in Morocco",
-    "destination": "Asni, Taha and Ourika valleys",
-    "duration": "3 days",
-    "difficulty": "Intermediate · route dependent",
-    "tourType": "Guided gravel cycling",
+    "description": "Three guided gravel riding days in the Asni, Taha and Ourika valleys, with mountain foothills, striking red rock landscapes, cultivated terraces and forest tracks.",
+    "lead": "Three guided gravel riding days in the Asni, Taha and Ourika valleys, with mountain foothills, striking red rock landscapes, cultivated terraces and forest tracks.",
+    "destination": "Asni, Taha & Ourika valleys, High Atlas, Morocco",
+    "duration": "3 days / 2 nights",
+    "difficulty": "Intermediate",
+    "tourType": "Private guided gravel cycling",
     "source": "https://mountain-bike-morocco.com/cycling-trips/trip/atlas-mountains-gravel-experience-3-day",
     "overview": [
-      "This 3-day gravel experience links three distinct Atlas valleys: Asni, Taha and Ourika. Expect a changing mix of quiet paved roads and selected gravel tracks, with mountain views, terraced fields and Amazigh villages shaping the ride. The route concept follows the Three Valleys experience; final stage choices depend on current conditions and the group’s riding level.",
-      "The reference itinerary describes three riding days in the Asni, Taha and Ourika valleys but does not publish verified stage distances or elevation figures. The distances and climbing below are therefore provisional planning estimates for discussion, not official route data or measured GPX statistics. We will confirm the actual route, support and accommodation with you before travel.",
-      "The suggested trip starts and finishes in Marrakech and is best suited to riders comfortable with mixed surfaces and consecutive days in hilly terrain. Tell us your dates, bike setup and preferred pace so the guide can adjust the daily stages."
+      "Three guided gravel riding days in the Asni, Taha and Ourika valleys, with mountain foothills, striking red rock landscapes, cultivated terraces and forest tracks.",
+      "Start from Marrakech and explore three different mountain environments over a short break. The suggested package includes local guiding, two nights, daily transport and support, refreshments and meals during the riding days; specific properties, routes and transfers are agreed in your quote.",
+      "An intermediate gravel adventure for riders comfortable with uneven tracks and three successive days in rolling mountain terrain. The guide adapts the route, pace and climbing to the group; the final itinerary is agreed before departure.",
+      "The three-day itinerary identifies the valleys but does not publish verified daily distances or elevation gains. These are left unconfirmed until the guide supplies the agreed routes. The precise location of the Taha Valley stage and both overnight stops will also be confirmed."
     ],
     "highlights": [
-      "Three Atlas valleys — Explore the distinct landscapes of Asni, Taha and Ourika over a compact multi-day ride.",
-      "Mixed-surface riding — Combine quiet roads with selected gravel tracks suited to the group and current conditions.",
-      "A guided mountain escape — Ride with local route planning and time for village, landscape and refreshment stops.",
-      "Flexible daily stages — Discuss distance, climbing and support before the final route is confirmed."
+      "Three distinct valleys — Explore Asni, Taha and Ourika on consecutive guided gravel stages.",
+      "Mountain landscapes — Pistes through red hills, cultivated terraces and woodland.",
+      "Supported gravel escape — Local guiding, vehicle support and overnight arrangements for a compact adventure."
     ],
     "days": [
       {
-        "day": "Day 1",
-        "title": "Marrakech to Asni valley",
-        "place": "Marrakech · Asni valley",
+        "day": "Day 01",
+        "title": "Asni Valley and the Atlas foothills",
+        "place": "Marrakech – Asni Valley",
+        "description": "A short vehicle transfer from Marrakech brings the group into the Atlas foothills. Start the first gravel ride in the Asni Valley with views of the higher mountains, small villages and rural roads. Use the opening stage to settle into the bike and riding rhythm.",
         "stats": [
-          "Ride distance≈ 38 km",
-          "Elevation gain≈ 650 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
         ],
-        "description": "Transfer from Marrakech towards Asni, then begin with a steady ride into the foothills. Quiet valley roads and selected gravel lanes lead past cultivated terraces and small settlements, with time to settle into the bike and the terrain. The exact start point and route loop are adjusted to the group and local conditions.",
         "activities": [
-          "Bike and route briefing before the ride",
-          "Ride quiet roads and suitable gravel tracks",
-          "Stop in the valley for refreshments",
-          "Overnight near Asni or the agreed valley base"
+          "Breakfast, lunch and dinner",
+          "Overnight lodging arranged in the final proposal",
+          "Riding distance and climbing to be confirmed"
         ],
         "image": "/assets/images/atlas-mountains-cycling-tour-morocco.webp"
       },
       {
-        "day": "Day 2",
-        "title": "Taha valley and mountain tracks",
-        "place": "Taha valley · High Atlas",
+        "day": "Day 02",
+        "title": "Taha Valley and remote mountain tracks",
+        "place": "Taha Valley – High Atlas",
+        "description": "The second stage explores the Taha Valley area, with rising tracks, red rock formations, fertile valley floors and wooded slopes. The guide selects suitable paths through the rugged landscapes according to access and the riding group. Continue to the agreed overnight base.",
         "stats": [
-          "Ride distance≈ 42 km",
-          "Elevation gain≈ 900 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
         ],
-        "description": "Ride deeper into the Atlas through the Taha valley, linking rural tracks and mountain roads beneath the surrounding ridgelines. Expect a more sustained climbing day, with a relaxed lunch stop and options to shorten the route if weather or group pace requires it. The final surface and elevation are subject to route confirmation.",
         "activities": [
-          "Climb gradually through the valley",
-          "Pass terraced fields and Amazigh villages",
-          "Take a planned lunch and hydration stop",
-          "Return to the overnight base or agreed lodging"
+          "Breakfast, lunch and dinner",
+          "Overnight lodging arranged in the final proposal",
+          "Riding distance and climbing to be confirmed"
         ],
         "image": "/assets/images/gravel-bike-atlas-mountains.webp"
       },
       {
-        "day": "Day 3",
-        "title": "Ourika valley and return to Marrakech",
-        "place": "Ourika valley · Marrakech",
+        "day": "Day 03",
+        "title": "Ourika Valley and return to Marrakech",
+        "place": "Ourika Valley – Marrakech",
+        "description": "Finish in the Ourika Valley, riding beneath the High Atlas past irrigated fields, hillside terraces, streams and pine-covered areas. Enjoy the changing mountain views on the final gravel stage before the planned vehicle transfer back to Marrakech.",
         "stats": [
-          "Ride distance≈ 36 km",
-          "Elevation gain≈ 700 m"
+          "Planned cycling",
+          "Ride distance To be confirmed",
+          "Elevation gain To be confirmed"
         ],
-        "description": "Finish with a scenic ride in the Ourika valley, where mountain views and village life provide a final glimpse of the High Atlas. After the ride, transfer back to Marrakech. The guide will choose the safest suitable roads and tracks for the day, taking account of traffic, surface and weather.",
         "activities": [
-          "Ride a final mixed-surface valley stage",
-          "Pause for a local lunch or tea stop",
-          "Review the route and return logistics",
-          "Transfer back to Marrakech"
+          "Breakfast, lunch and dinner",
+          "Return transfer to Marrakech at the end of the ride",
+          "Riding distance and climbing to be confirmed"
         ],
         "image": "/assets/images/gravel-adventure-bike-morocco.webp"
       }
     ],
     "excluded": [
-      "International flights and travel insurance",
-      "Bike rental unless listed in your proposal",
-      "Personal cycling clothing and equipment",
-      "Meals, drinks and services not listed in the final itinerary"
+      "International flights",
+      "Personal travel and cycling insurance",
+      "Gravel bike rental, helmet and other equipment unless specifically included in your quote",
+      "Personal cycling clothing, shoes and accessories",
+      "Tips and personal expenses",
+      "Drinks, additional activities and extra nights not included in the final proposal"
     ],
     "faq": [
       {
-        "question": "Are the daily distances verified?",
-        "answer": "No. The reference listing describes the three valleys but does not publish stage distances or ascent. Figures shown here are provisional planning estimates and should be replaced or confirmed using the final GPX route."
+        "question": "Does this tour include three days of cycling?",
+        "answer": "Yes. The planned stages explore Asni on day 1, Taha on day 2 and Ourika on day 3, with two nights of accommodation and vehicle support."
       },
       {
         "question": "What riding level is suitable?",
-        "answer": "The suggested route is intended for riders with experience on mixed surfaces and enough fitness for consecutive hilly days. The guide can discuss route options after learning about your experience."
+        "answer": "An intermediate gravel adventure for riders comfortable with uneven tracks and three successive days in rolling mountain terrain. The guide adapts the route, pace and climbing to the group; the final itinerary is agreed before departure."
       },
       {
-        "question": "Does the tour include accommodation?",
-        "answer": "Accommodation, meals, transfers and support depend on the final proposal. Confirm each service in writing before booking."
+        "question": "Are the daily distances and elevation gains confirmed?",
+        "answer": "The three-day itinerary identifies the valleys but does not publish verified daily distances or elevation gains. These are left unconfirmed until the guide supplies the agreed routes. The precise location of the Taha Valley stage and both overnight stops will also be confirmed."
       },
       {
-        "question": "Can I bring my own gravel bike?",
-        "answer": "Yes, share your bike model, tyre width and gearing in advance so the proposed surfaces can be checked for suitability."
+        "question": "Are meals and accommodation included?",
+        "answer": "Start from Marrakech and explore three different mountain environments over a short break. The suggested package includes local guiding, two nights, daily transport and support, refreshments and meals during the riding days; specific properties, routes and transfers are agreed in your quote."
+      },
+      {
+        "question": "Can I rent a gravel bike or bring my own?",
+        "answer": "Yes. Gravel bike rental and helmets are available by request rather than automatically included. Discuss frame size, suitable tyres and gearing, and your preferred setup with our team."
+      },
+      {
+        "question": "How much does the tour cost?",
+        "answer": "Request a personalised quote for your group size, dates, bike hire and accommodation preferences. Prices and the final list of included services are confirmed in writing by our team before booking."
       }
     ],
     "gallery": [
@@ -11344,6 +12183,14 @@
       "/assets/images/atlas-mountains-cycling-tour-morocco.webp",
       "/assets/images/gravel-bike-atlas-mountains.webp",
       "/assets/images/gravel-adventure-bike-morocco.webp"
+    ],
+    "included": [
+      "Two nights of accommodation at locations agreed before departure",
+      "Breakfast, lunch and dinner on the three cycling days",
+      "Three days of professional gravel guiding and local support",
+      "Daily 4x4 support and transport for the cycling routes",
+      "Airport transfers with luggage, according to your confirmed travel schedule",
+      "Mineral water, snacks and fruit during each riding day"
     ]
   },
   {

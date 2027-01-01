@@ -1,3 +1,4 @@
+import { TourBadgeStack } from "@/components/tour-merit-badge";
 import { MBMT, MBMF, MBMH, MBMP } from "@/generated-i18n/de/translation";
 import Link from "@/components/no-prefetch-link";
 import type { TourSummary } from "@/data/types";
@@ -18,7 +19,7 @@ export function PremiumTourCard({ tour: t, home = false, copy }: {
     const difficulty = u ? ({ "To confirm": u.difficultyUnknown, "Moderate–hard": u.difficultyModerateHard, "Easy–moderate": u.difficultyEasyModerate, "Intermediate–advanced": u.difficultyInterAdvanced, Challenging: u.difficultyChallenging, Moderate: u.difficultyModerate, Easy: u.difficultyEasy }[level] || level) : level;
     const terrainText = u ? ({ "Mountain trails & tracks": u.terrainMtb, "Mountain tracks & trails": u.terrainEmtb, "Gravel tracks & roads": u.terrainGravel, "Paved roads & mountain passes": u.terrainRoad, "Tailored to your chosen route": u.terrainOther }[terrain] || terrain) : terrain;
     const url = translated?.href || tourUrl(t.id), dayText = t.duration.split("/")[0], dayRange = dayText.match(/(\d+)\s*(?:to|–|—|-)\s*(\d+)\s*days?/i);
-    const days = dayRange ? dayRange[1] + "–" + dayRange[2] : dayText.match(/(\d+)\s*days?/i)?.[1] || (u?.custom || "Custom");
+    const days = dayRange ? dayRange[1] + "–" + dayRange[2] : (dayText.match(/(\d+)\s*(?:full\s+)?days?/i)?.[1]||(/^one\s+(?:full\s+)?day\b/i.test(dayText.trim())?"1":undefined)) || (u?.custom || "Custom");
     const stats = [
         { label: u?.distance || "DISTANCE", value: formatRange(t.metrics?.distance, "km"), note: u?.distNote || "Indicative total cycling distance" },
         { label: u?.gain || "GAIN", value: formatRange(t.metrics?.ascent, "m", "+"), note: u?.gainNote || "Indicative total elevation gain" },
@@ -28,7 +29,7 @@ export function PremiumTourCard({ tour: t, home = false, copy }: {
     return <article className={"premium-tour-card " + (home ? "home-journey-card" : "tour-card")}>
   <div className="premium-card-image"><Link href={MBMH(url)} aria-label={MBMT((u?.view || "View") + " " + name + (lang ? " (EN)" : ""))} hrefLang={lang} prefetch={false}><Photo src={t.image} alt={MBMT(name)} sizes="(max-width: 600px) 85vw, (max-width: 1000px) 45vw, 31vw"/></Link>
     <span className="premium-card-category">{MBMT(style)}</span><span className="premium-card-level" title={copy ? MBMT(difficulty) : MBMT(t.difficulty || "Difficulty to be confirmed")}>{MBMT(difficulty)}</span>
-    <dl className="premium-card-stats">{MBMT(stats.map(s => <div key={s.label} title={MBMT(s.note)}><dt>{MBMT(s.label)}</dt><dd>{MBMT(s.value)}</dd></div>))}</dl>
+    <TourBadgeStack id={t.id} locale={copy?.lang||"de"}><dl className="premium-card-stats">{MBMT(stats.map(s => <div key={s.label} title={MBMT(s.note)}><dt>{MBMT(s.label)}</dt><dd>{MBMT(s.value)}</dd></div>))}</dl></TourBadgeStack>
   </div>
   <div className="premium-card-body">
    <div className="premium-card-topline"><span>{copy ? MBMT(style) : MBMT(t.tourType || style)}{MBMT(lang && <> <span className="mbm-en-tag" title={MBMT(u?.englishNotice)}>EN</span></>)}</span><SaveButton id={t.id} name={t.name} labels={u ? { save: u.save, remove: u.remove } : undefined}/></div>

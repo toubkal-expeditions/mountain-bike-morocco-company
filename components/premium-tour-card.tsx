@@ -1,3 +1,4 @@
+import { TourBadgeStack } from "@/components/tour-merit-badge";
 import Link from "@/components/no-prefetch-link";
 import type {TourSummary} from "@/data/types";
 import {tourUrl,styleName} from "@/data/site";
@@ -14,7 +15,7 @@ export function PremiumTourCard({tour:t,home=false,copy}:{tour:TourSummary;home?
  const difficulty=u?({"To confirm":u.difficultyUnknown,"Moderate–hard":u.difficultyModerateHard,"Easy–moderate":u.difficultyEasyModerate,"Intermediate–advanced":u.difficultyInterAdvanced,Challenging:u.difficultyChallenging,Moderate:u.difficultyModerate,Easy:u.difficultyEasy}[level]||level):level;
  const terrainText=u?({"Mountain trails & tracks":u.terrainMtb,"Mountain tracks & trails":u.terrainEmtb,"Gravel tracks & roads":u.terrainGravel,"Paved roads & mountain passes":u.terrainRoad,"Tailored to your chosen route":u.terrainOther}[terrain]||terrain):terrain;
  const url=translated?.href||tourUrl(t.id), dayText=t.duration.split("/")[0], dayRange=dayText.match(/(\d+)\s*(?:to|–|—|-)\s*(\d+)\s*days?/i);
- const days=dayRange?dayRange[1]+"–"+dayRange[2]:dayText.match(/(\d+)\s*days?/i)?.[1]||(u?.custom||"Custom");
+ const days=dayRange?dayRange[1]+"–"+dayRange[2]:(dayText.match(/(\d+)\s*(?:full\s+)?days?/i)?.[1]||(/^one\s+(?:full\s+)?day\b/i.test(dayText.trim())?"1":undefined))||(u?.custom||"Custom");
  const stats=[
  {label:u?.distance||"DISTANCE",value:formatRange(t.metrics?.distance,"km"),note:u?.distNote||"Indicative total cycling distance"},
  {label:u?.gain||"GAIN",value:formatRange(t.metrics?.ascent,"m","+"),note:u?.gainNote||"Indicative total elevation gain"},
@@ -24,7 +25,7 @@ export function PremiumTourCard({tour:t,home=false,copy}:{tour:TourSummary;home?
  return <article className={"premium-tour-card "+(home?"home-journey-card":"tour-card")}>
   <div className="premium-card-image"><Link href={url} aria-label={(u?.view||"View")+" "+name+(lang?" (EN)":"")} hrefLang={lang} prefetch={false}><Photo src={t.image} alt={name} sizes="(max-width: 600px) 85vw, (max-width: 1000px) 45vw, 31vw"/></Link>
     <span className="premium-card-category">{style}</span><span className="premium-card-level" title={copy?difficulty:t.difficulty||"Difficulty to be confirmed"}>{difficulty}</span>
-    <dl className="premium-card-stats">{stats.map(s=><div key={s.label} title={s.note}><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</dl>
+    <TourBadgeStack id={t.id} locale={copy?.lang||"en"}><dl className="premium-card-stats">{stats.map(s=><div key={s.label} title={s.note}><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</dl></TourBadgeStack>
   </div>
   <div className="premium-card-body">
    <div className="premium-card-topline"><span>{copy?style:t.tourType||style}{lang&&<> <span className="mbm-en-tag" title={u?.englishNotice}>EN</span></>}</span><SaveButton id={t.id} name={t.name} labels={u?{save:u.save,remove:u.remove}:undefined}/></div>
